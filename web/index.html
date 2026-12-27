@@ -591,7 +591,7 @@ route();
 // Botón «Actualizar»: comprueba si la web ya tiene noticias más nuevas. No las recoge ella: solo mira las publicadas
 let NF=0,updBusy=false;const updSay=t=>{$('updmsg').textContent=t;$('updmsg').hidden=!t};
 function pon(d){ALL=d.noticias.filter(a=>/^https:\/\//.test(a.u)).map(full);applyP();failed=false;
- $('when').textContent='Actualizado el '+new Date(d.fecha).toLocaleString('es-ES',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});NF=Date.parse(d.fecha)}
+ $('when').textContent='Actualizado el '+new Date(d.fecha).toLocaleString('es-ES',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+(horas(d.fecha)>30?'. Llevan más de un día sin llegar noticias nuevas.':'');NF=Date.parse(d.fecha)}
 const trae=f=>fetch(f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()});
 const traeEst=()=>trae('estado.json').then(d=>{if(!d||!d.canales)throw 0;ESF=d;estBad=false}).catch(()=>{estBad=!ESF}).then(()=>{if(!$('srcs').hidden)drawSrcs()});
 async function busca(aviso){if(updBusy)return;updBusy=true;const B=$('upd');B.disabled=true;B.classList.add('gira');B.lastElementChild.textContent='Buscando';
