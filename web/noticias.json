@@ -1,6 +1,178 @@
 {
-"fecha": "2026-12-27T14:42Z",
+"fecha": "2026-12-27T17:44Z",
 "noticias": [
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PlayStation",
+"Xbox"
+],
+"s": "3dj",
+"d": "2026-12-27T17:30Z",
+"t": "Los 25 juegos más esperados de 2027. Desde el regreso de The Witcher 3 al primer juego original de FromSoftware tras Elden Ring",
+"u": "https://www.3djuegos.com/ranking-tops/noticias/25-juegos-esperados-2027-regreso-the-witcher-3-al-primer-juego-original-fromsoftware-elden-ring",
+"i": "2ff92b8cb0",
+"r": "Estamos a escasos cuatro días (y unas pocas horas más) de acabar 2026, un año que pasará al recuerdo por muchas cosas, desde la reorganización completa de XBOX, el adiós del formato físico por parte de PlayStation o el estreno de GTA 6 y el atasco que creó antes de su estreno, con decenas de compañías tratando de huir…",
+"a": "Alberto Lloria",
+"im": 0.3,
+"ev": "2ff92b8cb0"
+},
+{
+"k": [
+"ciencia"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-27T17:00Z",
+"t": "La ciencia lleva 25 años desmontando la multitarea. El problema es que a nuestro cerebro le encanta el engaño",
+"u": "https://www.xataka.com/investigacion/ciencia-lleva-25-anos-desmontando-multitarea-problema-que-a-nuestro-cerebro-le-encanta-engano",
+"i": "25a39d47a4",
+"r": "Tienes abiertas quince pestañas en el navegador, Slack parpadea en una esquina, contestas un WhatsApp mientras escuchas un pódcast y, en teoría, estás terminando un informe. La escena es tan cotidiana que casi parece el estado natural del trabajador moderno, pero el problema es que, desde el punto de vista cognitivo…",
+"a": "José A. Lizana",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-27T17:00Z",
+"t": "Últimas noticias | 27 diciembre 2026 - Tarde",
+"u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-tarde",
+"i": "251db0e21a",
+"im": -0.3,
+"ev": "251db0e21a"
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Energía"
+],
+"s": "xat",
+"d": "2026-12-27T16:00Z",
+"t": "Los parques eólicos del Estrecho ya reciben alertas en tiempo real para evitar que sus aerogeneradores maten aves migratorias",
+"u": "https://www.xataka.com/energia/parques-eolicos-estrecho-reciben-alertas-tiempo-real-para-evitar-que-sus-aerogeneradores-maten-aves-migratorias",
+"i": "12d652f1c8",
+"r": "Uno de los principales problemas que tienen las energías renovables no tiene nada que ver con la electricidad y mucho con el entorno. Con frecuencia se discute sobre si su despliegue puede afectar a cuestiones como el territorio, el paisaje o la biodiversidad. Sobre esto último, la energía eólica puede llegar a ser…",
+"a": "Alexandra Ramírez",
+"im": 0.35
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [],
+"s": "3dj",
+"d": "2026-12-27T15:43Z",
+"t": "Estos son los 15 videojuegos más vendidos de 2026",
+"u": "https://www.3djuegos.com/industria-gaming/noticias/estos-15-videojuegos-vendidos-2026",
+"i": "3ab627235a",
+"r": "Nadie dudaba de que GTA 6 iba a convertirse en el videojuego más vendido 2026, pero las cifras que está consiguiendo el mundo abierto de Rockstar Games son difíciles de asimilar incluso para una franquicia tan consolidada. Los datos oficiales: Take-Two confirmó en noviembre que GTA 6 había vendido 32,5 millones de…",
+"a": "Adrián Mira",
+"im": -0.6
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-27T15:30Z",
+"t": "El diamante era escaso hasta que China aprendió a fabricarlo en masa",
+"u": "https://www.xataka.com/materiales/diamante-era-escaso-que-china-aprendio-a-fabricarlo-masa",
+"i": "c49743e55b",
+"r": "Lo hemos visto con los paneles solares, también con el coche eléctrico y ahora China ha puesto en marcha su maquinaria para dominar una industria hasta ahora sustentada en el lujo y la escasez: los diamantes. Y además es que golpea a esta industria por los dos extremos: por un lado está fabricando grandes cantidades…",
+"a": "Eva R. de Luis",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-27T15:12Z",
+"t": "Uno de los acuchillados en el parque Etxebarria de Bilbao, ya dado de alta, cuenta cómo se produjo el ataque",
+"u": "https://www.eldiario.es/euskadi/acuchillados-parque-etxebarria-bilbao-dado-alta-cuenta-produjo-ataque_1_13760728.html",
+"i": "cac188c710",
+"r": "El agresor, que sigue bajo custodia policial, tenía problemas psiquiátricos diagnosticados y se le imputan tres intentos de homicidio Tres ancianos de 81, 86 y 91 años, heridos tras ser apuñalados por un varón de 38 en un parque de Bilbao",
+"a": "elDiario.es Euskadi",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-27T15:05Z",
+"t": "Así ha sido el segundo paseo espacial de 2 astronautas para reparar el sistema de refrigeración de la EEI",
+"u": "https://es.euronews.com/2026/12/27/dos-astronautas-hacen-segundo-paseo-espacial-para-reparar-el-sistema-de-refrigeracion-de-l",
+"i": "890616e20a",
+"im": 0.6
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-27T15:00Z",
+"t": "510.000 personas se inscribieron para la preventa de una gira. 300.000 no eran humanos",
+"u": "https://www.xataka.com/musica/510-000-personas-se-inscribieron-para-preventa-gira-300-000-no-eran-humanos",
+"i": "7b5f6f87d4",
+"r": "330.000 de los 510.000 registros para la preventa de una gira de un artista de primera fila (solo las grandes estrellas manejan esas cifras) eran bots. El artista al que pertenecían las entradas no ha sido identificado, pero el comportamiento de los bots nos deja ver dónde está el nuevo campo de batalla para conseguir…",
+"a": "John Tones",
+"im": 0.35
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [],
+"s": "iee",
+"d": "2026-12-27T15:00Z",
+"t": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+"u": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+"en": 1,
+"i": "5757a3e1b2",
+"a": "Willie D. Jones",
+"im": 0.2
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-27T14:51Z",
+"t": "¿Cuál es el día más barato de la semana para comprar en un supermercado griego?",
+"u": "https://es.euronews.com/2026/12/27/este-es-el-dia-mas-barato-de-la-semana-para-comprar-en-un-supermercado-griego",
+"i": "cabc38b5fd",
+"im": -0.3
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-27T14:50Z",
+"t": "El actor original de Voldemort en las películas de Harry Potter fue despedido y sustituido por Ralph Fiennes: \"No me sorprendió que optaran por alguien más conocido\"",
+"u": "https://www.espinof.com/actores-y-actrices/actor-original-voldemort-peliculas-harry-potter-fue-despedido-sustituido-ralph-fiennes-no-me-sorprendio-que-optaran-alguien-conocido",
+"i": "d852e5f4c9",
+"r": "Todo el mundo se acuerda de la inolvidable versión de Voldemort que ofreció Ralph Fiennes en las películas de Harry Potter, pero lo cierto es que hubo varios actores que interpretaron antes al poderoso mago creado por J.K. Rowling. Por ejemplo, Richard Coulson fue una versión joven del personaje en 'Harry Potter y la…",
+"a": "Mikel Zorrilla",
+"im": 0.3
+},
 {
 "k": [
 "actualidad",
@@ -9,7 +181,7 @@
 "g": [],
 "s": "eurn",
 "d": "2026-12-27T14:37Z",
-"t": "Al menos 9 muertos en una avalancha ante concierto de Tiakola en Camerún",
+"t": "Al menos 21 muertos en una estampida durante un concierto en Camerún",
 "u": "https://es.euronews.com/2026/12/27/al-menos-9-muertos-en-una-avalancha-ante-concierto-de-tiakola-en-camerun",
 "i": "330db4949b",
 "im": 1.05
@@ -21,7 +193,7 @@
 "g": [],
 "s": "eurn",
 "d": "2026-12-27T14:26Z",
-"t": "Retiran unos cigarrillos electrónicos de Logroño tras 5 intoxicaciones con \"vómitos e inmovilidad\"",
+"t": "Retiran un lote de cigarrillos electrónicos en España tras 5 intoxicaciones con \"vómitos e inmovilidad\"",
 "u": "https://es.euronews.com/2026/12/27/retiran-unos-cigarrillos-electronicos-de-logrono-tras-5-intoxicaciones-con-vomitos-e-inmov",
 "i": "f103c0c798",
 "im": 0.6
@@ -243,9 +415,24 @@
 "actualidad"
 ],
 "g": [],
+"s": "eld",
+"d": "2026-12-27T11:52Z",
+"t": "El PSPV denuncia que la Generalitat solo da 10 días a los ayuntamientos para beneficiarse de las ayudas de infancia y adolescencia",
+"u": "https://www.eldiario.es/comunitat-valenciana/pspv-denuncia-generalitat-da-10-dias-ayuntamientos-beneficiarse-ayudas-infancia-adolescencia_1_13760537.html",
+"i": "f79f7d6e8e",
+"r": "La portavoz socialista de Infancia en las Corts, Romina del Rey, alerta de que la resolución publicada el 21 de diciembre deja sin margen de actuación a 90 municipios y cuatro mancomunidades y ya ha provocado numerosas renuncias El Gobierno valenciano abre el plazo de las ayudas al alquiler y da tan solo 10 días hábiles para solicitarlas",
+"a": "elDiariocv",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
 "s": "eurn",
 "d": "2026-12-27T11:50Z",
-"t": "Un dron ruso caído en el sureste de Polonia: la Fiscalía no halla amenazas químicas ni radiológicas",
+"t": "El dron ruso caído en el sureste de Polonia contenía una ojiva militar",
 "u": "https://es.euronews.com/2026/12/27/dron-ruso-caido-en-el-sureste-de-polonia-la-fiscalia-no-halla-amenazas-quimicas-ni-radiolo",
 "i": "2cc3b69b86",
 "im": 0.6
@@ -352,7 +539,7 @@
 "u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-mediodia",
 "i": "f3051dafbf",
 "im": -0.3,
-"ev": "f3051dafbf"
+"ev": "251db0e21a"
 },
 {
 "k": [
@@ -393,7 +580,7 @@
 ],
 "s": "xat",
 "d": "2026-12-27T09:52Z",
-"t": "Ni cazas ni bombarderos: el Pentágono planta 22 aviones frente a las costas de Cuba",
+"t": "El Pentágono planta 22 aviones cisterna en Florida. No son caza ni bombarderos, pero su presencia inquieta a Cuba",
 "u": "https://www.xataka.com/magnet/pentagono-despliega-22-aviones-florida-no-cazas-bombarderos-su-presencia-inquieta-a-cuba",
 "i": "ff71fa922e",
 "r": "En apenas un día, Estados Unidos ha concentrado una gran flota de aviones cisterna en Florida, el estado dentro de su territorio más próximo a Cuba. El Miami Herald recogió primero la llegada de más de una docena, pero en este análisis de la agencia de prensa AFP, la cifra asciende hasta al menos 22.",
@@ -694,7 +881,7 @@
 "u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-manana",
 "i": "cc582fbf1d",
 "im": -0.3,
-"ev": "f3051dafbf"
+"ev": "251db0e21a"
 },
 {
 "k": [
@@ -726,7 +913,8 @@
 "i": "b1f470bb3c",
 "r": "No voy a engañaros: Elden Ring no es mi juego. Los títulos de FromSoftware me parecen dificilísimos y yo, a estas alturas de la vida, no quiero sufrir más. Pero soy fan de George R.R. Martin, que también es una manera de sufrir, y cada vez que un amigo o un compañero de redacción me cuenta algún pedacito del lore de…",
 "a": "Chema Mansilla",
-"im": 0.3
+"im": 0.3,
+"ev": "2ff92b8cb0"
 },
 {
 "k": [
@@ -841,10 +1029,10 @@
 "g": [],
 "s": "eld",
 "d": "2026-12-26T22:01Z",
-"t": "València da de baja por caducidad a 4.400 extranjeros del padrón a un mes de que acabe el plazo para pedir el voto",
+"t": "València da de baja por caducidad a 4.400 extranjeros del padrón al no renovar el trámite",
 "u": "https://www.eldiario.es/comunitat-valenciana/valencia/valencia-da-baja-caducidad-4-400-extranjeros-padron-mes-acabe-plazo-pedir-voto_1_13753484.html",
 "i": "d713950aad",
-"r": "El Ayuntamiento publica dos resoluciones con las bajas de ciudadanos extracomunitarios por no renovar el trámite, como marca la ley estatal El tapón en el empadronamiento online de València pone en riesgo el voto de cientos de personas en las elecciones municipales de 2027",
+"r": "El Ayuntamiento publica dos resoluciones con las bajas de ciudadanos extracomunitarios por no renovar el trámite cada dos años, como marca la ley estatal, tras emitir varias notificaciones El tapón en el empadronamiento online de València pone en riesgo el voto de cientos de personas en las elecciones municipales de 2027",
 "a": "Laura Martínez",
 "im": 0.1,
 "c": 1
@@ -1320,7 +1508,7 @@
 "u": "https://es.euronews.com/video/2026/12/26/ultimas-noticias-26-diciembre-2026-tarde",
 "i": "4ddfce332e",
 "im": -0.3,
-"ev": "f3051dafbf"
+"ev": "251db0e21a"
 },
 {
 "k": [
@@ -1773,7 +1961,7 @@
 "u": "https://es.euronews.com/video/2026/12/26/ultimas-noticias-26-diciembre-2026-mediodia",
 "i": "f685e7f116",
 "im": -0.3,
-"ev": "f3051dafbf"
+"ev": "251db0e21a"
 },
 {
 "k": [
@@ -2123,7 +2311,7 @@
 "u": "https://es.euronews.com/video/2026/12/26/ultimas-noticias-26-diciembre-2026-manana",
 "i": "6786130730",
 "im": -0.3,
-"ev": "f3051dafbf"
+"ev": "251db0e21a"
 },
 {
 "k": [
@@ -2743,7 +2931,7 @@
 "u": "https://es.euronews.com/video/2026/12/25/ultimas-noticias-25-diciembre-2026-tarde",
 "i": "56c475e902",
 "im": -0.3,
-"ev": "f3051dafbf"
+"ev": "251db0e21a"
 },
 {
 "k": [
@@ -3266,7 +3454,7 @@
 "u": "https://es.euronews.com/video/2026/12/25/ultimas-noticias-25-diciembre-2026-mediodia",
 "i": "58b479ff01",
 "im": -0.3,
-"ev": "f3051dafbf"
+"ev": "251db0e21a"
 },
 {
 "k": [
@@ -3720,7 +3908,7 @@
 "u": "https://es.euronews.com/video/2026/12/25/ultimas-noticias-25-diciembre-2026-manana",
 "i": "f480ef7daf",
 "im": -0.3,
-"ev": "f3051dafbf"
+"ev": "251db0e21a"
 },
 {
 "k": [
@@ -4489,7 +4677,7 @@
 "u": "https://es.euronews.com/video/2026/12/24/ultimas-noticias-24-diciembre-2026-tarde",
 "i": "4159371d85",
 "im": -0.3,
-"ev": "f3051dafbf"
+"ev": "251db0e21a"
 },
 {
 "k": [
@@ -4962,8 +5150,7 @@
 "i": "357553b892",
 "r": "Hace unos días, más de 300 coches eléctricos ardieron en Gijón. Luego supimos que no eran eléctricos. Como era y no era eléctrico el coche que desencadenó un tremendo incendio al sur de Madrid el pasado verano. O el que provocó lo propio en un aparcamiento de Alcorcón hace ya algún tiempo.",
 "a": "Alberto de la Torre",
-"im": 0.35,
-"ev": "357553b892"
+"im": 0.35
 },
 {
 "k": [
@@ -5211,7 +5398,7 @@
 "u": "https://es.euronews.com/video/2026/12/24/ultimas-noticias-24-diciembre-2026-mediodia",
 "i": "96ba8cba0e",
 "im": -0.3,
-"ev": "f3051dafbf"
+"ev": "251db0e21a"
 },
 {
 "k": [
@@ -5938,7 +6125,7 @@
 "u": "https://es.euronews.com/video/2026/12/24/ultimas-noticias-24-diciembre-2026-manana",
 "i": "4d98425ee1",
 "im": -0.3,
-"ev": "f3051dafbf"
+"ev": "251db0e21a"
 },
 {
 "k": [
@@ -7091,7 +7278,6 @@
 "i": "fd2cb82e06",
 "r": "La entidad se ha reunido con el president Illa para instar al Govern a llevar a cabo ciertas reformas legislativas que podrían mantener en pie el tope de los alquileres o la protección ante los desahucios aunque elGobierno tumbe la Ley de Vivienda o el Decreto Maricarmen Catalunya impone la primera multa, por 720.000 euros, a un gran tenedor que ha incumplido el tope de alquileres",
 "a": "Sandra Vicente",
-"im": 0.55,
 "c": 1
 },
 {
@@ -7107,8 +7293,7 @@
 "u": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
 "en": 1,
 "i": "b8158a88a5",
-"r": "We welcome the holiday ceasefires in Ukraine announced by President Trump from December 24th through December 26th, from December 31st through January 2nd and f...",
-"im": 0.25
+"r": "We welcome the holiday ceasefires in Ukraine announced by President Trump from December 24th through December 26th, from December 31st through January 2nd and f..."
 },
 {
 "k": [
@@ -7123,8 +7308,7 @@
 "u": "https://www.xataka.com/opinion/que-facil-echarle-culpa-a-ia-ciberataques-casa-barrer",
 "i": "35f2aee25c",
 "r": "Abrir el correo electrónico en España desde este mes de diciembre se ha convertido en un deporte de riesgo. En cuestión de días hemos encadenado avisos de seguridad en Redsys (con unas 500.000 tarjetas potencialmente expuestas en pleno Cyber Monday), Aena, SEUR, Renfe, LaLiga, Booking, Red.es, la DGT y hasta en la…",
-"a": "César Muela",
-"im": 0.8
+"a": "César Muela"
 },
 {
 "k": [
@@ -7140,7 +7324,6 @@
 "i": "586e82f320",
 "r": "La auditoría afirma que es plausible que los modelos más avanzados de Anthropic \"ya fueran capaces de sabotear de forma significativa la supervisión interna\" y que los agentes de IA encargados de supervisar los modelos dieran respuestas \"deshonestas\" para obtener puntuaciones más altas Dimite un jefe de la IA de Google entre advertencias sobre el riesgo de un “Chernóbil” de la inteligencia artificial",
 "a": "Kalyeena Makortoff",
-"im": 0.55,
 "c": 1
 },
 {
@@ -7186,8 +7369,7 @@
 "d": "2026-12-23T17:00Z",
 "t": "Finlandia derriba un dron sospechoso en el centro del país en plena tensión fronteriza por Ucrania",
 "u": "https://es.euronews.com/2026/12/23/finlandia-derriba-dron-sospechoso-centro-pais-plena-tension-fronteriza-ucrania",
-"i": "9871424458",
-"im": 1.05
+"i": "9871424458"
 },
 {
 "k": [
@@ -7202,8 +7384,7 @@
 "u": "https://www.3djuegos.com/juegos/tiny-bookshop/noticias/1-millon-copias-vendidas-inspiracion-inesperada-secreto-este-simulador-librerias-esta-pokemon",
 "i": "afa61a8081",
 "r": "En un momento en el que la vida diaria alcanza ritmos frenéticos, no es raro que alguien sueñe con mudarse a un pequeño pueblo y montar una librería. Esa es la premisa de Tiny Bookshop, un simulador de gestión del año 2025 que se ha convertido en una de las alternativas cozy más llamativas. Sin embargo, menos conocido…",
-"a": "Raquel Cervantes",
-"im": 0.3
+"a": "Raquel Cervantes"
 },
 {
 "k": [
@@ -7218,8 +7399,7 @@
 "u": "https://www.espinof.com/listas/12-escenas-post-creditos-marvel-que-no-fueron-a-ningun-lado-ordenadas-a-recuperables",
 "i": "a7fe0e7308",
 "r": "Desde 'Iron Man', allá por 2008, los espectadores de Marvel hemos aprendido que tenemos que quedarnos bien sentaditos durante los títulos de crédito para ver un chiste, una escena adicional o, con suerte, un avance de lo que está por venir. Al principio, la ruta estaba clara: la creación de los Vengadores, la llegada…",
-"a": "Randy Meeks",
-"im": 0.3
+"a": "Randy Meeks"
 },
 {
 "k": [
@@ -7236,7 +7416,6 @@
 "i": "3697408abb",
 "r": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s…",
 "a": "Jet Propulsion Laboratory",
-"im": 0.45,
 "c": 1
 },
 {
@@ -7248,9 +7427,7 @@
 "d": "2026-12-23T17:00Z",
 "t": "Últimas noticias | 23 diciembre 2026 - Tarde",
 "u": "https://es.euronews.com/video/2026/12/23/ultimas-noticias-23-diciembre-2026-tarde",
-"i": "a391d33c90",
-"im": -0.3,
-"ev": "f3051dafbf"
+"i": "a391d33c90"
 },
 {
 "k": [
@@ -7264,8 +7441,7 @@
 "t": "El fiscal europeo que “investiga a Vox” y el “registro” de la sede del partido: preguntas y respuestas",
 "u": "https://maldita.es/desinfo/20261223/el%20fiscal%20europeo%20que%20%E2%80%9Cinvestiga%20a%20vox%E2%80%9D%20y%20el%20%E2%80%9Cregistro%E2%80%9D%20de%20la%20sede:%20preguntas%20y%20respuestas/",
 "i": "3245deeb5f",
-"r": "Según el comunicado de la Fiscalía Europea, “los hechos investigados podrían ser eventualmente constitutivos de un delito de fraude contra el presupuesto general de la Unión Europea, un delito de malversación de fondos públicos y otro de falsedad documental”. EFE y Europa Press publicaron que se estarían investigando…",
-"im": 0.6
+"r": "Según el comunicado de la Fiscalía Europea, “los hechos investigados podrían ser eventualmente constitutivos de un delito de fraude contra el presupuesto general de la Unión Europea, un delito de malversación de fondos públicos y otro de falsedad documental”. EFE y Europa Press publicaron que se estarían investigando…"
 },
 {
 "k": [
@@ -7280,8 +7456,7 @@
 "u": "https://www.espinof.com/trailers/director-obsession-estrena-brutal-trailer-su-nueva-comedia-terror-podemos-estar-tranquilos-porque-no-decepciona",
 "i": "0c64c9b5ff",
 "r": "Al principio de 2026, la mayoría de nosotros no tenía ni la más lejana idea de quién era Curry Barker. De hecho, cuando había alguna noticia sobre su película era definida como \"una de terror dirigida por un youtuber por cuatro duros\": poco imaginábamos que nos íbamos a pasar meses hablando sobre 'Obsession', que…",
-"a": "Randy Meeks",
-"im": 0.3
+"a": "Randy Meeks"
 },
 {
 "k": [
@@ -7297,8 +7472,7 @@
 "u": "https://www.xataka.com/espacio/estacion-espacial-internacional-tiene-problema-su-refrigeracion-dos-astronautas-tendran-que-trabajar-nochebuena-para-solucionarlo",
 "i": "60a560b553",
 "r": "A la tripulación de la Estación Espacial Internacional (EEI) le esperan unas navidades moviditas. El fallo de uno de los circuitos externos de refrigeración de las instalaciones les ha llevado a tomar medidas de seguridad y a planificar tres paseos espaciales para repararlo antes de que las consecuencias lleguen a ser…",
-"a": "Azucena Martín",
-"im": -0.55
+"a": "Azucena Martín"
 },
 {
 "k": [
@@ -7309,8 +7483,7 @@
 "d": "2026-12-23T16:22Z",
 "t": "Dubái ha impulsado el crecimiento de 16 \"unicornios\" valorados en 66 600 millones de dólares",
 "u": "https://es.euronews.com/2026/12/23/dubai-ha-impulsado-el-crecimiento-de-16-unicornios-valorados-en-66-600-millones-de-dolares",
-"i": "50728be4a9",
-"im": 0.6
+"i": "50728be4a9"
 },
 {
 "k": [
@@ -7323,8 +7496,7 @@
 "d": "2026-12-23T16:21Z",
 "t": "Tailandia admite que parte de sus 36 ciudadanos reclutados por Rusia fue de forma voluntaria a combatir",
 "u": "https://es.euronews.com/2026/12/23/tailandia-admite-parte-36-ciudadanos-reclutados-por-rusia-fue-de-forma-voluntaria-combatir",
-"i": "891719dd7b",
-"im": 1.05
+"i": "891719dd7b"
 },
 {
 "k": [
@@ -7337,8 +7509,7 @@
 "u": "https://www.3djuegos.com/juegos/project-gg-nombre-provisional/noticias/estudio-bayonetta-ha-roto-7-anos-silencio-su-juego-superheroes-todo-para-confirmar-que-muchos-temian",
 "i": "ff85e2d3a8",
 "r": "Si alguien nos preguntase por un videojuego de PlatinumGames que jamás llegamos a jugar, seguramente se nos vendría a la mente Scalebound. Sin embargo, hay otro proyecto que quizá deberíamos añadir a la lista: Project G.G. Aunque hizo menos ruido que aquel exclusivo de XBOX con dragones, fue anunciado hace casi siete…",
-"a": "Alberto Lloria",
-"im": 0.3
+"a": "Alberto Lloria"
 },
 {
 "k": [
@@ -7351,8 +7522,7 @@
 "u": "https://www.xataka.com/otros-dispositivos/cecotec-lanza-cremmaet-cube-stretta-cafetera-superautomatica-que-cualquier-hueco-gracias-a-sus-16-5-cm-ancho",
 "i": "683e2b86be",
 "r": "Dar el salto de las cafeteras de cápsulas al café en grano recién molido suele tener un gran freno: el espacio. Las cafeteras superautomáticas tradicionales acostumbran a ser aparatos voluminosos que ocupan media encimera. Para solucionar este problema, Cecotec acaba de presentar la Cremmaet Cube Stretta, una nueva…",
-"a": "Fran León",
-"im": -0.55
+"a": "Fran León"
 },
 {
 "k": [
@@ -7365,8 +7535,7 @@
 "d": "2026-12-23T16:14Z",
 "t": "Francia modifica el calendario de las elecciones presidenciales de 2027 tras las críticas recibidas",
 "u": "https://es.euronews.com/2026/12/23/francia-modifica-el-calendario-de-las-elecciones-presidenciales-de-2027-tras-las-criticas-",
-"i": "489645e591",
-"im": 0.15
+"i": "489645e591"
 },
 {
 "k": [
@@ -7383,7 +7552,6 @@
 "i": "8599d39819",
 "r": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more…",
 "a": "Jet Propulsion Laboratory",
-"im": -0.45,
 "c": 1
 },
 {
@@ -7399,8 +7567,7 @@
 "u": "https://www.espinof.com/cine-clasico/no-soporto-navidad-hay-pelicula-que-consigue-reconciliarme-ella-cada-diciembre-todo-clasico-imprescindible-que-gano-oscar",
 "i": "4208f88e62",
 "r": "La Navidad tiene muchos fans, pero también estamos los que preferiríamos saltarnos el mes de diciembre y pasar directamente al 7 de enero. Las luces, los villancicos, los anuncios de perfumes, las reuniones familiares, las comidas interminables y esa obligación colectiva de estar felices durante varias semanas pueden…",
-"a": "Belén Prieto",
-"im": -0.6
+"a": "Belén Prieto"
 },
 {
 "k": [
@@ -7416,8 +7583,7 @@
 "u": "https://www.xataka.com/movilidad/camion-electrico-promete-baterias-millon-kilometros-chino-ha-recorrido-70-000-kilometros-europa",
 "i": "7f94d9cc67",
 "r": "El pasado mes de febrero, SuperPanther echaba a andar en Europa. Era la culminación de un trabajo que había comenzado cuatro años antes cuando la start-up se presentó al mundo. Con capital chino, el objetivo ha sido el de entrar en el mercado del camión eléctrico en Europa. Y la apuesta parece, de momento, estar…",
-"a": "Alberto de la Torre",
-"im": 0.35
+"a": "Alberto de la Torre"
 },
 {
 "k": [
@@ -7434,7 +7600,6 @@
 "i": "d3ab3e51d9",
 "r": "Un análisis de 2,5 millones de artículos publicados entre 2020 y 2025 revela que los errores generados por modelos de lenguaje no solo contaminan la bibliografía académica, sino que acreditan de forma desproporcionada a investigadores consolidados y mayoritariamente hombres.",
 "a": "Antonio Villarreal",
-"im": 0.8,
 "c": 1
 },
 {
@@ -7451,7 +7616,6 @@
 "i": "3cf78f278a",
 "r": "La nueva presidenta de la Cámara Baja, apenas unas horas después de ser designada para su cargo, tomó la decisión de destituir a Fernando Galindo, que ocupaba el cargo desde noviembre de 2023 El PP de Ayuso postula para el Constitucional a la letrada mayor del Senado por indicación de Feijóo",
 "a": "Daniel Ríos",
-"im": 1.0,
 "c": 1
 },
 {
@@ -7463,8 +7627,7 @@
 "d": "2026-12-23T15:58Z",
 "t": "Nepal repatría a 4 cascos azules muertos por artillería israelí en Siria y exige una investigación a fondo",
 "u": "https://es.euronews.com/2026/12/23/nepal-repatria-4-cascos-azules-muertos-artilleria-israeli-siria-exige-investigacion-fondo",
-"i": "a18ef04866",
-"im": 1.5
+"i": "a18ef04866"
 },
 {
 "k": [
@@ -7478,7 +7641,6 @@
 "i": "6acb6d16d5",
 "r": "De confirmarse, la de Felix Cassel es la más reciente de una serie de contrataciones polémicas por parte del gobierno regional de extrema derecha de Alemania Quién es quién en el gobierno de AfD: un señalado por los servicios secretos, un antiguo neonazi y un miembro de la CDU",
 "a": "Kate Connolly",
-"im": 0.55,
 "c": 1
 },
 {
@@ -7494,7 +7656,6 @@
 "i": "9a7fbc32d1",
 "r": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up…",
 "a": "HQ Web Team",
-"im": 0.45,
 "c": 1
 },
 {
@@ -7506,8 +7667,7 @@
 "d": "2026-12-23T15:47Z",
 "t": "La organización PETA pide al Norad que el trineo de Papá Noel en su página web sea eléctrico y sin renos",
 "u": "https://es.euronews.com/2026/12/23/la-organizacion-peta-pide-al-norad-que-el-trineo-de-papa-noel-en-su-pagina-web-sea-electri",
-"i": "0661ed1431",
-"im": 0.6
+"i": "0661ed1431"
 },
 {
 "k": [
@@ -7519,8 +7679,7 @@
 "t": "El sello ovalado en los envases de carne indica el último establecimiento por el que pasó la carne, que no siempre coincide con la provincia donde se ha criado",
 "u": "https://maldita.es/desinfo/20261223/se-puede-saber-en-que-matadero-se-sacrifico-un-animal-por-el-inicio-del-codigo-del-etiquetado/",
 "i": "b73c138831",
-"r": "Las opiniones y puntos de vista expresados solo comprometen a su(s) autor(es) y no reflejan necesariamente los de la Unión Europea. Ni la Unión Europea ni la autoridad otorgante pueden ser considerados responsables de ellos.",
-"im": 0.6
+"r": "Las opiniones y puntos de vista expresados solo comprometen a su(s) autor(es) y no reflejan necesariamente los de la Unión Europea. Ni la Unión Europea ni la autoridad otorgante pueden ser considerados responsables de ellos."
 },
 {
 "k": [
@@ -7531,8 +7690,7 @@
 "d": "2026-12-23T15:42Z",
 "t": "Los bombardeos contra los puentes parten Zaporiyia en dos y convierten un trayecto de 20 minutos en 5 horas",
 "u": "https://es.euronews.com/2026/12/23/bombardeos-contra-puentes-parten-zaporiyia-dos-convierten-trayecto-20-minutos-5-horas",
-"i": "991c900830",
-"im": 0.6
+"i": "991c900830"
 },
 {
 "k": [
@@ -7547,8 +7705,7 @@
 "u": "https://www.3djuegos.com/tv-series/noticias/mejores-peliculas-clint-eastwood-donde-verlas-streaming-western-a-sus-grandes-obras-maestras-como-director",
 "i": "7dd3840187",
 "r": "Clint Eastwood se ha despedido dejando atrás una larga filmografía tanto como actor como director. El que durante años fue uno de los rostros más reconocibles del wéstern demostró que tenía mucho más que ofrecer con algunas de las películas más emotivas de las últimas décadas. Y aunque la imagen de él como pistolero…",
-"a": "Raquel Cervantes",
-"im": 0.3
+"a": "Raquel Cervantes"
 },
 {
 "k": [
@@ -7576,8 +7733,7 @@
 "t": "Qué sabemos sobre este vídeo de la policía británica movilizándose para, supuestamente, buscar al responsable de colocar una bandera de Reino Unido en una “zona musulmana”",
 "u": "https://maldita.es/desinfo/20261223/varias-patrullas-de-policia-se-desplazan-a-una-zona-musulmana-en-reino-unido-para-buscar-al-ingles-que-ha-colgado-una-bandera-de-reino-unido-en-un-poste/",
 "i": "2d1f6f8f6d",
-"r": "Las imágenes difundidas en diciembre de 2026 y las de la manifestación de ‘Raise the colours’ muestran a las mismas personas y el mismo lugar nevado.",
-"im": 0.6
+"r": "Las imágenes difundidas en diciembre de 2026 y las de la manifestación de ‘Raise the colours’ muestran a las mismas personas y el mismo lugar nevado."
 },
 {
 "k": [
@@ -7606,9 +7762,7 @@
 "t": "Qué sabemos sobre el incendio de coches almacenados en el Puerto de El Musel (Gijón) durante la borrasca Diane: según el puerto, todos eran híbridos",
 "u": "https://maldita.es/desinfo/20261223/la-fuerza-del-mar-arranco-60-metros-de-hormigon-del-espigon-del-puerto-de-gijon-antes-del-incendio-que-afecto-a-cientos-de-coches-electricos-chinos/",
 "i": "1dc4babb14",
-"r": "El 20 de diciembre, el Ayuntamiento de Gijón habló de “vehículos eléctricos” al activar su plan de emergencias municipal debido al incendio. También, las publicaciones que habían contado el desembarco de “miles de coches” por el fabricante chino BYD en el puerto cuatro días antes del incendio, se habían referido a…",
-"im": 0.6,
-"ev": "357553b892"
+"r": "El 20 de diciembre, el Ayuntamiento de Gijón habló de “vehículos eléctricos” al activar su plan de emergencias municipal debido al incendio. También, las publicaciones que habían contado el desembarco de “miles de coches” por el fabricante chino BYD en el puerto cuatro días antes del incendio, se habían referido a…"
 },
 {
 "k": [
@@ -7634,8 +7788,7 @@
 "d": "2026-12-23T15:04Z",
 "t": "Kos defiende que la próxima ampliación de la UE debe evitar \"caballos de Troya\" que paralicen al bloque",
 "u": "https://es.euronews.com/2026/12/23/kos-defiende-que-la-proxima-ampliacion-de-la-ue-debe-evitar-caballos-de-troya-que-paralice",
-"i": "73f7a4606e",
-"im": 1.05
+"i": "73f7a4606e"
 },
 {
 "k": [
@@ -7650,8 +7803,7 @@
 "u": "https://www.espinof.com/directores-y-guionistas/clint-eastwood-siempre-sera-vaquero-que-me-crie-esta-pelicula-fue-que-me-hizo-enamorarme-su-cine",
 "i": "074ec034b0",
 "r": "Mi relación con el cine de Clint Eastwood empezó mucho antes de que supiera quién era. Durante mi infancia, las películas del Oeste formaban parte de esos planes tranquilos en casa de mi abuela, donde los westerns aparecían una y otra vez en la televisión.",
-"a": "Belén Prieto",
-"im": 0.3
+"a": "Belén Prieto"
 },
 {
 "k": [
@@ -7666,8 +7818,7 @@
 "u": "https://spectrum.ieee.org/top-robots-stories-2026",
 "en": 1,
 "i": "255f9c2c52",
-"a": "Evan Ackerman",
-"im": -0.7
+"a": "Evan Ackerman"
 },
 {
 "k": [
@@ -7681,8 +7832,7 @@
 "t": "Sí, PP y Vox han aprobado eliminar tres impuestos medioambientales en Andalucía",
 "u": "https://maldita.es/desinfo/20261223/pp-y-vox-eliminan-tres-impuestos-medioambientales-en-andalucia-que-gravaban-las-emisiones-de-gases-a-la-atmosfera-los-vertidos-a-las-aguas-litorales-y-las-bolsas-de-plastico-de-un-solo-uso/",
 "i": "4d5e6b8fbd",
-"r": "El diputado de Vox Javier Cortés Lucena defendió estas medidas durante el pleno señalando que van a suponer un “ahorro de tres millones de euros”. Carolina España (PP), la consejera de Economía, Hacienda y Fondos Europeos de la Junta de Andalucía, señaló que su eliminación “apenas afecta” a los ingresos…",
-"im": 0.6
+"r": "El diputado de Vox Javier Cortés Lucena defendió estas medidas durante el pleno señalando que van a suponer un “ahorro de tres millones de euros”. Carolina España (PP), la consejera de Economía, Hacienda y Fondos Europeos de la Junta de Andalucía, señaló que su eliminación “apenas afecta” a los ingresos…"
 },
 {
 "k": [
@@ -7698,7 +7848,6 @@
 "i": "f1a3013aef",
 "r": "El PP logra 141 diputados, siete más que en las generales, Vox pierde ocho y se queda con 44, mientras el PSOE mantiene sus 117, el Frente Amplio gana uno, hasta los 11, crece EH Bildu hasta los nueve y Junts cae a solo tres El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox",
 "a": "Iñigo Aduriz, Yuly Jara",
-"im": 0.55,
 "c": 1
 },
 {
@@ -7714,8 +7863,7 @@
 "u": "https://www.3djuegos.com/juegos/jujutsu-kaisen-rumble-survivaton/noticias/responsables-vampire-survivors-preparan-videojuego-jujutsu-kaisen-20-personajes-conocemos-a-dos",
 "i": "77bbe4c6bf",
 "r": "En 2021, Poncle nos ofreció uno de los juegos más adictivos del momento: Vampire Survivors. Desde entonces, este tipo de propuestas se han popularizado y ahora será el propio estudio el que lleve a cabo un nuevo juego ni más ni menos que de Jujutsu Kaisen. La reciente Jump Festa 2027 nos ha dejado novedades de Jujutsu…",
-"a": "Raquel Cervantes",
-"im": 0.3
+"a": "Raquel Cervantes"
 },
 {
 "k": [
