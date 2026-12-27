@@ -1,105 +1,105 @@
 {
-"fecha": "2026-12-27T14:31Z",
+"fecha": "2026-12-27T14:42Z",
 "canales": {
 "https://www.3djuegos.com/index.xml": {
 "s": "3dj",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 27,
 "ult": "2026-12-27T14:17Z"
 },
 "https://www.espinof.com/index.xml": {
 "s": "esp",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 20,
 "ult": "2026-12-27T10:00Z"
 },
 "https://www.xataka.com/index.xml": {
 "s": "xat",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 30,
 "ult": "2026-12-27T14:00Z"
 },
 "https://spectrum.ieee.org/customfeeds/feed/all-topics/rss": {
 "s": "iee",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 20,
 "ult": "2026-12-27T14:00Z"
 },
 "https://theconversation.com/es/economia/articles.atom": {
 "s": "tc",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 25,
 "ult": "2026-12-16T12:21Z"
 },
 "https://theconversation.com/es/medicina/articles.atom": {
 "s": "tc",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 25,
 "ult": "2026-12-23T17:49Z"
 },
 "https://theconversation.com/es/ciencia/articles.atom": {
 "s": "tc",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 25,
 "ult": "2026-12-23T18:22Z"
 },
 "https://theconversation.com/es/arte-humanidades/articles.atom": {
 "s": "tc",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 25,
 "ult": "2026-12-23T17:12Z"
 },
 "https://theconversation.com/es/sociedad/articles.atom": {
 "s": "tc",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 25,
 "ult": "2026-12-23T17:51Z"
 },
 "https://theconversation.com/es/medioambiente/articles.atom": {
 "s": "tc",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 25,
 "ult": "2026-12-23T17:16Z"
 },
 "https://www.nasa.gov/feed/": {
 "s": "nasa",
-"ok": 1,
+"ok": 0,
 "bien": "2026-12-27T14:31Z",
 "n": 10,
-"ult": "2026-12-27T05:05Z"
+"ult": "2026-12-27T05:05Z",
+"error": "La web pide que se consulte menos (error 429)",
+"desde": "2026-12-27T14:42Z"
 },
 "https://www.ecb.europa.eu/rss/press.html": {
 "s": "bce",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 15,
 "ult": "2026-12-24T07:00Z"
 },
 "https://www.efsa.europa.eu/en/press/rss": {
 "s": "efsa",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 10,
 "ult": "2026-12-17T15:12Z"
 },
 "https://www.incibe.es/ciudadania/avisos/feed": {
 "s": "inc",
-"ok": 0,
-"bien": "2026-12-27T06:08Z",
+"ok": 1,
+"bien": "2026-12-27T14:42Z",
 "n": 10,
-"ult": "2026-12-22T13:15Z",
-"error": "La web ha devuelto otra página en lugar del canal: puede ser un bloqueo temporal",
-"desde": "2026-12-27T14:31Z"
+"ult": "2026-12-22T13:15Z"
 },
 "https://rss.arxiv.org/rss/cs.RO": {
 "s": "arx",
@@ -113,163 +113,163 @@
 "https://www.agenciasinc.es/feed/Noticias": {
 "s": "sinc",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 40,
 "ult": "2026-12-26T07:00Z"
 },
 "https://www.infocop.es/feed/": {
 "s": "infocop",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 10,
 "ult": "2026-12-23T05:00Z"
 },
 "https://www.psychologicalscience.org/feed": {
 "s": "aps",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 10,
 "ult": "2026-12-18T18:56Z"
 },
 "https://journals.plos.org/mentalhealth/feed/atom": {
 "s": "plosmh",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 20,
 "ult": "2026-12-23T14:00Z"
 },
 "https://maldita.es/feed": {
 "s": "maldita",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 49,
 "ult": "2026-12-25T11:30Z"
 },
 "https://maldita.es/timo/feed": {
 "s": "timo",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 25,
 "ult": "2026-12-18T07:03Z"
 },
 "https://www.cnmv.es/portal/RSS/RSS.asmx/GetDatos?iID=1": {
 "s": "cnmv",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 25,
 "ult": "2026-12-21T12:14Z"
 },
 "https://ec.europa.eu/eurostat/en/search?p_p_id=estatsearchportlet_WAR_estatsearchportlet&p_p_lifecycle=2&p_p_state=maximized&p_p_mode=view&p_p_resource_id=atom&_estatsearchportlet_WAR_estatsearchportlet_collection=CAT_EURNEW": {
 "s": "eustat",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 11,
 "ult": "2026-12-23T10:00Z"
 },
 "https://clientebancario.bde.es/pcb/es/blog/index.rss.html": {
 "s": "bdecb",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 15,
 "ult": "2026-12-22T09:00Z"
 },
 "https://ec.europa.eu/commission/presscorner/api/rss?language=es": {
 "s": "ce",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 4,
 "ult": "2026-12-25T11:29Z"
 },
 "https://es.euronews.com/rss": {
 "s": "eurn",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 50,
-"ult": "2026-12-27T14:26Z"
+"ult": "2026-12-27T14:37Z"
 },
 "https://www.eso.org/public/spain/news/feed/": {
 "s": "eso",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 10,
 "ult": "2026-12-10T08:00Z"
 },
 "https://www.esa.int/rssfeed/Spain": {
 "s": "esaes",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 15,
 "ult": "2026-12-15T16:00Z"
 },
 "https://www.iac.es/es/feed_news": {
 "s": "iac",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 2,
 "ult": "2026-12-21T12:00Z"
 },
 "https://www.eldiario.es/rss/": {
 "s": "eld",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 39,
 "ult": "2026-12-27T13:10Z"
 },
 "https://www.eldiario.es/rss/politica": {
 "s": "eld",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 17,
 "ult": "2026-12-27T12:21Z"
 },
 "https://es.globalvoices.org/feed/": {
 "s": "gv",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 10,
 "ult": "2026-12-27T06:00Z"
 },
 "https://www.boe.es/datosabiertos/api/boe/sumario/": {
 "s": "boe",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
-"n": 0,
-"ult": "2026-12-25T23:00Z"
+"bien": "2026-12-27T14:42Z",
+"n": 10,
+"ult": "2026-12-23T23:00Z"
 },
 "https://www.boe.es/datosabiertos/api/boe/sumario/#tc": {
 "s": "boetc",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 0,
 "ult": "2026-12-20T23:00Z"
 },
 "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/ch.Noticias-Judiciales.formato1/": {
 "s": "pj",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 40,
 "ult": "2026-12-23T12:00Z"
 },
 "https://whc.unesco.org/en/news/rss": {
 "s": "whc",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 10,
 "ult": "2026-12-23T05:00Z"
 },
 "https://www.agenciasinc.es/feed/Sociedad": {
 "s": "sinc",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 40,
 "ult": "2026-12-17T08:00Z"
 },
 "https://es.euronews.com/rss?level=vertical&name=culture": {
 "s": "eurn",
 "ok": 1,
-"bien": "2026-12-27T14:31Z",
+"bien": "2026-12-27T14:42Z",
 "n": 50,
-"ult": "2026-12-27T12:33Z"
+"ult": "2026-12-27T14:37Z"
 }
 }
 }

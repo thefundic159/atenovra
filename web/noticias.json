@@ -1,6 +1,19 @@
 {
-"fecha": "2026-12-27T14:31Z",
+"fecha": "2026-12-27T14:42Z",
 "noticias": [
+{
+"k": [
+"actualidad",
+"historia"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-27T14:37Z",
+"t": "Al menos 9 muertos en una avalancha ante concierto de Tiakola en Camerún",
+"u": "https://es.euronews.com/2026/12/27/al-menos-9-muertos-en-una-avalancha-ante-concierto-de-tiakola-en-camerun",
+"i": "330db4949b",
+"im": 1.05
+},
 {
 "k": [
 "actualidad"
@@ -6284,6 +6297,148 @@
 },
 {
 "k": [
+"sociedad"
+],
+"g": [
+"Justicia"
+],
+"s": "boe",
+"d": "2026-12-23T23:00Z",
+"t": "Resolución de 22 de diciembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 45/2026, de 24 de noviembre, de medidas de promoción del uso del…",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27037",
+"i": "0e7bd6256b",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"sociedad"
+],
+"g": [
+"Justicia"
+],
+"s": "boe",
+"d": "2026-12-23T23:00Z",
+"t": "Resolución de 22 de diciembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones…",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27038",
+"i": "7490e457e7",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"sociedad"
+],
+"g": [
+"Justicia"
+],
+"s": "boe",
+"d": "2026-12-23T23:00Z",
+"t": "Resolución de 22 de diciembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido…",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27039",
+"i": "40318b036f",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"sociedad"
+],
+"g": [
+"Justicia"
+],
+"s": "boe",
+"d": "2026-12-23T23:00Z",
+"t": "Resolución de 22 de diciembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 43/2026, de 24 de noviembre, por el que se prorroga para 2027 la…",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27040",
+"i": "2011b36169",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"sociedad"
+],
+"g": [
+"Justicia"
+],
+"s": "boe",
+"d": "2026-12-23T23:00Z",
+"t": "Resolución de 22 de diciembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo y de…",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27041",
+"i": "dcb28aad7a",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"sociedad"
+],
+"g": [
+"Justicia"
+],
+"s": "boe",
+"d": "2026-12-23T23:00Z",
+"t": "Recurso de inconstitucionalidad n.º 5465-2026, en relación con la Ley 1/2026, de 15 de abril, por la que se habilita a la Comunidad de Madrid para el ejercicio de la acción popular en determinados ámbitos.",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27042",
+"i": "d1dd58397d",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"sociedad"
+],
+"g": [],
+"s": "boe",
+"d": "2026-12-23T23:00Z",
+"t": "Impugnación de disposiciones autonómicas (título V LOTC) n.º 8599-2026, en relación con el apartado 4.10, exceptuando el inciso «no podrán destinarse los fondos públicos concedidos al amparo de esta convocatoria a actuaciones que…",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27043",
+"i": "1cdb288221",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"sociedad"
+],
+"g": [],
+"s": "boe",
+"d": "2026-12-23T23:00Z",
+"t": "Real Decreto 1105/2026, de 22 de diciembre, por el que se establecen la Tarjeta Europea de Discapacidad y la Tarjeta Europea de Estacionamiento para personas con discapacidad.",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27044",
+"i": "7349038c8b",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"sociedad"
+],
+"g": [],
+"s": "boe",
+"d": "2026-12-23T23:00Z",
+"t": "Real Decreto 1106/2026, de 22 de diciembre, por el que se modifica el Estatuto de la Agencia Estatal Consejo Superior de Investigaciones Científicas, aprobado por el Real Decreto 1730/2007, de 21 de diciembre, por el que se crea…",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27045",
+"i": "b765491c96",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"sociedad"
+],
+"g": [],
+"s": "boe",
+"d": "2026-12-23T23:00Z",
+"t": "Orden TED/1383/2026, de 18 de diciembre, por la que se aprueban las cuotas de la Corporación de Reservas Estratégicas de Productos Petrolíferos correspondientes al ejercicio 2027.",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27046",
+"i": "81e315e9d9",
+"r": "",
+"kn": 1
+},
+{
+"k": [
 "espacio"
 ],
 "g": [
@@ -7573,8 +7728,7 @@
 "d": "2026-12-23T14:32Z",
 "t": "Mueren 3 personas al estrellarse un helicóptero que trabajaba en la prevención de aludes en el norte de España",
 "u": "https://es.euronews.com/2026/12/23/mueren-3-personas-al-estrellarse-un-helicoptero",
-"i": "71d67184a8",
-"im": 1.05
+"i": "71d67184a8"
 },
 {
 "k": [
