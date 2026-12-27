@@ -1,0 +1,38 @@
+# Recoge las noticias, las guarda en el repositorio y publica la web.
+# De momento solo se pone en marcha a mano (Actions > Recoger noticias > Run workflow).
+# Para que lo haga sola, quitar las almohadillas de "schedule". Aviso: GitHub apaga los horarios
+# de un repositorio público si pasa 60 días sin ninguna actividad.
+name: Recoger noticias
+on:
+  workflow_dispatch:
+#  schedule:
+#    - cron: '47 6 * * *'
+#      timezone: 'Europe/Madrid'
+#    - cron: '17 9,12,15,18,21 * * *'
+#      timezone: 'Europe/Madrid'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: recoger
+  cancel-in-progress: false
+jobs:
+  recoger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: Leer las fuentes
+        run: python3 recoger.py ${{ (github.event_name == 'schedule' && github.event.schedule != '47 6 * * *') && '--rapido' || '' }}
+      - name: Guardar lo recogido
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add web datos
+          git diff --cached --quiet || git commit -m "Noticias del $(TZ=Europe/Madrid date '+%d/%m/%Y %H:%M')"
+          git pull --rebase origin main
+          git push
+  publicar:
+    needs: recoger
+    uses: ./.github/workflows/publicar.yml
