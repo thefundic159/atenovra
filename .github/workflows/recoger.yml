@@ -1,15 +1,14 @@
 # Recoge las noticias, las guarda en el repositorio y publica la web.
-# De momento solo se pone en marcha a mano (Actions > Recoger noticias > Run workflow).
-# Para que lo haga sola, quitar las almohadillas de "schedule". Aviso: GitHub apaga los horarios
-# de un repositorio público si pasa 60 días sin ninguna actividad.
+# Una recogida completa cada mañana y varias rápidas durante el día. También se puede lanzar a mano (Actions > Recoger noticias > Run workflow).
+# GitHub apaga los horarios de un repositorio público si pasa 60 días sin ninguna actividad. Cada recogida guarda aquí lo nuevo.
 name: Recoger noticias
 on:
   workflow_dispatch:
-#  schedule:
-#    - cron: '47 6 * * *'
-#      timezone: 'Europe/Madrid'
-#    - cron: '17 9,12,15,18,21 * * *'
-#      timezone: 'Europe/Madrid'
+  schedule:
+    - cron: '47 6 * * *'
+      timezone: 'Europe/Madrid'
+    - cron: '17 9,12,15,18,21 * * *'
+      timezone: 'Europe/Madrid'
 permissions:
   contents: write
   pages: write
