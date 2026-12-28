@@ -1,6 +1,687 @@
 {
-"fecha": "2026-12-27T20:49Z",
+"fecha": "2026-12-28T06:42Z",
 "noticias": [
+{
+"k": [
+"ciencia"
+],
+"g": [
+"Clima"
+],
+"s": "tc",
+"d": "2026-12-28T06:41Z",
+"t": "Ejemplos históricos que muestran que sí es posible que los gobiernos cumplan sus metas climáticas",
+"u": "https://theconversation.com/ejemplos-historicos-que-muestran-que-si-es-posible-que-los-gobiernos-cumplan-sus-metas-climaticas-298408",
+"i": "219045393e",
+"r": "Para mitigar el cambio climático, es necesario alcanzar los objetivos de reducción de emisiones. Aunque parezca un reto difícil de lograr, la historia arroja ejemplos de que es posible conseguirlo.",
+"a": "Jerónimo Torres Porras, Profesor Titular del Departamento de Didácticas Específicas, Universidad de Córdoba",
+"kn": 1
+},
+{
+"k": [
+"salud"
+],
+"g": [],
+"s": "tc",
+"d": "2026-12-28T06:38Z",
+"t": "Hacemos capturas de pantalla para no olvidar, pero pueden conseguir lo contrario",
+"u": "https://theconversation.com/hacemos-capturas-de-pantalla-para-no-olvidar-pero-pueden-conseguir-lo-contrario-292020",
+"i": "552cb79553",
+"r": "El problema surge cuando confundimos almacenar información con haberla aprendido: guardar una copia no garantiza que nuestro cerebro haya construido también una representación duradera de ella.",
+"a": "Oliver Serrano León, Director y profesor del Máster de Psicología General Sanitaria, Universidad Europea",
+"kn": 1
+},
+{
+"k": [
+"historia"
+],
+"g": [
+"Antigüedad"
+],
+"s": "tc",
+"d": "2026-12-28T06:37Z",
+"t": "La otra mitad del romance: lo que Rilke dejó en las letras españolas",
+"u": "https://theconversation.com/la-otra-mitad-del-romance-lo-que-rilke-dejo-en-las-letras-espanolas-298152",
+"i": "41b25f5841",
+"r": "Rilke se enamoró de España y España le correspondió. Conocemos bien la huella que nuestro arte y nuestros paisajes dejaron en su obra. Mucho menos, sin embargo, la que él dejó en nuestras letras.",
+"a": "María-José Varela Salinas, Profesora Titular de Universidad en Traducción e Interpretación, Universidad de Málaga",
+"kn": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-28T06:36Z",
+"t": "Vodafone confirma un ciberataque con acceso no autorizado a los datos de casi 25.000 clientes en el Reino Unido",
+"u": "https://www.xataka.com/telecomunicaciones/vodafone-confirma-ciberataque-acceso-no-autorizado-a-datos-casi-25-000-clientes-reino-unido",
+"i": "f7dde9270e",
+"r": "Sigue la oleada de ciberataques: Vodafone ha confirmado que el pasado 22 de diciembre detectó un acceso no autorizado a \"información limitada\" de algunos clientes, como explicaba un portavoz de la teleco y recoge ITV News. Detalla que en ese momento desconectó inmediatamente los sistemas afectados y que avisó a…",
+"a": "Eva R. de Luis",
+"im": 0.8,
+"ev": "f7dde9270e"
+},
+{
+"k": [
+"actualidad",
+"sociedad"
+],
+"g": [],
+"s": "tc",
+"d": "2026-12-28T06:34Z",
+"t": "Arancha González Laya: “Vivimos en un momento de poder desbocado”",
+"u": "https://theconversation.com/arancha-gonzalez-laya-vivimos-en-un-momento-de-poder-desbocado-299325",
+"i": "c2d87b57dc",
+"r": "Arancha González Laya analiza en esta entrevista publicada originalmente en ‘Telos’ el retorno del Estado nación imperialista y reclama para Europa defensa común y regulación de algoritmos.",
+"a": "Lola Delgado, Editora de Política y Sociedad, The Conversation",
+"im": 0.25
+},
+{
+"k": [
+"actualidad",
+"sociedad"
+],
+"g": [
+"Migración"
+],
+"s": "tc",
+"d": "2026-12-28T06:34Z",
+"t": "Síndrome de deportabilidad: cómo afecta a la salud de los migrantes el riesgo de ser deportado",
+"u": "https://theconversation.com/sindrome-de-deportabilidad-como-afecta-a-la-salud-de-los-migrantes-el-riesgo-de-ser-deportado-252135",
+"i": "d223654988",
+"r": "La violencia institucional contra migrantes impacta en la salud de las personas y afecta al entorno social. El miedo a la deportación se extiende por Estados Unidos, Europa y el territorio español.",
+"a": "María José Aguilar Idáñez, Catedrática de Trabajo Social y Servicios Sociales, Universidad de Castilla-La Mancha; Daniel Buraschi, Research scientist, Universidad de La Laguna",
+"kn": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PC"
+],
+"s": "3dj",
+"d": "2026-12-28T06:30Z",
+"t": "Desde que me obsesioné con el ajedrez, no he dejado de pensar en Valve. Creo que han entendido mejor que nadie qué hace que un juego viva para siempre",
+"u": "https://www.3djuegos.com/juegos/deadlock-valve/noticias/que-me-obsesione-ajedrez-no-he-dejado-pensar-valve-creo-que-han-entendido-mejor-que-nadie-que-hace-que-juego-viva-para-siempre",
+"i": "c9d6b6d906",
+"r": "La última vez que el ajedrez recibió un ‘parche de balance’ fue alrededor del siglo XVI. En aquella época se estableció definitivamente la idea de que los peones pudieran avanzar dos casillas en su primer movimiento y empezó a popularizarse la norma de la captura al paso. Desde aquella ‘update’ han pasado unos…",
+"a": "Bruno Ouviña",
+"im": 0.3
+},
+{
+"k": [
+"actualidad",
+"salud"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-28T06:30Z",
+"t": "Tecnología sanitaria en 2026: del espejo de longevidad al robot cirujano",
+"u": "https://es.euronews.com/2026/12/28/tecnologia-sanitaria-en-2026-del-espejo-de-longevidad-al-robot-cirujano",
+"i": "a6139acd29",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-28T06:00Z",
+"t": "Últimas noticias | 28 diciembre 2026 - Mañana",
+"u": "https://es.euronews.com/video/2026/12/28/ultimas-noticias-28-diciembre-2026-manana",
+"i": "cddc3a04a4",
+"im": -0.3,
+"ev": "cddc3a04a4"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-28T06:00Z",
+"t": "Grand Voyager en 2026: nuestros episodios favoritos del año",
+"u": "https://es.euronews.com/2026/12/28/grand-voyager-en-2026-nuestros-episodios-favoritos-del-ano",
+"i": "a7cce0c05d",
+"im": -0.3
+},
+{
+"k": [
+"actualidad",
+"sociedad"
+],
+"g": [],
+"s": "gv",
+"d": "2026-12-28T06:00Z",
+"t": "Lo que los medios estatales de China piden a un torneo de fútbol que demuestre",
+"u": "https://es.globalvoices.org/2026/12/28/lo-que-los-medios-estatales-de-china-piden-a-un-torneo-de-futbol-que-demuestre/",
+"i": "fc6b61d617",
+"r": "La Copa Atush recurre al profundo amor por el fútbol que existe en la región uigur. Su cobertura oficial nos revela qué historias quieren las autoridades chinas que el público vea.",
+"a": "Asiye Uyghur",
+"im": 0.45,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PlayStation",
+"Xbox"
+],
+"s": "3dj",
+"d": "2026-12-28T05:46Z",
+"t": "Star Wars tardó mucho en humanizar a los soldados clon, pero hace 20 años un videojuego ya había conseguido que nos importaran",
+"u": "https://www.3djuegos.com/retro-gaming/noticias/star-wars-tardo-mucho-humanizar-a-soldados-clon-hace-20-anos-videojuego-habia-conseguido-que-nos-importaran",
+"i": "99eddcc76f",
+"r": "No vamos a decir que estamos acostumbrados a ver historias del universo Star Wars protagonizadas por soldados clon, pero sí que es cierto que en los últimos tiempos cada vez ha habido más. Que uno de mis hijos esté empezando a aficionarse a los productos de animación y de LEGO relacionados con la propiedad intelectual…",
+"a": "Álvaro Castellano",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eurn",
+"d": "2026-12-28T05:15Z",
+"t": "De Trump a Meloni: las 6 grandes incógnitas políticas de 2027 que preocupan a los inversores",
+"u": "https://es.euronews.com/2026/12/28/elecciones-y-batallas-politicas-que-pueden-sacudir-los-mercados-en-2027",
+"i": "abbe21db05",
+"im": 0.6
+},
+{
+"k": [
+"espacio"
+],
+"g": [
+"Luna"
+],
+"s": "nasa",
+"d": "2026-12-28T05:05Z",
+"t": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+"u": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+"en": 1,
+"i": "1445880b7e",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PlayStation",
+"Nintendo",
+"PC"
+],
+"s": "3dj",
+"d": "2026-12-28T05:01Z",
+"t": "La historia de cómo el dinero de Nintendo acabó en un juego de PlayStation destinado a plantar cara al PC",
+"u": "https://www.3djuegos.com/playstation/noticias/historia-como-dinero-nintendo-acabo-juego-playstation-le-plantase-cara-al-pc",
+"i": "ae59e4dca8",
+"r": "Si eres de los que gritaba a un micrófono para que Pikachu hiciese cucamonadas en Hey You, Pikachu! o arrancabas árboles para que el surrealista Doshin the Giant se ganase el favor de los habitantes de la isla, le debes mucho a una compañía que probablemente no te suene lo más mínimo: Marigul. De todas las marcianadas…",
+"a": "Rubén Márquez",
+"im": 0.3
+},
+{
+"k": [
+"espacio"
+],
+"g": [],
+"s": "nasa",
+"d": "2026-12-28T05:01Z",
+"t": "Counting Down to 2027: Four",
+"u": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+"en": 1,
+"i": "0ef8fb451a",
+"r": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+"im": 0.45,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eurn",
+"d": "2026-12-28T05:01Z",
+"t": "El 2026 en imágenes: los 14 momentos que marcaron un año de cambios políticos, históricos y sociales",
+"u": "https://es.euronews.com/2026/12/28/2026-imagenes-10-momentos-marcaron-cambios-politicos-historicos-sociales",
+"i": "9cf0e0dfbe",
+"im": 1.05
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "eld",
+"d": "2026-12-28T05:01Z",
+"t": "Casi 20 años de cortes de luz en el Distrito Norte de Granada: los vecinos que pagan siguen quedándose a oscuras",
+"u": "https://www.eldiario.es/andalucia/granada/20-anos-cortes-luz-distrito-norte-granada-vecinos-pagan-siguen-quedandose-oscuras_1_13700121.html",
+"i": "cb615a1349",
+"r": "Mientras Endesa apunta a que cada día detecta 13 enganches ilegales para plantaciones de marihuana, quienes habitan este distrito rechazan el estigma de la droga y piden más implicación a todas las partes para que el problema se resuelva definitivamente Hemeroteca - Marihuana, fraude eléctrico y “sensación de abandono”, el caldo de cultivo tras los cortes de luz en barrios de Andalucía",
+"a": "Álvaro López",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-28T05:01Z",
+"t": "'Gernika Anabasa', un proyecto artístico por el aniversario del bombardeo nazi de Gernika que se estrenará en Nueva York",
+"u": "https://www.eldiario.es/euskadi/gernika-anabasa-proyecto-artistico-aniversario-bombardeo-nazi-gernika-estrenara-nueva-york_1_13760733.html",
+"i": "0ff19db8e9",
+"r": "El proyecto plantea \"un lenguaje escénico propio, construido para esta obra, que aborda la memoria colectiva y la experiencia humana del bombardeo desde una perspectiva artística contemporánea\" José Luis Arenillas, el hombre del POUM al frente de la Sanidad Militar de Euzkadi ejecutado por orden directa de Franco",
+"a": "elDiario.es Euskadi",
+"im": -0.25,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Anime"
+],
+"s": "3dj",
+"d": "2026-12-28T04:16Z",
+"t": "El videojuego de Los diarios de la boticaria nació con una idea: hacer un Atelier protagonizado por Maomao",
+"u": "https://www.3djuegos.com/manga-anime/noticias/videojuego-diarios-boticaria-nacio-idea-hacer-atelier-protagonizado-maomao",
+"i": "c49273bd8a",
+"r": "La asociación de Gust con Los diarios de la boticaria tiene muchísimo sentido si tenemos en cuenta que el estudio de la saga Atelier lleva 30 años desarrollando aventuras en las que recolectar plantar, mezclar ingredientes y elaborar pociones era algo habitual. Ahora, de la mano de Koei Tecmo y TOHO Games llega un…",
+"a": "Raquel Cervantes",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eurn",
+"d": "2026-12-27T22:50Z",
+"t": "Las profecías de Nostradamus de 2027: fuego, crisis financiera y crisis política",
+"u": "https://es.euronews.com/2026/12/27/las-profecias-de-nostradamus-de-2027-fuego-crisis-financiera-y-crisis-politica",
+"i": "bf7429207d",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-27T22:50Z",
+"t": "Un programa científico en Grecia rescata y libera en el mar Egeo a crías de rayas de especies en peligro",
+"u": "https://es.euronews.com/2026/12/27/rograma-cientifico-grecia-rescata-libera-mar-egeo-crias-rayas-especies-peligro",
+"i": "c26cddf647",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-27T22:01Z",
+"t": "La Policía considera al empresario de la ampliación del Puerto de València como \"implicado\" en la trama de la narcoestiba",
+"u": "https://www.eldiario.es/comunitat-valenciana/policia-considera-empresario-ampliacion-puerto-valencia-implicado-trama-narcoestiba_1_13757229.html",
+"i": "0d48831538",
+"r": "La UDYCO adjudica a Francisco Lorente el apodo de 'Gran Jefe' y concluye que trató de colocar a un sobrino en la estiba, según se desprende de las conversaciones telefónicas intervenidas Anticorrupción sigue investigando la red narcoportuaria en València con la \"eficaz\" ayuda de los empresarios detenidos",
+"a": "Lucas Marco",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-27T22:01Z",
+"t": "Antifraude confirma irregularidades en Vaersa por la colocación “a dedo” de una periodista que trabajaba para el PP",
+"u": "https://www.eldiario.es/comunitat-valenciana/antifraude-confirma-irregularidades-vaersa-colocacion-dedo-periodista-trabajaba-pp_1_13760396.html",
+"i": "e620aa5d40",
+"r": "La Agencia concluye que la segunda subdirección de la empresa pública no estaba contemplada en la regulación estatutaria y que no queda acreditada la naturaleza de alta dirección del puesto; la portavoz adjunta de Compromís, Isaura Navarro, autora de la denuncia, afirma que se trata de un nuevo caso de \"enchufismo del PP\" Compromís denuncia ante Antifraude irregularidades en Vaersa por la colocación “a dedo” de una periodista que trabajaba para el PP",
+"a": "Carlos Navarro Castelló",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Anime",
+"Cine y series"
+],
+"s": "3dj",
+"d": "2026-12-27T21:30Z",
+"t": "El anime que hizo el director de Ataque a los Titanes después de trabajar en Shingeki cumple 10 años y tendrá un nuevo videojuego",
+"u": "https://www.3djuegos.com/manga-anime/noticias/anime-que-hizo-director-ataque-a-titanes-despues-trabajar-shingeki-cumple-10-anos-tendra-nuevo-videojuego",
+"i": "b68bcad24b",
+"r": "En pleno furor por Ataque a los Titanes, Wit Studio se embarcó en un nuevo proyecto, algo menos sonado, pero también interesante. Se trataba de Kabaneri of the Iron Fortress, una serie que tenía algunos rasgos en común con la obra de Isayama, pero que se centraba en un apocalipsis zombi con estética steampunk. Ahora…",
+"a": "Raquel Cervantes",
+"im": 0.75
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eurn",
+"d": "2026-12-27T21:21Z",
+"t": "Radomir Saičić, candidato del movimiento estudiantil, arrasa en las elecciones presidenciales de Serbia",
+"u": "https://es.euronews.com/2026/12/27/el-movimiento-estudiantil-serbio-ganador-candidato",
+"i": "f74ebc7165",
+"im": 1.05,
+"ev": "f74ebc7165"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2026-12-27T21:00Z",
+"t": "Un Caricom dividido pide a Estados Unidos \"abstenerse\" de invadir Cuba",
+"u": "https://es.euronews.com/2026/12/27/un-caricom-dividido-pide-a-estados-unidos-abstenerse-de-invadir-cuba",
+"i": "2984e14bb3",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-27T20:56Z",
+"t": "Feijóo llega a la ronda de consultas sin un acuerdo con Vox que ofrecer al rey",
+"u": "https://www.eldiario.es/politica/feijoo-llega-ronda-consultas-acuerdo-vox-ofrecer-rey_1_13758203.html",
+"i": "b6f9ed2929",
+"r": "Las derechas mantienen su negociación secreta, posponen el pacto a 2027 y dejan en el aire la entrada de los ultras en el Gobierno, divididos internamente sobre una posible coalición, mientras ambos avanzan en su toma de control de las instituciones tras el 29N El Mensaje de Navidad - El rey reclama \"proteger los derechos básicos de los inmigrantes\" en plena ofensiva de las derechas",
+"a": "Aitor Riveiro",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"economia"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-27T20:56Z",
+"t": "Un ministrable de Vox ataca la “invasión” de la energía solar mientras su familia ingresa millones con plantas fotovoltaicas",
+"u": "https://www.eldiario.es/economia/ministrable-vox-ataca-invasion-energia-solar-familia-ingresa-millones-plantas-fotovoltaicas_1_13753701.html",
+"i": "128b07a18a",
+"r": "Cinco empresas que administra la esposa del diputado Ricardo Chamorro facturan millones con la fotovoltaica; crítico con \"las invasiones de placas\" en zonas rurales, suena como titular de Agricultura Del renacer nuclear a la incógnita del uranio y el ‘fracking’: la política energética que promueven PP y Vox",
+"a": "Antonio M. Vélez",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"España"
+],
+"s": "eld",
+"d": "2026-12-27T20:56Z",
+"t": "Un informe del Gobierno de Ayuso reconoce que Madrid es la comunidad que menos invierte por alumno",
+"u": "https://www.eldiario.es/madrid/informe-gobierno-ayuso-reconoce-madrid-comunidad-invierte-alumno_1_13753524.html",
+"i": "b98024d4ea",
+"r": "El documento se ha publicado en pleno conflicto de la consejería con los profesores y educadoras de infantil que continúan en huelga y constata que, además, Madrid es la región con las ratios más altas y donde las familias gastan más dinero en enseñanza Madrid cierra un trimestre marcado por una huelga educativa encallada y con alumnos sin notas",
+"a": "África Gelardo Arrebola, Daniel Sánchez Caballero",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"economia"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-27T20:56Z",
+"t": "La edad de jubilación llega a los 67 años: las novedades en las pensiones de 2027",
+"u": "https://www.eldiario.es/economia/edad-jubilacion-llega-67-anos-novedades-pensiones-2027_1_13756161.html",
+"i": "e76ac1bee1",
+"r": "Este año finaliza la ampliación progresiva de la edad legal de retiro acordada en la reforma de 2011 y se avanza en más novedades, además de desplegarse la subida del 3,5% aprobada por el Gobierno Así aumentan todas las pensiones: las mínimas, no contributivas, máxima y el complemento contra la brecha de género",
+"a": "Laura Olías",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-27T20:56Z",
+"t": "Un dossier del PP sobre corrupción, los líos de su entorno y la guerra interna complican la candidatura de Pérez Llorca a la Generalitat",
+"u": "https://www.eldiario.es/comunitat-valenciana/politica/dossier-pp-corrupcion-lios-entorno-guerra-interna-complican-candidatura-perez-llorca-generalitat_1_13755759.html",
+"i": "3cea2cb09b",
+"r": "Miembros de la dirección inician consultas informales con barones del PP valenciano para estudiar si designan al actual jefe del Consell como cabeza de cartel para el 23 de mayo o buscan un plan b para liderar las listas autonómicas El dosier “confidencial” que cuestiona la candidatura de Pérez Llorca: sospechas y espionaje a su “núcleo duro” en el PP",
+"a": "Sergi Pitarch",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"Migración"
+],
+"s": "eld",
+"d": "2026-12-27T20:56Z",
+"t": "El guardia civil que se enfrentó a la Policía para salvar migrantes en Ceuta: \"Que no se queden, pero que tampoco se mueran\"",
+"u": "https://www.eldiario.es/politica/guardia-civil-enfrento-policia-salvar-migrantes-ceuta-no-queden-mueran_1_13755994.html",
+"i": "77710a4224",
+"r": "Los audios de las declaraciones del teniente coronel de la Guardia Civil y del inspector jefe de la Policía que declararon el 26 de octubre en la Audiencia Nacional revelan dos conceptos de la seguridad ciudadana y del servicio público La secretaria de Estado de Seguridad declara ante la Audiencia Nacional que el CNI no le alertó de la entrada masiva en Ceuta",
+"a": "Pedro Águeda",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "eld",
+"d": "2026-12-27T20:56Z",
+"t": "Tras la pista de las mujeres que secuestraron autobuses en Santa Coloma: \"Merecen estar en la memoria colectiva\"",
+"u": "https://www.eldiario.es/catalunya/pista-mujeres-secuestraron-autobuses-santa-coloma-merecen-memoria-colectiva_1_13735519.html",
+"i": "520cc5874b",
+"r": "La periodista Odei A.-Etxearte pone nombre y homenajea en 'Les Segrestadores' a una generación de mujeres que lucharon por la dignidad de los barrios de Les Oliveres y Can Franquesa La lucha de los vecinos que dibujaron su ciudad frente al desarrollismo franquista",
+"a": "Oriol Solé Altimira",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eld",
+"d": "2026-12-27T20:56Z",
+"t": "A Putin se le atraviesa el Donbás y Ucrania contraataca en un mal año para Rusia en el frente",
+"u": "https://www.eldiario.es/internacional/putin-le-atraviesa-donbas-ucrania-contraataca-mal-ano-rusia-frente_1_13757832.html",
+"i": "1b1ef9083a",
+"r": "Moscú ha perdido la iniciativa en el campo de batalla, donde Kiev consigue los mejores resultados desde 2023, al tiempo que sufre el peor invierno en la retaguardia ¿Pretende Rusia atacar Europa? Esto es lo que creen los servicios de espionaje",
+"a": "Albert Sort Creus",
+"im": 1.0,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eld",
+"d": "2026-12-27T20:56Z",
+"t": "El giro hacia la derecha nacionalista en Europa frena los sueños del Reino Unido de volver a la UE",
+"u": "https://www.eldiario.es/internacional/giro-derecha-nacionalista-europa-frena-suenos-reino-unido-volver-ue_1_13753319.html",
+"i": "b12b99547c",
+"r": "Andy Burnham reconoce que la incertidumbre sobre qué partidos gobernarán en Europa en 2027 dificulta sus planes y ya está preocupado por lo que puede suponer la coalición de PP y Vox para el acuerdo post-Brexit sobre Gibraltar Burnham promete cambiar Reino Unido con mas vivienda pública, eliminar la Cámara de los Lores y revisar el Brexit",
+"a": "María Ramírez",
+"im": 1.0,
+"c": 1
+},
+{
+"k": [
+"sociedad",
+"actualidad"
+],
+"g": [
+"Justicia",
+"Política"
+],
+"s": "eld",
+"d": "2026-12-27T20:56Z",
+"t": "La Justicia decide si el Gobierno debe analizar el daño que la pesca de arrastre causa en zonas protegidas",
+"u": "https://www.eldiario.es/sociedad/justicia-decide-si-gobierno-debe-analizar-dano-pesca-arrastre-causa-zonas-protegidas_1_13751009.html",
+"i": "fc70f55e4b",
+"r": "La organización Oceana tiene abiertos tres procesos judiciales para que los magistrados obliguen al Ejecutivo a evaluar el impacto ambiental antes de que los buques utilicen una técnica que los científicos califican como \"la más destructiva\" La fiebre por pescar un crustáceo antártico acaba con un científico arrestado por Rusia por alta traición",
+"a": "Raúl Rejón",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-27T20:56Z",
+"t": "Los vertidos tóxicos que van a Doñana impiden regar 1.700 hectáreas de cultivos y fuerzan una obra urgente para salvarlos",
+"u": "https://www.eldiario.es/sevilla/vertidos-toxicos-donana-impiden-regar-1-700-hectareas-cultivos-fuerzan-obra-urgente-salvarlos_1_13746385.html",
+"i": "aba55859ee",
+"r": "La Confederación Hidrográfica apela a una \"situación de extrema urgencia\" por el mal estado del Guadiamar, prohíbe usar sus aguas y hace una canalización para que lleguen recursos del Guadalquivir Agua contaminada con metales pesados de la vieja mina de Aznalcóllar se filtra al Guadiamar y llega hasta Doñana",
+"a": "Antonio Morente",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"sociedad",
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-27T20:56Z",
+"t": "¿Cómo afecta a tu cuerpo que te hagan una tomografía por emisión de positrones o PET?",
+"u": "https://www.eldiario.es/sociedad/afecta-cuerpo-hagan-tomografia-emision-positrones-pet_1_13743706.html",
+"i": "5b723b4cd4",
+"r": "Esta prueba diagnóstica nos permite ver cómo son nuestros órganos y tejidos y detectar, por ejemplo, si existe alguna lesión — Pregunta enviada por Gerardo Sanz Olmo",
+"a": "Rebeca Pintado Garrido",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-27T20:56Z",
+"t": "La empresa que dirige una exdiputada del PP, obligada a pagar los 345.000 euros que no cotizó por sus 'kellys' en Tenerife",
+"u": "https://www.eldiario.es/canariasahora/tribunales/empresa-dirige-exdiputada-pp-obligada-pagar-345-000-euros-no-cotizo-kellys-tenerife_1_13751598.html",
+"i": "25208eee01",
+"r": "Carmen Álvarez-Arenas, diputada del PP hasta 2017, dirige Genser SL. Esta compañía y Be Live Hotels incurrieron en una cesión ilegal de camareras de piso en dos hoteles y cotizaron por ellas menos de lo debido. El Supremo confirma ahora que ambas deben abonar lo adeudado a la Seguridad Social Hemeroteca - Una diputada del PP multiplica sus negocios en República Dominicana sin declararlos al Congreso",
+"a": "Toni Ferrera",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"historia"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-27T20:56Z",
+"t": "Repion: \"Si a Leiva no le dices que sonría en un photocall, a nosotras tampoco\"",
+"u": "https://www.eldiario.es/cultura/musica/repion-si-leiva-no-le-dices-sonria-photocall_1_13757685.html",
+"i": "1be602869e",
+"r": "El grupo formado por las hermanas Teresa y Marina Iñesta se han convertido en uno de las bandas más codiciadas del momento. \"Somos músicos, no modelos\", defiende Por qué nos dan vergüenza ajena nuestros villancicos",
+"a": "Laura García Higueras",
+"im": 0.2,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-27T20:56Z",
+"t": "Formentera, el paraíso natural que los turistas consideran “aburrido” por la falta de ocio nocturno",
+"u": "https://www.eldiario.es/illes-balears/sociedad/formentera-paraiso-natural-turistas-consideran-aburrido-falta-ocio-nocturno_1_13757075.html",
+"i": "ff67443e92",
+"r": "El 80% de los restauradores de la isla ha recibido quejas o sugerencias de sus clientes sobre la falta de oferta mientras proliferan los negocios ilegales Los flamencos, arrinconados en Ibiza por la sequía y la presión humana",
+"a": "Ángela Torres Riera",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"historia"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-27T20:56Z",
+"t": "Irene Márquez, la dibujante que se obsesionó tanto que escribió 'La muerte de Irene Márquez'",
+"u": "https://www.eldiario.es/cultura/comics/irene-marquez-dibujante-obsesiono-escribio-muerte-irene-marquez_1_13758637.html",
+"i": "eaa43ff70a",
+"r": "La autora valdepeñera publica en El Jueves y ha conseguido algo muy difícil: ganar el Premio Nacional de Cómic con un obra de humor al límite ¿Qué me leo? - Los mejores cómics de 2026",
+"a": "Gerardo Vilches",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-27T20:56Z",
+"t": "Obras millonarias sin estrenar o infrautilizadas: las cuentas pendientes de Aragón",
+"u": "https://www.eldiario.es/aragon/sociedad/obras-millonarias-estrenar-infrautilizadas-cuentas-pendientes-aragon_1_13758406.html",
+"i": "045d5ff1b0",
+"r": "El túnel de la A-68 permanece cerrado pese a los más de 34 millones invertidos, el Pabellón de España de la Expo sigue sin uso más de 18 años después y la línea entre Teruel y Alcañiz dejó estaciones que nunca recibieron viajeros Dos años sin personal en la oficina agraria de once pueblos de Teruel: “Pedimos un servicio básico para seguir trabajando”",
+"a": "Miguel Barluenga",
+"im": 0.1,
+"c": 1
+},
 {
 "k": [
 "actualidad"
@@ -12,6 +693,36 @@
 "u": "https://es.euronews.com/2026/12/27/la-epidemia-de-ebola-en-la-republica-democratica-del-congo-ya-deja-mas-de-7000-muertos",
 "i": "b3a7321501",
 "im": 1.5
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-27T20:25Z",
+"t": "Javier Imízcoz, historiador: \"El PP ha traspasado líneas y podemos decir que es derecha radical en algunos momentos\"",
+"u": "https://www.eldiario.es/euskadi/javier-imizcoz-historiador-pp-traspasado-lineas-decir-derecha-radical-momentos_1_13757813.html",
+"i": "48de87087f",
+"r": "El historiador vasco, investigador de la EHU, ha publicado fruto de su tesis doctoral 'La extrema derecha española y sus vínculos con Francia (1962-1982): redes, influencias y miradas cruzadas', una monografía que toca el presente del 'lepenismo' francés o de las relaciones con Vox en España El Gobierno vasco mete los nombres en castellano, francés e inglés de la EHU en sus nuevos estatutos",
+"a": "Fushan Equiza",
+"im": -0.25,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-27T20:24Z",
+"t": "El PNV y Aitor Esteban se juegan el ser o no ser en las municipales y forales de 2027 tras el fiasco de las generales",
+"u": "https://www.eldiario.es/euskadi/pnv-aitor-esteban-juegan-no-municipales-forales-2027-fiasco-generales_1_13759592.html",
+"i": "0d29c68b05",
+"r": "EH Bildu, PSE-EE y PP no disimulan su deseo de aprovecharse de la debilidad de los nacionalistas y el partido se conjura para salvar su \"unidad\" después de varios episodios de tensiones internas Aitor Esteban pide por carta “unidad” a todos los afiliados del PNV tras los malos resultados de las generales",
+"a": "Iker Rioja Andueza",
+"im": 0.1,
+"c": 1
 },
 {
 "k": [
@@ -57,6 +768,21 @@
 "r": "Si te dijeran que la máquina de escribir infantil de Barbie que regalaste a tus hijos aquellas navidades era en realidad una especie de máquina Enigma que podía producir mensajes secretos, pensarías que se han vuelto locos. Pero lo cierto es que Mattel, una de las mayores empresas de juguetes del mundo, vendió desde…",
 "a": "Albert Sanchis",
 "im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-27T19:24Z",
+"t": "La historia detrás del himno de 'La Barraca' de Lorca",
+"u": "https://www.eldiario.es/castilla-la-mancha/cultura/historia-detras-himno-barraca-lorca_1_13751520.html",
+"i": "fbf0202e7a",
+"r": "El grupo de teatro del poeta pasó por Almansa, en Albacete, en julio de 1933. Un poeta y maestro local durante la II República, casi por azar, terminó convirtiéndose en el autor del himno, pero quedó relegado al olvido. Paradójicamente, terminó recalando en en el partido político en el que militaron los instigadores del asesinato del poeta granadino Cuando el cine ya era un espectáculo de barraca en la Feria de Albacete",
+"a": "Joaquín Sánchez",
+"im": 0.1,
+"c": 1
 },
 {
 "k": [
@@ -113,10 +839,11 @@
 "g": [],
 "s": "eurn",
 "d": "2026-12-27T18:02Z",
-"t": "Ciberataque a VodafoneThree mientras el Reino Unido se encamina a su peor año de ciberataques",
+"t": "Ciberataque a Vodafone: Reino Unido se encamina a su peor año de hackeos",
 "u": "https://es.euronews.com/2026/12/27/ciberataque-a-vodafonethree-mientras-el-reino-unido-se-encamina-a-su-peor-ano-de-ciberataq",
 "i": "d6cc3e7f83",
-"im": 1.05
+"im": 1.05,
+"ev": "f7dde9270e"
 },
 {
 "k": [
@@ -175,7 +902,7 @@
 "u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-tarde",
 "i": "251db0e21a",
 "im": -0.3,
-"ev": "251db0e21a"
+"ev": "cddc3a04a4"
 },
 {
 "k": [
@@ -630,7 +1357,7 @@
 "u": "https://es.euronews.com/2026/12/27/serbia-vota-en-las-presidenciales-2-semanas-despues-de-una-explosion-mortal-en-una-fabrica",
 "i": "46de074bf0",
 "im": 0.6,
-"ev": "46de074bf0"
+"ev": "f74ebc7165"
 },
 {
 "k": [
@@ -671,7 +1398,7 @@
 "u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-mediodia",
 "i": "f3051dafbf",
 "im": -0.3,
-"ev": "251db0e21a"
+"ev": "cddc3a04a4"
 },
 {
 "k": [
@@ -1013,7 +1740,7 @@
 "u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-manana",
 "i": "cc582fbf1d",
 "im": -0.3,
-"ev": "251db0e21a"
+"ev": "cddc3a04a4"
 },
 {
 "k": [
@@ -1640,7 +2367,7 @@
 "u": "https://es.euronews.com/video/2026/12/26/ultimas-noticias-26-diciembre-2026-tarde",
 "i": "4ddfce332e",
 "im": -0.3,
-"ev": "251db0e21a"
+"ev": "cddc3a04a4"
 },
 {
 "k": [
@@ -1737,7 +2464,7 @@
 "u": "https://es.euronews.com/2026/12/26/serbia-celebra-elecciones-presidenciales-tras-la-explosion-en-baric-y-en-medio-de-la-ola-d",
 "i": "5fc5d652e0",
 "im": 0.15,
-"ev": "46de074bf0"
+"ev": "f74ebc7165"
 },
 {
 "k": [
@@ -2093,7 +2820,7 @@
 "u": "https://es.euronews.com/video/2026/12/26/ultimas-noticias-26-diciembre-2026-mediodia",
 "i": "f685e7f116",
 "im": -0.3,
-"ev": "251db0e21a"
+"ev": "cddc3a04a4"
 },
 {
 "k": [
@@ -2443,7 +3170,7 @@
 "u": "https://es.euronews.com/video/2026/12/26/ultimas-noticias-26-diciembre-2026-manana",
 "i": "6786130730",
 "im": -0.3,
-"ev": "251db0e21a"
+"ev": "cddc3a04a4"
 },
 {
 "k": [
@@ -3063,7 +3790,7 @@
 "u": "https://es.euronews.com/video/2026/12/25/ultimas-noticias-25-diciembre-2026-tarde",
 "i": "56c475e902",
 "im": -0.3,
-"ev": "251db0e21a"
+"ev": "cddc3a04a4"
 },
 {
 "k": [
@@ -3586,7 +4313,7 @@
 "u": "https://es.euronews.com/video/2026/12/25/ultimas-noticias-25-diciembre-2026-mediodia",
 "i": "58b479ff01",
 "im": -0.3,
-"ev": "251db0e21a"
+"ev": "cddc3a04a4"
 },
 {
 "k": [
@@ -4040,7 +4767,7 @@
 "u": "https://es.euronews.com/video/2026/12/25/ultimas-noticias-25-diciembre-2026-manana",
 "i": "f480ef7daf",
 "im": -0.3,
-"ev": "251db0e21a"
+"ev": "cddc3a04a4"
 },
 {
 "k": [
@@ -4809,7 +5536,7 @@
 "u": "https://es.euronews.com/video/2026/12/24/ultimas-noticias-24-diciembre-2026-tarde",
 "i": "4159371d85",
 "im": -0.3,
-"ev": "251db0e21a"
+"ev": "cddc3a04a4"
 },
 {
 "k": [
@@ -5530,7 +6257,7 @@
 "u": "https://es.euronews.com/video/2026/12/24/ultimas-noticias-24-diciembre-2026-mediodia",
 "i": "96ba8cba0e",
 "im": -0.3,
-"ev": "251db0e21a"
+"ev": "cddc3a04a4"
 },
 {
 "k": [
@@ -6186,8 +6913,7 @@
 "u": "https://www.3djuegos.com/juegos/koshmar-the-last-reverie/noticias/unos-veteranos-the-witcher-2-han-mezclado-estilo-arcane-fantasia-oscura-gotica-llevaba-15-anos-esperando-algo-asi",
 "i": "ed0cd4f820",
 "r": "Hay una decisión de EA que aún me cuesta asimilar. Es cierto que, desde una perspectiva empresarial, es difícil defender la continuidad de una saga de videojuegos con una rentabilidad irregular como la de Alice, de American McGee, pero eso no quita que sea una auténtica pena haber perdido una de las licencias más…",
-"a": "Alberto Lloria",
-"im": 0.3
+"a": "Alberto Lloria"
 },
 {
 "k": [
@@ -6198,8 +6924,7 @@
 "d": "2026-12-24T06:14Z",
 "t": "La ONU nombra a Catherine Pollard secretaria general interina por 2 meses",
 "u": "https://es.euronews.com/2026/12/24/la-onu-nombra-a-catherine-pollard-secretaria-general-interina-por-2-meses",
-"i": "49699899cd",
-"im": 0.6
+"i": "49699899cd"
 },
 {
 "k": [
@@ -6212,8 +6937,7 @@
 "d": "2026-12-24T06:02Z",
 "t": "Navidades en la UE: el veto a destruir ropa devuelta podría frenar residuos",
 "u": "https://es.euronews.com/2026/12/24/navidades-en-la-ue-el-veto-a-destruir-ropa-devuelta-podria-frenar-residuos",
-"i": "cfacaefc1a",
-"im": 0.15
+"i": "cfacaefc1a"
 },
 {
 "k": [
@@ -6224,8 +6948,7 @@
 "d": "2026-12-24T06:00Z",
 "t": "Todas las principales nuevas aperturas de hoteles en las islas griegas que debes conocer para 2027",
 "u": "https://es.euronews.com/2026/12/24/los-principales-nuevos-hoteles-en-las-islas-griegas-en-2027",
-"i": "1b491f9c2d",
-"im": 0.6
+"i": "1b491f9c2d"
 },
 {
 "k": [
@@ -6242,7 +6965,6 @@
 "i": "c6c27252f7",
 "r": "El mensaje es claro: las personas han perdido toda esperanza de encontrar justicia a manos de la Policía y las cortes locales.",
 "a": "Nurbek Bekmurzaev",
-"im": 0.45,
 "c": 1
 },
 {
@@ -6254,9 +6976,7 @@
 "d": "2026-12-24T06:00Z",
 "t": "Últimas noticias | 24 diciembre 2026 - Mañana",
 "u": "https://es.euronews.com/video/2026/12/24/ultimas-noticias-24-diciembre-2026-manana",
-"i": "4d98425ee1",
-"im": -0.3,
-"ev": "251db0e21a"
+"i": "4d98425ee1"
 },
 {
 "k": [
@@ -6269,8 +6989,7 @@
 "u": "https://www.3djuegos.com/retro-gaming/noticias/hace-35-anos-disney-nos-regalo-aventura-que-escondia-mucho-que-simple-juego-plataformas",
 "i": "fc4d7e950e",
 "r": "Para una generación entera, tener una Mega Drive en casa suponía poder disfrutar de un buen puñado de juegos de Disney que reinventaban las historias de las películas o a los personajes más icónicos. En 1990, SEGA había conseguido demostrar que estos videojuegos eran mucho más que simples adaptaciones gracias al…",
-"a": "Raquel Cervantes",
-"im": 0.3
+"a": "Raquel Cervantes"
 },
 {
 "k": [
@@ -6300,7 +7019,6 @@
 "i": "fb12afa93d",
 "r": "La comunidad islámica del municipio encuentra el rechazo de la derecha y de parte de los residentes para construir un nuevo espacio. \"Hay quien dice que queremos cambiar su cultura, pero, ¿cómo lo voy a hacer? Yo pago impuestos y participo en la vida de este pueblo\", comenta Moha Oulhri Ouassam Urbanismo da luz verde a construir la mezquita de Sevilla al tumbar los últimos recursos de Abogados Cristianos y Vox",
 "a": "Pablo Sierra del Sol, Francisco Ubilla",
-"im": 0.1,
 "c": 1
 },
 {
@@ -6314,9 +7032,7 @@
 "u": "https://www.3djuegos.com/juegos/duke-nukem-3d/noticias/hay-juegos-que-celebran-navidad-regalos-a-sus-jugadores-1997-duke-nukem-nos-regalo-batalla-papa-noel",
 "i": "7c23051c71",
 "r": "Que por estas fechas a tu juego favorito le dé por hacer regalos en forma de muñecos abrigados con los jerseys más feos posibles o un gorro para ponerle al capó de tu coche se ha convertido en algo de lo más habitual. Al que probablemente es uno de los mejores ejemplos de lo que significa pasarse de frenada en un…",
-"a": "Rubén Márquez",
-"im": -0.6,
-"ev": "94f0c53752"
+"a": "Rubén Márquez"
 },
 {
 "k": [
@@ -6332,7 +7048,6 @@
 "i": "017ac14c77",
 "r": "El Gobierno andaluz defiende que las subvenciones cubrirán el 40% del coste de las actuaciones destinadas a restituir la seguridad estructural de los inmuebles, pero los vecinos afectados consideran que los requisitos técnicos y los gastos previos dificultan el acceso a las subvenciones, sin saber si podrán recuperar parte de la inversión que están haciendo por su cuenta Hemeroteca - Granada tiembla con una serie de seísmos que tiene su pico en un terremoto de magnitud 4.8",
 "a": "Álvaro López",
-"im": 0.55,
 "c": 1
 },
 {
@@ -6349,7 +7064,6 @@
 "i": "73f3fecacc",
 "r": "La masificación de una fiesta que nació en los patios de vecinos enfrenta el atractivo económico de la Navidad jerezana con las quejas por el ruido, la suciedad y la falta de descanso en el centro histórico",
 "a": "Francisco J. Jiménez",
-"im": 0.1,
 "c": 1
 },
 {
@@ -6580,7 +7294,6 @@
 "i": "570766ec22",
 "r": "Mientras se celebra el nacimiento de Jesús en medio mundo, bebés como Omar o un recién nacido con heridas de metralla viven su primera Navidad en Gaza. Una activista grancanaria cuenta cómo acompañar a sus familias y las plataformas que lo coordinan El centro de refugiados de Arana en Vitoria abre ya a la espera de que en “dos o tres semanas” lleguen palestinos",
 "a": "Gara Santana",
-"im": -0.35,
 "c": 1
 },
 {
@@ -6595,8 +7308,7 @@
 "d": "2026-12-24T01:30Z",
 "t": "Europa, epicentro del turismo de negocios: España entre sus grandes destinos",
 "u": "https://es.euronews.com/2026/12/24/europa-epicentro-del-turismo-de-negocios-espana-entre-sus-grandes-destinos",
-"i": "be5208a514",
-"im": 0.6
+"i": "be5208a514"
 },
 {
 "k": [
@@ -6610,7 +7322,6 @@
 "i": "4faafc5a77",
 "r": "La falta de medios en la Oficina Comarcal Agroalimentaria (OCA) de Muniesa se ha convertido en un problema crónico desde octubre de 2024 para estos municipios. Agricultores y ganaderos denuncian tener que desplazarse y dificultades para realizar trámites esenciales porque la oficina vuelve a estar cerrada La concentración parcelaria en Aragón: entre proyectos estancados y demandas del campo",
 "a": "María Bosque Senero",
-"im": 0.1,
 "c": 1
 },
 {
@@ -6769,7 +7480,6 @@
 "en": 1,
 "i": "904a9c6ad9",
 "r": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams.…",
-"im": -0.45,
 "c": 1
 },
 {
@@ -6781,8 +7491,7 @@
 "d": "2026-12-23T22:41Z",
 "t": "Santa Claus Village en Finlandia vive los últimos preparativos navideños",
 "u": "https://es.euronews.com/video/2026/12/23/santa-claus-village-en-finlandia-vive-los-ultimos-preparativos-navidenos",
-"i": "5fedb0ebcf",
-"im": -0.3
+"i": "5fedb0ebcf"
 },
 {
 "k": [
@@ -6795,8 +7504,7 @@
 "d": "2026-12-23T22:25Z",
 "t": "Ucrania: bomberos combaten el incendio en sede del CICR en Kiev tras ataque ruso",
 "u": "https://es.euronews.com/video/2026/12/23/ucrania-bomberos-combaten-el-incendio-en-sede-del-cicr-en-kiev-tras-ataque-ruso",
-"i": "69718d7e65",
-"im": 1.05
+"i": "69718d7e65"
 },
 {
 "k": [
@@ -6810,7 +7518,6 @@
 "i": "0f5fe749e7",
 "r": "El Consell reajusta el reparto de la subvención de 45,1 millones para el plan de inversiones de la planta de Albuixech, con una cartera récord de 5.218,4 millones de euros Hemeroteca - La planta valenciana de Stadler construirá 59 trenes para Renfe por alrededor de 1.000 millones de euros",
 "a": "Miguel Giménez",
-"im": 0.1,
 "c": 1
 },
 {
@@ -6822,8 +7529,7 @@
 "d": "2026-12-23T21:09Z",
 "t": "Canadá llama a consultas al embajador ruso tras un ataque que dañó su sede diplomática y la de la Cruz Roja",
 "u": "https://es.euronews.com/2026/12/23/canada-convoca-embajador-ruso-tras-ataque-kiev-dano-sede-diplomatica-cruz-roja",
-"i": "36977cee2d",
-"im": 1.05
+"i": "36977cee2d"
 },
 {
 "k": [
@@ -6834,8 +7540,7 @@
 "d": "2026-12-23T21:00Z",
 "t": "Paraguay declara la \"catástrofe climática\" por las inundaciones vinculadas a El Niño",
 "u": "https://es.euronews.com/2026/12/23/paraguay-declara-catastrofe-climatica-inundaciones-vinculadas-el-nino",
-"i": "2839538b1e",
-"im": 1.05
+"i": "2839538b1e"
 },
 {
 "k": [
@@ -6846,8 +7551,7 @@
 "d": "2026-12-23T20:51Z",
 "t": "Francia refuerza la presencia militar en París ante la gran afluencia turística",
 "u": "https://es.euronews.com/2026/12/23/francia-refuerza-la-presencia-militar-en-paris-ante-la-gran-afluencia-turistica",
-"i": "ec1189a79d",
-"im": 0.6
+"i": "ec1189a79d"
 },
 {
 "k": [
@@ -13510,19 +14214,6 @@
 },
 {
 "k": [
-"historia"
-],
-"g": [
-"Cine"
-],
-"s": "eurn",
-"d": "2026-12-19T22:50Z",
-"t": "Un cineasta turco retrata en un documental la ciudad fantasma de Varosha tras medio siglo de abandono",
-"u": "https://es.euronews.com/2026/12/19/cineasta-turco-retrata-ciudad-fantasma-varosha-chipre-medio-siglo-despues-abandono-forzoso",
-"i": "26fcb28319"
-},
-{
-"k": [
 "tecnologia"
 ],
 "g": [],
@@ -18560,66 +19251,6 @@
 "i": "354f600588",
 "r": "La flota pesquera de los puertos europeos se ha reducido de manera drástica, así como el número de pescadores. La ciencia evidencia que el problema es económico, pero también de cultura e identidad.",
 "a": "Lluís Miret Pastor, Catedrático de Economia Aplicada, Universitat Politècnica de València; Paloma Herrera-Racionero, Profesora Titular de Universidad, Sociología, Universitat Politècnica de València",
-"kn": 1
-},
-{
-"k": [
-"economia"
-],
-"g": [
-"Empleo"
-],
-"s": "tc",
-"d": "2026-06-10T20:20Z",
-"t": "El ‘látigo digital’ nos fustiga en el trabajo",
-"u": "https://theconversation.com/el-latigo-digital-nos-fustiga-en-el-trabajo-283824",
-"i": "88d249c792",
-"r": "Relojes inteligentes que miden el tiempo de descanso, herramientas que vigilan las pantallas, aplicaciones que monitorizan la ubicación… la vigilancia digital de los trabajadores merece una reflexión sobre sus límites éticos y legales.",
-"a": "Anabel Ramírez López, Trabajo Social, Universidad Pontificia Comillas; Juan López-Morales, Profesor Ayudante Doctor del Departamento de Trabajo Social y Servicios Sociales, Universidad de Granada; Rubén Gregorio Pérez García, Personal Docente e Investigador Universidad de Jaén",
-"kn": 1
-},
-{
-"k": [
-"economia"
-],
-"g": [],
-"s": "tc",
-"d": "2026-06-09T14:28Z",
-"t": "Made in the USA: how national populism is shaping marketing campaigns",
-"u": "https://theconversation.com/made-in-the-usa-how-national-populism-is-shaping-marketing-campaigns-284211",
-"en": 1,
-"i": "55ce5b78c8",
-"r": "Far-right electoral gains tend to push consumers away from ‘foreign’ brands.",
-"a": "Chadwick Miller, Visiting Associate Professor of Marketing, IESE Business School (Universidad de Navarra); Albert Valenti, Profesor de Marketing, IESE Business School (Universidad de Navarra); Íñigo Gallo, Profesor de Marketing, IESE Business School (Universidad de Navarra)",
-"kn": 1
-},
-{
-"k": [
-"economia"
-],
-"g": [],
-"s": "tc",
-"d": "2026-06-01T15:48Z",
-"t": "Del oro romano a los recursos críticos: la nueva fiebre de los metales",
-"u": "https://theconversation.com/del-oro-romano-a-los-recursos-criticos-la-nueva-fiebre-de-los-metales-282331",
-"i": "c4cd301050",
-"r": "Del oro romano a los minerales críticos actuales: cómo el acceso a estos recursos condiciona la geopolítica y los límites de la ambición humana.",
-"a": "Javier Fernández Lozano, Profesor Titular de Universidad | Área de Prospección e Investigación Minera | Escuela de Minas, Universidad de León; Enrique Ferrari, Vicedecano de investigación de la Facultad de Artes y Ciencias Sociales, UNIR - Universidad Internacional de La Rioja",
-"kn": 1
-},
-{
-"k": [
-"economia"
-],
-"g": [],
-"s": "tc",
-"d": "2026-05-29T15:20Z",
-"t": "Climate change: how fires and floods are creating uninsurable areas across Europe",
-"u": "https://theconversation.com/climate-change-how-fires-and-floods-are-creating-uninsurable-areas-across-europe-283181",
-"en": 1,
-"i": "b4458ff301",
-"r": "From California to France and the UK, traditional private markets are buckling under the weight of climate claims.",
-"a": "Clotilde Cerdan Amiard, Profesora Asociada en Finanzas Sostenibles, IE University",
 "kn": 1
 },
 {
