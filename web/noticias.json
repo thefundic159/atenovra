@@ -1,6 +1,439 @@
 {
-"fecha": "2026-12-28T15:02Z",
+"fecha": "2026-12-28T17:56Z",
 "noticias": [
+{
+"k": [
+"videojuegos"
+],
+"g": [],
+"s": "3dj",
+"d": "2026-12-28T17:46Z",
+"t": "Doja Cat describe a Square Enix como \"patética\" y la acusa de estafar a los jugadores. El timo era real, pero la compañía de Final Fantasy no tenía nada que ver",
+"u": "https://www.3djuegos.com/juegos/final-fantasy-xiv-online-a-realm-reborn/noticias/doja-cat-describe-a-square-enix-como-patetica-acusa-estafar-a-jugadores-timo-era-real-compania-final-fantasy-no-tenia-nada-que-ver",
+"i": "79ca46efe4",
+"r": "No todos los días vemos que una celebridad insulta a una compañía de videojuegos, pero esto es lo que ha pasado con Doja Cat y Square Enix debido a una estafa y un malentendido. Si bien es cierto que la cantante ha desarrollado una reconocida carrera en el mundo musical, sus gustos van más allá de eso y ha señalado en…",
+"a": "Brenda Giacconi",
+"im": 0.75
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-28T17:46Z",
+"t": "Los gusanos de arena de “Dune” ya tienen su versión real: un robot suizo que excava mientras analiza el suelo",
+"u": "https://www.xataka.com/magnet/gusanos-arena-dune-tienen-su-version-real-robot-suizo-que-excava-analiza-suelo",
+"i": "2806acaeca",
+"r": "Los gusanos de arena de Dune son a la vez el terror y la mayor esperanza de Arrakis, pero también la inspiración de muchos científicos aquí en la Tierra. El último caso es el de un equipo de la ETH Zúrich, cuyo robot inspirado en este monstruo de la ficción es capaz de explorar el subsuelo de lugares en los que es…",
+"a": "Azucena Martín",
+"im": 0.35
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2026-12-28T17:46Z",
+"t": "Bulos sobre el ataque de Estados Unidos a Cuba en diciembre de 2026",
+"u": "https://maldita.es/desinfo/20261228/bulos-desinformaciones-ataque-eeuu-cuba-2026/",
+"i": "ac2a9ce80d",
+"r": "Este vídeo de un bombardeo grabado desde una terraza no es del ataque de Estados Unidos a Cuba en diciembre de 2026, es de octubre de 2024. La búsqueda inversa de algunos fotogramas da como resultado publicaciones de ese momento en Maariv o TRT World y en redes sociales, donde identificaban el suceso como un ataque…",
+"im": 1.05,
+"ev": "ac2a9ce80d"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-28T17:44Z",
+"t": "PNV y Compromís trasladan al rey su rechazo a un acuerdo PP-Vox: \"Preocupa la normalización de la extrema derecha\"",
+"u": "https://www.eldiario.es/politica/pnv-compromis-trasladan-rey-rechazo-acuerdo-pp-vox-preocupa-normalizacion-extrema-derecha_1_13762540.html",
+"i": "6cd6af4aa3",
+"r": "El líder del PP cuenta con sumar la mayoría absoluta de su partido y Vox y solo ha conseguido este lunes el 'sí' claro de UPN en la ronda de consultas, que continuará este martes con Abascal, Armengol y el propio Feijóo Feijóo llega a la ronda de consultas sin un acuerdo con Vox que ofrecer al rey",
+"a": "elDiario.es",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2026-12-28T17:30Z",
+"t": "EE.UU. ataca Cuba: \"La estrategia de la anaconda\" busca forzar un pacto con la cúpula, no una invasión",
+"u": "https://es.euronews.com/2026/12/28/ataque-eeuu-cuba-estrategia-trump-sin-invasion-analisis-rogelio-nunez-elcano",
+"i": "72514eef7b",
+"im": 0.25,
+"ev": "ac2a9ce80d"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-28T17:18Z",
+"t": "Fico se reúne de nuevo con Putin en Moscú y critica las sanciones de la UE al gas ruso",
+"u": "https://es.euronews.com/2026/12/28/fico-se-reune-de-nuevo-con-putin-en-moscu-y-critica-las-sanciones-de-la-ue-al-gas-ruso",
+"i": "977a8103d9",
+"im": 1.05
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-28T17:00Z",
+"t": "La película de ciencia ficción que mejor predijo el año 2027. Una obra maestra imprescindible que fracasó injustamente hace 20 años",
+"u": "https://www.espinof.com/criticas/pelicula-ciencia-ficcion-que-mejor-predijo-ano-2027-obra-maestra-imprescindible-que-fracaso-injustamente-hace-20-anos",
+"i": "5611bcbd10",
+"r": "El cine de ciencia ficción ha hecho multitud de predicciones sobre cómo será el futuro, con algunos títulos optando por no situar la historia en una año concreto, mientras que otros no tienen el más mínimo problema en hacerlo. A este último grupo pertenece 'Hijos de los hombres', la obra maestra dirigida por Alfonso…",
+"a": "Mikel Zorrilla",
+"im": 0.3
+},
+{
+"k": [
+"economia",
+"tecnologia"
+],
+"g": [
+"Inteligencia artificial"
+],
+"s": "xat",
+"d": "2026-12-28T17:00Z",
+"t": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\"",
+"u": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
+"i": "1d787875fd",
+"r": "Satya Nadella, CEO de Microsoft, lleva unas semanas un tanto activo en redes y ha tenido tiempo para filosofar acerca de la IA. Hace tan solo unos días destacábamos sus palabras acerca de la proliferación de ciberataques por medio de IA, asegurando que “la barrera para lanzar ciberataques se ha desplomado”. El…",
+"a": "Antonio Vallejo",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-28T17:00Z",
+"t": "Últimas noticias | 28 diciembre 2026 - Tarde",
+"u": "https://es.euronews.com/video/2026/12/28/ultimas-noticias-28-diciembre-2026-tarde",
+"i": "6d7b4b4695",
+"im": -0.3,
+"ev": "6d7b4b4695"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"Europa",
+"América"
+],
+"s": "eurn",
+"d": "2026-12-28T16:59Z",
+"t": "La UE pide \"máxima contención\" a Trump tras la intervención militar de EE.UU. en Cuba",
+"u": "https://es.euronews.com/2026/12/28/la-ue-pide-maxima-contencion-a-trump-tras-la-intervencion-militar-de-eeuu-en-cuba",
+"i": "e1f90ae8bc",
+"im": 1.05,
+"ev": "e1f90ae8bc"
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PC"
+],
+"s": "3dj",
+"d": "2026-12-28T16:30Z",
+"t": "¡Regalo para PC! Si te gusta el terror, date prisa y reclama el nuevo juego gratis de Epic Games porque lo pasarás en grande con Alien: Isolation",
+"u": "https://www.3djuegos.com/juegos/alien-isolation/noticias/buen-regalo-para-pc-te-gusta-terror-date-prisa-reclama-nuevo-juego-gratis-epic-games-porque-pasaras-grande-alien-isolation",
+"i": "98f3e01812",
+"r": "La cadena de regalos de Epic Games no ha llegado a su fin. De hecho, los padres de Fortnite hoy nos dan un buen motivo para conectarnos a su tienda digital de PC y reclamar su nuevo juego gratis. Y es que se ha desvelado que los jugadores ahora pueden obtener el aplaudido Alien: Isolation sin pagar ni un solo céntimo…",
+"a": "Brenda Giacconi",
+"im": -0.6,
+"ev": "98f3e01812"
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Móviles",
+"Internet"
+],
+"s": "xat",
+"d": "2026-12-28T16:30Z",
+"t": "BookedOS quiere arreglar Android en pantallas de tinta electrónica: un sistema basado en Android 17 y sin Google",
+"u": "https://www.xataka.com/libros-electronicos/bookedos-quiere-arreglar-android-pantallas-tinta-electronica-sistema-basado-android-17-google",
+"i": "df724591da",
+"r": "Usar apps de Android pensadas para pantallas de móviles en un dispositivo de tinta electrónica implica ghosting, esas estelas del contenido anterior que permanecen en pantalla. Pues bien, BookedOS, un proyecto independiente, gratuito y de código abierto quiere atajarlo desde lo más esencial: el sistema operativo…",
+"a": "Pepu Ricca",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"América"
+],
+"s": "eld",
+"d": "2026-12-28T16:24Z",
+"t": "Incertidumbre en Cuba tras el ataque de Trump: \"Nadie quiere que su país esté sometido a una guerra\"",
+"u": "https://www.eldiario.es/internacional/incertidumbre-cuba-ataque-trump-nadie-quiere-pais-sometido-guerra_1_13762209.html",
+"i": "aa68507f00",
+"r": "Tras los ataques estadounidenses a La Habana y mientras Trump asegura que Marco Rubio negocia con el castrismo, muchos cubanos muestran su inquietud sobre lo que puede pasar ahora Opinión - EEUU contra Cuba: un ataque ilegal y criminal, por Manuel de la Fuente",
+"a": "José Leandro Garbey",
+"im": 1.0,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"América"
+],
+"s": "eurn",
+"d": "2026-12-28T16:18Z",
+"t": "Trump defiende el ataque y acusa al Gobierno de Cuba de operar como \"base\" de potencias extranjeras",
+"u": "https://es.euronews.com/2026/12/28/trump-defiende-ataque-acusa-gobierno-cuba-operar-base-potencias-extranjeras",
+"i": "2f904c3dc2",
+"im": 1.05
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PlayStation"
+],
+"s": "3dj",
+"d": "2026-12-28T16:16Z",
+"t": "PlayStation mete la pata. Un 'consejo' en redes ha hecho que miles de jugadores se lleven las manos a la cabeza",
+"u": "https://www.3djuegos.com/ps5/noticias/playstation-mete-pata-consejo-redes-ha-hecho-que-miles-jugadores-se-lleven-manos-a-cabeza",
+"i": "f4343165f6",
+"r": "Una vez más, PlayStation ha protagonizado una controversia en las redes sociales. Coincidiendo con el 'Boxing Day' o 'Second Day of Christmas', una tradición navideña de Reino Unido y otros países de Europa que se celebra anualmente el día 26 de diciembre, PlayStation UK ha compartido una publicación en X que…",
+"a": "Brenda Giacconi",
+"im": 0.3
+},
+{
+"k": [
+"verificacion"
+],
+"g": [
+"Imágenes falsas"
+],
+"s": "maldita",
+"d": "2026-12-28T16:14Z",
+"t": "Cuidado con esta supuesta lectura de labios: no hay pruebas de que Zelenski diga a Starmer en este vídeo que va a sabotear las negociaciones de paz con Rusia",
+"u": "https://maldita.es/desinfo/20261228/zelenski-dice-a-keir-starmer-en-este-video-que-planea-sabotear-las-negociaciones-de-paz-con-rusia-y-realizar-ataques-con-el-apoyo-britanico/",
+"i": "2c626e2f31",
+"r": "El vídeo que circula es un fragmento de una grabación de Associated Press durante la cumbre de líderes europeos sobre Ucrania celebrada el 2 de marzo de 2025 en Londres [min. 00:19], dos días después de la reunión de Zelenski con Trump en la Casa Blanca. El contenido añade el rótulo “manual reconstruction”…",
+"im": 1.05
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-28T16:10Z",
+"t": "\"Teníamos que vigilarlo de cerca\": Hace 41 años, este actor no causó una buena impresión en el equipo de 'Regreso al futuro'",
+"u": "https://www.espinof.com/directores-y-guionistas/teniamos-que-vigilarlo-cerca-hace-41-anos-este-actor-no-causo-buena-impresion-equipo-regreso-al-futuro",
+"i": "ce3507dd3a",
+"r": "Marty McFly y Doc Brown son los grandes protagonistas de 'Regreso al futuro', pero el clásico de Robert Zemeckis no habría sido lo mismo sin algunos de los personajes que completaban su universo. Entre ellos destaca George McFly, el padre de Marty, interpretado por Crispin Glover en la primera entrega. Su actuación…",
+"a": "Belén Prieto",
+"im": -0.05
+},
+{
+"k": [
+"ciencia"
+],
+"g": [
+"Naturaleza",
+"Química"
+],
+"s": "xat",
+"d": "2026-12-28T16:00Z",
+"t": "Hemos encontrado el ámbar más antiguo de la península ibérica en León. Tiene 300 millones de años y un parecido químico desconcertante con el de Sumatra",
+"u": "https://www.xataka.com/ecologia-y-naturaleza/hemos-encontrado-ambar-antiguo-peninsula-iberica-leon-tiene-300-millones-anos-parecido-quimico-desconcertante-sumatra",
+"i": "9755ce806f",
+"r": "Cuando pensamos en ámbar español, la mente suele viajar a los célebres yacimientos del Cretácico, cuando los dinosaurios aún caminaban por la tierra. Sin embargo, un equipo de investigadores ha dado un salto atrás de casi 200 millones de años, puesto que en tres localidades de la provincia de León, Vegacervera, Garaño…",
+"a": "José A. Lizana",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2026-12-28T15:32Z",
+"t": "Testimonios desde Cuba tras el ataque de EE.UU.: \"No vemos otra salida\"",
+"u": "https://es.euronews.com/2026/12/28/testimonios-desde-cuba-tras-el-ataque-de-eeuu-no-vemos-otra-salida",
+"i": "0229dac63a",
+"im": 1.05
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Inteligencia artificial",
+"Robots"
+],
+"s": "xat",
+"d": "2026-12-28T15:30Z",
+"t": "Muse acaba de activar las cuentas de correo: así puedes tener tu propio email antes de que vuele",
+"u": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele",
+"i": "35306f27e3",
+"r": "Los agentes de IA pueden comunicarse con otros servicios a través del correo electrónico, por eso es bueno que tengan su propia bandeja: no molestarán en la tuya y existe un menor riesgo de que envíen mails por error. Y Meta acaba de incluir esta posibilidad en Muse, el agente que se encuentra dentro de tu WhatsApp…",
+"a": "Iván Linares",
+"im": 0.35
+},
+{
+"k": [
+"actualidad",
+"tecnologia"
+],
+"g": [
+"Inteligencia artificial"
+],
+"s": "eurn",
+"d": "2026-12-28T15:29Z",
+"t": "Los ciberataques impulsados por IA disparan las inversiones en seguridad informática",
+"u": "https://es.euronews.com/2026/12/28/europa-y-la-ia-3-empresas-de-ciberseguridad-suben-hasta-un-288",
+"i": "32a8bde846",
+"im": 1.05
+},
+{
+"k": [
+"espacio"
+],
+"g": [],
+"s": "nasa",
+"d": "2026-12-28T15:25Z",
+"t": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+"u": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+"en": 1,
+"i": "1f716324e2",
+"r": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+"im": 0.45,
+"c": 1
+},
+{
+"k": [
+"espacio"
+],
+"g": [
+"Estrellas y galaxias"
+],
+"s": "nasa",
+"d": "2026-12-28T15:13Z",
+"t": "Webb Telescope Brings Hidden Stars to Light",
+"u": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+"en": 1,
+"i": "bece170f3a",
+"r": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million…",
+"a": "HQ Web Team",
+"im": 0.45,
+"c": 1
+},
+{
+"k": [
+"verificacion"
+],
+"g": [
+"Política"
+],
+"s": "maldita",
+"d": "2026-12-28T15:13Z",
+"t": "Este “organigrama del nuevo Gobierno” es falso: se trata de una inocentada",
+"u": "https://maldita.es/desinfo/20261228/esta-imagen-muestra-el-organigrama-del-nuevo-gobierno/",
+"i": "808beb4834",
+"r": "Este contenido no es real, es una inocentada publicada el 28 de diciembre de 2026, como ha afirmado electomanía. Este día se celebra en España el día de los Santos Inocentes gastando bromas y esta ha sido una de ellas.",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-28T15:10Z",
+"t": "'Harry Potter y la piedra filosofal' es un regalazo navideño. Un espléndido regreso a la magia con el que HBO no decepciona",
+"u": "https://www.espinof.com/criticas/harry-potter-piedra-filosofal-regalazo-navideno-esplendido-regreso-a-magia-que-hbo-no-decepciona",
+"i": "e5509e2496",
+"r": "Uno de los eslóganes más conocidos de la industria televisiva es el de \"It's Not TV, It's HBO\". Un lema con el que la por entonces simplemente cadena de pago destacaba que su calidad estaba muy por encima de lo habitual en la televisión. Algo que hace tiempo dejó de tener tanto sentido como en ese entonces pero que…",
+"a": "Albertini",
+"im": -0.95
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "ce",
+"d": "2026-12-28T15:10Z",
+"t": "Statement von der Leyen on Cuba",
+"u": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
+"i": "e1f9143a05",
+"r": "We are actively monitoring the situation in Cuba after the US military strikes. We call for maximum restraint, rapid de-escalation and respect for international...",
+"im": 0.55
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-28T15:09Z",
+"t": "Polonia prepara un megaeropuerto de 31.000 millones de euros para competir con Heathrow y Estambul",
+"u": "https://es.euronews.com/2026/12/28/polonia-avanza-con-el-aeropuerto-port-polska-cerca-de-varsovia-tras-permiso-clave",
+"i": "99a12c3595",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2026-12-28T15:08Z",
+"t": "La disidencia cubana respalda \"el fin de un ciclo histórico\", pero sin \"derramamiento de sangre\"",
+"u": "https://es.euronews.com/2026/12/28/disidencia-cubana-respalda-intervencion-eeuu-evitar-derramamiento-sangre",
+"i": "28ab411356",
+"im": 1.05
+},
 {
 "k": [
 "tecnologia"
@@ -14,6 +447,39 @@
 "i": "e4f45ab82b",
 "a": "Dina Genkina",
 "im": 0.2
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-28T15:00Z",
+"t": "10 años y 470 millones de reproducciones después, 'The Happy Song' es la gran aportación de la ciencia a la meta de tranquilizar bebés",
+"u": "https://www.xataka.com/magnet/10-anos-470-millones-reproducciones-despues-the-happy-song-gran-aportacion-ciencia-a-meta-tranquilizar-bebes",
+"i": "5bd1ba32ae",
+"r": "Un estornudo hace reír a un bebé, o eso respondió la mitad de los padres consultados para la composición de una canción destinada a calmar a niños de todo el mundo. Con ingredientes así se compuso en 2016 'The Happy Song', que aunque inicialmente se compuso como canción para divertir a los más pequeños, después de una…",
+"a": "John Tones",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"América"
+],
+"s": "eld",
+"d": "2026-12-28T15:00Z",
+"t": "Trump amenaza con una ofensiva \"devastadora\" si Cuba responde al bombardeo ilegal y abre la puerta a más ataques \"si no cambia\"",
+"u": "https://www.eldiario.es/internacional/trump-amenaza-gobierno-cubano-ataque-fuerza-han-visto-si-responden-bombardeos-eeuu_1_13762425.html",
+"i": "9881682eee",
+"r": "El presidente de EEUU comparece públicamente tras el ataque militar contra Cuba lanzado en la madrugada de este lunes: \"Ya veremos qué pasa. Aún no hemos terminado. La primera fase la empezamos ahora, pero la primera fase no es el final\" Estados Unidos ataca Cuba",
+"a": "Andrés Gil",
+"im": 1.0,
+"ev": "9881682eee",
+"c": 1
 },
 {
 "k": [
@@ -54,7 +520,7 @@
 ],
 "s": "eurn",
 "d": "2026-12-28T14:46Z",
-"t": "Wall Street cae y el dólar sube tras ataques de EE.UU. al programa de drones y misiles de Cuba",
+"t": "Wall Street cae y el dólar sube tras los ataques de EE.UU. al programa de drones y misiles de Cuba",
 "u": "https://es.euronews.com/2026/12/28/wall-street-cae-y-el-dolar-sube-tras-ataques-de-eeuu-al-programa-de-drones-y-misiles-de-cu",
 "i": "8c001dd468",
 "im": 1.05
@@ -159,10 +625,10 @@
 "g": [],
 "s": "xat",
 "d": "2026-12-28T14:00Z",
-"t": "El plan de Japón para que los extranjeros que se mudan allí conozcan el país: que estudien el idioma más de 600 horas",
+"t": "Japón necesita extranjeros, pero quiere que antes hagan sus deberes: 620 horas de estudio del idioma para instalarse",
 "u": "https://www.xataka.com/magnet/plan-japon-extranjeros-que-se-mudan-alli-conozcan-pais-que-estudien-idioma-600-horas",
 "i": "fb826602df",
-"r": "Japón lleva años sumido en un invierno demográfico que está drenando su población, envejeciendo el país y lastrando la natalidad, un cóctel explosivo que le obliga a mirar a la inmigración en busca de mano de obra. Sin embargo, no está dispuesto a abrirle sus puertas a cualquier precio. Aunque el Gobierno ya ha…",
+"r": "Japón lleva años sumido en un invierno demográfico que está drenando su población, envejeciendo la sociedad y lastrando la natalidad, un cóctel explosivo que le obliga a mirar a la inmigración en busca de mano de obra. Sin embargo, el país no está dispuesto a abrir sus puertas a cualquier precio. Aunque el Gobierno ya…",
 "a": "Carlos Prego",
 "im": 0.35
 },
@@ -222,7 +688,6 @@
 "r": "La Administración de Donald Trump ha incrementado la presión sobre Cuba desde principios de 2026: en primer lugar, con un bloqueo energético que ha estrangulado la economía; en segundo lugar, no ha cesado las amenazas, las sanciones y otras acciones hostiles contra los dirigentes cubanos Trump quiere quedarse con Cuba y no va a parar hasta acabar con el último símbolo comunista de América Latina",
 "a": "elDiario.es",
 "im": 1.0,
-"ev": "68b3e19dd5",
 "c": 1
 },
 {
@@ -406,7 +871,7 @@
 "u": "https://es.euronews.com/2026/12/28/por-que-ha-atacado-eeuu-a-cuba-las-claves-de-la-ofensiva-de-trump",
 "i": "2f2a5336a2",
 "im": 0.6,
-"ev": "68b3e19dd5"
+"ev": "9881682eee"
 },
 {
 "k": [
@@ -474,12 +939,12 @@
 ],
 "s": "xat",
 "d": "2026-12-28T12:17Z",
-"t": "El ataque a la DGT ha dejado las ayudas del Plan Auto+ en el aire: los concesionarios no esperan matriculaciones \"hasta el 7 de enero\"",
+"t": "Una semana después, la DGT sigue sumida en el caos y no se esperan matriculaciones \"hasta el 7 de enero\"",
 "u": "https://www.xataka.com/movilidad/ataque-a-dgt-ha-dejado-ayudas-plan-auto-aire-concesionarios-no-esperan-matriculaciones-7-enero",
 "i": "69aebfafb3",
 "r": "El pasado mes de noviembre, en España se matricularon más de 120.000 coches. Cuántos se matricularán este mes de diciembre es toda una incógnita. Con la DGT paralizada, miles de compradores han visto frenada la posibilidad de registrar su coche antes de que termine el año, incluso con la compra hecha y el coche en el…",
 "a": "Alberto de la Torre",
-"im": 0.8
+"im": 0.35
 },
 {
 "k": [
@@ -571,10 +1036,10 @@
 "t": "Trump ataca Cuba: qué sabemos hasta ahora",
 "u": "https://www.eldiario.es/internacional/trump-ataca-cuba-ahora_1_13761435.html",
 "i": "d1d7cd0640",
-"r": "Tras días de constantes rumores sobre una intervención armada y en medio de la asfixia económica impuesta por la Casa Blanca, el Ejército estadounidense ha atacado Cuba, donde se han oído explosiones y se ha registrado al menos un herido Estados Unidos ataca Cuba",
+"r": "Tras días de constantes rumores sobre una intervención armada y en medio de la asfixia económica impuesta por la Casa Blanca, el ejército estadounidense ha atacado Cuba, donde se han oído explosiones y se ha registrado al menos un herido Estados Unidos ataca Cuba",
 "a": "Icíar Gutiérrez, Diego Larrouy",
 "im": 0.55,
-"ev": "68b3e19dd5",
+"ev": "ac2a9ce80d",
 "c": 1
 },
 {
@@ -765,10 +1230,11 @@
 ],
 "s": "eurn",
 "d": "2026-12-28T11:01Z",
-"t": "Intervención de EE.UU. en Cuba: España exige respeto al derecho internacional, mientras la UE guarda silencio",
+"t": "Intervención de EE.UU. en Cuba: España pide respeto al derecho internacional y la UE, \"una rápida desescalada\"",
 "u": "https://es.euronews.com/2026/12/28/rusia-brasil-condenan-ataque-trump-cuba-bruselas-ue",
 "i": "416da2032a",
-"im": 1.05
+"im": 1.05,
+"ev": "e1f90ae8bc"
 },
 {
 "k": [
@@ -813,7 +1279,7 @@
 "u": "https://es.euronews.com/video/2026/12/28/ultimas-noticias-28-diciembre-2026-mediodia",
 "i": "c9b0a407e3",
 "im": -0.3,
-"ev": "c9b0a407e3"
+"ev": "6d7b4b4695"
 },
 {
 "k": [
@@ -823,8 +1289,8 @@
 "Cine y series"
 ],
 "s": "esp",
-"d": "2026-12-28T10:44Z",
-"t": "Meses después de fracasar en cines, se estrena en Prime Video el último thriller de uno de los grandes directores del cine de acción",
+"d": "2026-12-28T10:40Z",
+"t": "Es el último espectáculo de acción de uno de los grandes directores del género, pero pasó desapercibida en cines. Ahora se estrena en Prime Video",
 "u": "https://www.espinof.com/amazon-prime-video/meses-despues-fracasar-cines-se-estrena-prime-video-ultimo-thriller-uno-grandes-directores-cine-accion",
 "i": "e2897b2ed4",
 "r": "Es difícil saber si es ya por incontinencia creativa o por necesidad económica, pero Guy Ritchie parece incapaz de parar de trabajar. No nos falta su película de manera anual, y ya hasta en ocasiones dirige varios episodios de serie. Con tal avalancha de estrenos, es fácil perder el ojo a algunas como ‘En la zona…",
@@ -921,7 +1387,7 @@
 "r": "Es cierto que China aún no está a la altura de SpaceX y mucho menos de todo Estados Unidos, pero su cadencia de lanzamientos demuestra que tiene claro que quiere hacerles la competencia. Así lo han asegurado varios medios de comunicación de Pakistán, un país aliado de China en temas espaciales. Según APP, hasta el 27…",
 "a": "Azucena Martín",
 "im": 0.8,
-"ev": "68b3e19dd5"
+"ev": "ac2a9ce80d"
 },
 {
 "k": [
@@ -1040,7 +1506,7 @@
 ],
 "s": "esp",
 "d": "2026-12-28T09:10Z",
-"t": "Esta noche en televisión, la oscarizada y conmovedora adaptación de una de las novelas más destacadas de todos los tiempos",
+"t": "Dos grandes estrellas del cine clásico hacen memorable esta adaptación familiar de un clásico imprescindible que puedes ver hoy en televisión",
 "u": "https://www.espinof.com/la-2/esta-noche-television-oscarizada-conmovedora-adaptacion-novelas-destacadas-todos-tiempos",
 "i": "5f324f4222",
 "r": "Siempre va a haber discusión con determinadas películas que adaptan libros sobre cómo la experiencia es diferente con respecto a la lectura, y se va a generar enfrentamiento con algunas libertades tomadas. Ni siquiera ser una de las novelas más adaptadas, con aproximaciones de todo tipo, libra de la conversación a…",
@@ -1196,12 +1662,12 @@
 ],
 "s": "xat",
 "d": "2026-12-28T08:14Z",
-"t": "Un intruso entró en Mistral AI en noviembre y la empresa avisó en Nochebuena: qué se sabe (y qué no) del ataque a Vibe",
+"t": "Mistral AI sufrió una intrusión en noviembre y avisó a los afectados en Nochebuena. Siete semanas después sigue faltando el dato",
 "u": "https://www.xataka.com/seguridad/intruso-entro-mistral-ai-noviembre-empresa-aviso-nochebuena-que-se-sabe-que-no-ataque-a-vibe",
 "i": "79278d6ea2",
 "r": "Apenas unas horas después de conocerse el acceso no autorizado a los datos de clientes de Vodafone en Reino Unido, la oleada de incidentes de ciberseguridad con la que se cierra el año nos deja uno más: la francesa Mistral AI ha confirmado que sufrió un ataque a principios de noviembre contra Vibe, el asistente que…",
 "a": "Pepu Ricca",
-"im": -0.1
+"im": -0.55
 },
 {
 "k": [
@@ -1272,10 +1738,10 @@
 "t": "Estados Unidos ataca Cuba",
 "u": "https://www.eldiario.es/internacional/eeuu-ataca-cuba_1_13761088.html",
 "i": "55d7c7e3d2",
-"r": "Donad Trump amenazó en la noche del domingo a Cuba asegurando que contaba con un plan de fabricación de drones y misiles Trump eleva la amenaza sobre Cuba y dice que EEUU “tiene la oportunidad de liberar” la isla",
+"r": "Donad Trump amenazó en la noche del domingo a Cuba asegurando que contaba con un plan de fabricación de drones y misiles Trump amenaza con una ofensiva “devastadora” si Cuba responde al bombardeo ilegal y abre la puerta a más ataques “si no cambia”",
 "a": "elDiario.es",
 "im": 0.55,
-"ev": "68b3e19dd5",
+"ev": "ac2a9ce80d",
 "c": 1
 },
 {
@@ -1291,8 +1757,7 @@
 "t": "Ataque de EE.UU. a Cuba: Trump confirma contactos con La Habana y Díaz-Canel dice que responderá \"con fuerza\"",
 "u": "https://es.euronews.com/2026/12/28/estados-unidos-ataca-instalaciones-militares-en-cuba-para-destruir-su-programa-de-drones-s",
 "i": "8cc1eb1870",
-"im": 1.05,
-"ev": "68b3e19dd5"
+"im": 1.05
 },
 {
 "k": [
@@ -1308,7 +1773,7 @@
 "u": "https://es.euronews.com/2026/12/28/trump-anuncia-el-bloqueo-de-los-envios-de-dinero-a-somalia-por-presuntos-vinculos-con-el-t",
 "i": "008d755006",
 "im": 0.6,
-"ev": "68b3e19dd5"
+"ev": "ac2a9ce80d"
 },
 {
 "k": [
@@ -1544,7 +2009,7 @@
 "u": "https://es.euronews.com/video/2026/12/28/ultimas-noticias-28-diciembre-2026-manana",
 "i": "cddc3a04a4",
 "im": -0.3,
-"ev": "c9b0a407e3"
+"ev": "6d7b4b4695"
 },
 {
 "k": [
@@ -1846,7 +2311,7 @@
 "u": "https://es.euronews.com/2026/12/27/un-caricom-dividido-pide-a-estados-unidos-abstenerse-de-invadir-cuba",
 "i": "2984e14bb3",
 "im": 0.6,
-"ev": "68b3e19dd5"
+"ev": "ac2a9ce80d"
 },
 {
 "k": [
@@ -2344,7 +2809,7 @@
 "u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-tarde",
 "i": "251db0e21a",
 "im": -0.3,
-"ev": "c9b0a407e3"
+"ev": "6d7b4b4695"
 },
 {
 "k": [
@@ -2841,7 +3306,7 @@
 "u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-mediodia",
 "i": "f3051dafbf",
 "im": -0.3,
-"ev": "c9b0a407e3"
+"ev": "6d7b4b4695"
 },
 {
 "k": [
@@ -2964,7 +3429,7 @@
 "u": "https://es.euronews.com/2026/12/27/diaz-canel-asegura-que-cuba-no-se-rendira-ante-una-posible-agresion-militar-de-estados-uni",
 "i": "ff658226ee",
 "im": 0.6,
-"ev": "68b3e19dd5"
+"ev": "ac2a9ce80d"
 },
 {
 "k": [
@@ -3184,7 +3649,7 @@
 "u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-manana",
 "i": "cc582fbf1d",
 "im": -0.3,
-"ev": "c9b0a407e3"
+"ev": "6d7b4b4695"
 },
 {
 "k": [
@@ -3811,7 +4276,7 @@
 "u": "https://es.euronews.com/video/2026/12/26/ultimas-noticias-26-diciembre-2026-tarde",
 "i": "4ddfce332e",
 "im": -0.3,
-"ev": "c9b0a407e3"
+"ev": "6d7b4b4695"
 },
 {
 "k": [
@@ -3828,7 +4293,7 @@
 "r": "Está siendo una gran Navidad para aquellos jugadores de PC que llevan días ampliando su biblioteca sin gastar un solo euro. Tras haber regalado títulos como Sea of Stars: Sunset Edition en Nochebuena y Deathloop durante el día de Navidad, Epic Games Store continúa regalando juegos gratis cada día. En esta ocasión, los…",
 "a": "Adrián Mira",
 "im": 0.3,
-"ev": "d4fb5fb6b8"
+"ev": "98f3e01812"
 },
 {
 "k": [
@@ -4264,7 +4729,7 @@
 "u": "https://es.euronews.com/video/2026/12/26/ultimas-noticias-26-diciembre-2026-mediodia",
 "i": "f685e7f116",
 "im": -0.3,
-"ev": "c9b0a407e3"
+"ev": "6d7b4b4695"
 },
 {
 "k": [
@@ -4613,7 +5078,7 @@
 "u": "https://es.euronews.com/video/2026/12/26/ultimas-noticias-26-diciembre-2026-manana",
 "i": "6786130730",
 "im": -0.3,
-"ev": "c9b0a407e3"
+"ev": "6d7b4b4695"
 },
 {
 "k": [
@@ -5233,7 +5698,7 @@
 "u": "https://es.euronews.com/video/2026/12/25/ultimas-noticias-25-diciembre-2026-tarde",
 "i": "56c475e902",
 "im": -0.3,
-"ev": "c9b0a407e3"
+"ev": "6d7b4b4695"
 },
 {
 "k": [
@@ -5262,7 +5727,7 @@
 "r": "El regalo de Navidad de Epic Games ya está aquí. La compañía ha estado repartiendo juegos gratis de forma diaria durante los últimos días, pero se ha reservado una de las jornadas más especiales de las fiestas invernales para entregar un título con el que más de un jugador se conectará rápidamente a la tienda de PC…",
 "a": "Brenda Giacconi",
 "im": -0.6,
-"ev": "d4fb5fb6b8"
+"ev": "98f3e01812"
 },
 {
 "k": [
@@ -5756,7 +6221,7 @@
 "u": "https://es.euronews.com/video/2026/12/25/ultimas-noticias-25-diciembre-2026-mediodia",
 "i": "58b479ff01",
 "im": -0.3,
-"ev": "c9b0a407e3"
+"ev": "6d7b4b4695"
 },
 {
 "k": [
@@ -6209,7 +6674,7 @@
 "u": "https://es.euronews.com/video/2026/12/25/ultimas-noticias-25-diciembre-2026-manana",
 "i": "f480ef7daf",
 "im": -0.3,
-"ev": "c9b0a407e3"
+"ev": "6d7b4b4695"
 },
 {
 "k": [
@@ -6860,8 +7325,7 @@
 "u": "https://www.eldiario.es/internacional/theguardian/apagones-precios-nubes-ataques-eeuu-e-israel-castiga-crisis-energetica-familias-iran_1_13756839.html",
 "i": "0a0c9188ef",
 "r": "Después de la campaña de bombardeos de Estados Unidos e Israel contra la infraestructura energética del país, los iraníes sufren una grave crisis de suministro, que se ha agravado este invierno Quién puede desatascar Ormuz y poner fin a la batalla naval entre EEUU e Irán ante el repunte de los ataques",
-"a": "Deepa Parent",
-"im": 1.0
+"a": "Deepa Parent"
 },
 {
 "k": [
@@ -6876,8 +7340,7 @@
 "u": "https://www.3djuegos.com/manga-anime/noticias/este-mitico-manga-anos-90-cumple-30-anos-regresa-secuela-forma-videojuego-protagonista-chainsaw-man",
 "i": "ba6dcc5866",
 "r": "El anime nunca pasa de moda y, si echamos la vista atrás, podemos encontrar grandes obras. Algunas son más conocidas que otras, como es el caso de One Piece o Evangelion, pero eso no significa que no existan otras que han marcado un hito. Ese es el caso de Hoshin Engi, una historia de fantasía que ahora regresa con un…",
-"a": "Raquel Cervantes",
-"im": 0.3
+"a": "Raquel Cervantes"
 },
 {
 "k": [
@@ -6888,8 +7351,7 @@
 "d": "2026-12-24T17:33Z",
 "t": "Un suicida mata al menos a 27 personas y hiere a otras 37 durante un funeral en el noroeste de Pakistán",
 "u": "https://es.euronews.com/2026/12/24/suicida-mata-menos-27-personas-hiere-otras-37-durante-funeral-noroeste-pakistan",
-"i": "60e93eaa97",
-"im": 0.6
+"i": "60e93eaa97"
 },
 {
 "k": [
@@ -6904,8 +7366,7 @@
 "d": "2026-12-24T17:32Z",
 "t": "Macron interviene para acelerar en Francia el acceso un nuevo medicamento contra el cáncer de páncreas",
 "u": "https://es.euronews.com/2026/12/24/macron-interviene-para-acelerar-en-francia-el-acceso-a-rasonque-para-cancer-de-pancreas",
-"i": "0daa1f00fc",
-"im": 1.05
+"i": "0daa1f00fc"
 },
 {
 "k": [
@@ -6920,8 +7381,7 @@
 "u": "https://www.espinof.com/actores-y-actrices/jon-hamm-revela-secuelas-fumar-cigarrillos-falsos-mad-men-tuvo-que-pasar-quirofano",
 "i": "78d99b6994",
 "r": "Interpretar a un personaje tan ligado al tabaco como Don Draper tuvo consecuencias inesperadas para Jon Hamm. Lo que parecía un simple elemento de caracterización en 'Mad Men' terminó convirtiéndose en un problema de salud: el actor acabó necesitando una operación de las cuerdas vocales después de pasar años fumando…",
-"a": "Víctor Mopez",
-"im": -0.05
+"a": "Víctor Mopez"
 },
 {
 "k": [
@@ -6936,8 +7396,7 @@
 "u": "https://www.xataka.com/ecologia-y-naturaleza/aparta-rudolph-que-llegan-ciervos-que-brillan-verdad",
 "i": "444086deef",
 "r": "¡Piensa en renos brillantes! Lo más probable es que te haya venido a la mente Rudolph, el reno de Papá Noel cuya nariz roja brilla sin parar. Pero Rudolph es un reno mágico. Cuando eres un animal con magia, brillar es lo más normal del mundo. Por eso, es aún más fascinante que existan ciervos totalmente normales que…",
-"a": "Azucena Martín",
-"im": 0.35
+"a": "Azucena Martín"
 },
 {
 "k": [
@@ -6950,8 +7409,7 @@
 "d": "2026-12-24T17:30Z",
 "t": "Irán no se rendirá ante la presión de Estados Unidos, afirma Araghchi a 'Euronews'",
 "u": "https://es.euronews.com/2026/12/24/iran-no-se-rendira-ante-la-presion-de-estados-unidos-afirma-araghchi-a-euronews",
-"i": "8865dc9efa",
-"im": 1.05
+"i": "8865dc9efa"
 },
 {
 "k": [
@@ -6964,8 +7422,7 @@
 "u": "https://www.xataka.com/magnet/buscaban-caza-perdido-1962-encontraron-goleta-intacta-que-se-hundio-1880-2-000-barriles-polvora",
 "i": "3fe7bd8f0f",
 "r": "El 1 de agosto de 1880, un fuerte temporal mandó al fondo del lago Superior, en la frontera entre Estados Unidos y Canadá, una pequeña goleta de 15 metros de eslora llamada Tom Boy. La buena noticia es que todos sus ocupantes salvaron la vida. La mala noticia es que toda la mercancía que llevaba, unos 2.000 barriles…",
-"a": "Eva R. de Luis",
-"im": 0.35
+"a": "Eva R. de Luis"
 },
 {
 "k": [
@@ -6976,9 +7433,7 @@
 "d": "2026-12-24T17:00Z",
 "t": "Últimas noticias | 24 diciembre 2026 - Tarde",
 "u": "https://es.euronews.com/video/2026/12/24/ultimas-noticias-24-diciembre-2026-tarde",
-"i": "4159371d85",
-"im": -0.3,
-"ev": "c9b0a407e3"
+"i": "4159371d85"
 },
 {
 "k": [
@@ -6994,9 +7449,7 @@
 "u": "https://www.3djuegos.com/juegos/sea-of-stars/noticias/puedes-conseguir-gratis-uno-mejores-jrpg-ultima-decada-como-regalo-navidad-debes-darte-prisa-tienes-24-horas",
 "i": "206c9d455a",
 "r": "Ya hace varios años que Epic Games comenzó con su tradición de regalarnos un juego gratis cada día durante las Navidades, y tenemos bastante claro cómo suele trabajar la compañía. La lógica, hay que decirlo, es bastante simple: la mayoría de los días entregan juegos de calidad pero no necesariamente muy populares y en…",
-"a": "Bruno Ouviña",
-"im": -0.6,
-"ev": "d4fb5fb6b8"
+"a": "Bruno Ouviña"
 },
 {
 "k": [
@@ -7011,8 +7464,7 @@
 "u": "https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad",
 "i": "3c179efc8a",
 "r": "Varios países habían rondado la idea, pero ha sido Países Bajos quien le ha puesto el cascabel al gato: un tribunal de Ámsterdam ha prohibido de forma cautelar a Meta comercializar sus gafas inteligentes con efecto inmediato, lo que atañe tanto a sus modelos propios como a los desarrollados con Ray-Ban y Oakley. Y no…",
-"a": "Eva R. de Luis",
-"im": 0.35
+"a": "Eva R. de Luis"
 },
 {
 "k": [
@@ -7026,7 +7478,6 @@
 "i": "4c3f9b7959",
 "r": "El rumor es un runrún de altavoces que suenan como un motor gripado que no dan certeza musical alguna: muchísimo menos se intuye, ni de lejos, algo parecido a los peces en el río El PP matiza su anuncio sobre los villancicos obligatorios en los tardeos de Murcia: “Nadie va a hacer de comisario”",
 "a": "Aldo Conway",
-"im": -0.8,
 "c": 1
 },
 {
@@ -7042,8 +7493,7 @@
 "u": "https://www.3djuegos.com/juegos/ghostpunch/noticias/casa-estara-encantada-he-pagado-yo-este-juego-steam-propone-echar-a-fantasmas-a-punetazos-ha-conquistado-a-100-000-jugadores",
 "i": "904b206584",
 "r": "Si os gusta el terror, tanto en el cine como en la televisión o en los videojuegos, seguro que muchos os habréis puesto mentalmente en la tesitura que viven los protagonistas para analizar cómo actuaríais. Pero ¿alguna vez habéis pensado en actuar como unos completos psicópatas y enfrentaros a puñetazos a un fantasma…",
-"a": "Alberto Lloria",
-"im": 0.3
+"a": "Alberto Lloria"
 },
 {
 "k": [
@@ -7058,8 +7508,7 @@
 "u": "https://www.espinof.com/divulgacion/escena-devastadora-vengadores-doomsday-tambien-nos-ha-dejado-teoria-loca-asi-creen-fans-marvel-que-nos-salvaremos-secret-wars",
 "i": "1af71a6607",
 "r": "Tras el estreno de 'Vengadores: Doomsday' vamos a tener intriga para rato, porque nos hemos quedado con un cliffhanger tremendo que, esperemos, se solucione el año que viene en 'Vengadores: Secret Wars'. La nueva película del Universo Cinematográfico de Marvel tiene momentos para echarse las manos a la cabeza por…",
-"a": "Mariló Delgado",
-"im": 0.3
+"a": "Mariló Delgado"
 },
 {
 "k": [
@@ -7072,8 +7521,7 @@
 "u": "https://www.xataka.com/investigacion/psicologia-tiene-claro-que-volvemos-siempre-a-mismas-peliculas-navidad-no-solo-nostalgia",
 "i": "faf042d3e9",
 "r": "Cuando estamos en plena época navideña, es bastante común sentarse en el sofá y buscar esas películas que asociamos directamente con la Navidad, como puede ocurrir con Harry Potter, The Holidays, Love Actually, Solo en casa o El Grinch. Y la pregunta que nos podemos hacer es bastante clara: ¿por qué volvemos siempre a…",
-"a": "José A. Lizana",
-"im": -0.55
+"a": "José A. Lizana"
 },
 {
 "k": [
@@ -7084,8 +7532,7 @@
 "d": "2026-12-24T15:53Z",
 "t": "Un ataque explosivo contra un taxi en Damasco deja al menos 3 muertos y varios heridos en vísperas de Navidad",
 "u": "https://es.euronews.com/2026/12/24/ataque-explosivo-contra-taxi-damasco-deja-menos-2-muertos-varios-heridos-visperas-navidad",
-"i": "c7d989872a",
-"im": 0.6
+"i": "c7d989872a"
 },
 {
 "k": [
@@ -7102,8 +7549,7 @@
 "u": "https://www.xataka.com/espacio/spacex-admite-que-freno-starlink-ucrania-supuestamente-se-estaban-saltando-normas-ucrania-niega",
 "i": "e543c1a9ba",
 "r": "El 23 de diciembre, SpaceX reconoció que en octubre limitó la velocidad de Starlink en Ucrania, después de comprobar que estaban conectándose a su red con drones. Según la compañía de Elon Musk, el contrato con la Fuerza Aérea de Estados Unidos, que fue la que solicitó las conexiones para Ucrania, era para uso desde…",
-"a": "Azucena Martín",
-"im": 0.8
+"a": "Azucena Martín"
 },
 {
 "k": [
@@ -7114,8 +7560,7 @@
 "d": "2026-12-24T15:22Z",
 "t": "Belén celebra la Nochebuena en una plaza del Pesebre con menos turistas este año",
 "u": "https://es.euronews.com/video/2026/12/24/belen-celebra-la-nochebuena-en-la-plaza-del-pesebre-con-menos-turistas",
-"i": "c4471cb2c3",
-"im": -0.3
+"i": "c4471cb2c3"
 },
 {
 "k": [
@@ -7131,8 +7576,7 @@
 "d": "2026-12-24T15:12Z",
 "t": "Estados Unidos y China prorrogan su tregua comercial 6 meses pese a la nueva tensión por los chips de IA",
 "u": "https://es.euronews.com/2026/12/24/estados-unidos-china-prorrogan-tregua-comercial-seis-meses-pese-nueva-tension-chips-ia",
-"i": "06c4805b5c",
-"im": 1.05
+"i": "06c4805b5c"
 },
 {
 "k": [
@@ -13030,24 +13474,6 @@
 },
 {
 "k": [
-"actualidad",
-"economia"
-],
-"g": [
-"Europa",
-"Vivienda"
-],
-"s": "eld",
-"d": "2026-12-22T17:24Z",
-"t": "La 'prioridad nacional' de PP y Vox para acceder a vivienda pública en Castilla y León vulnera la legislación europea",
-"u": "https://www.eldiario.es/castilla-y-leon/politica/prioridad-nacional-pp-vox-acceder-vivienda-publica-castilla-leon-vulnera-legislacion-europea_1_13753418.html",
-"i": "709aea7e7f",
-"r": "Dos comisarios europeos ya han advertido que en la UE existe un \"principio de no discriminación por nacionalidad\" y que se puede pedir un requisito máximo de cinco años de empadronamiento El Tribunal Constitucional paraliza la prioridad nacional aprobada por PP y Vox en la Comunitat Valenciana",
-"a": "Alba Camazón",
-"c": 1
-},
-{
-"k": [
 "actualidad"
 ],
 "g": [],
@@ -13246,22 +13672,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [
-"América"
-],
-"s": "eld",
-"d": "2026-12-22T16:10Z",
-"t": "La Justicia argentina condena a seis miembros del equipo médico de Maradona en el juicio por su muerte",
-"u": "https://www.eldiario.es/internacional/justicia-argentina-condena-seis-miembros-equipo-medico-maradona-juicio-muerte_1_13754360.html",
-"i": "86b9984a28",
-"r": "Entre los condenados está Leopoldo Luque, el médico de cabecera del futbolista, que ha sido sentenciado a 10 años de cárcel por el delito de homicidio simple con dolo eventual El segundo juicio en Argentina por la muerte de Maradona trata de enmendar el escándalo del primer intento",
-"a": "Mercedes López San Miguel",
-"c": 1
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -13321,22 +13731,6 @@
 "i": "7733c6e61c",
 "r": "A tres días de Navidad, quienes tenían previsto dedicar parte de su tiempo libre a los videojuegos pueden encontrarse con un contratiempo. Xbox Live está sufriendo una caída que afecta al inicio de sesión y al juego online este martes, 22 de diciembre. Microsoft ya ha reconocido la incidencia y asegura que sus equipos…",
 "a": "Javier Marquez"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"España"
-],
-"s": "eld",
-"d": "2026-12-22T15:29Z",
-"t": "De tener que pagar a plazos el décimo de Navidad a ganar un cuarto premio: la historia de Mari Ángeles en El Puerto",
-"u": "https://www.eldiario.es/andalucia/cadiz/pagar-plazos-decimo-navidad-ganar-cuarto-premio-historia-mari-angeles-puerto_1_13754188.html",
-"i": "591b07dac7",
-"r": "La mujer, que llevaba años abonada al mismo número, reconoce que el premio le hace mucha falta: \"Este año estaba a dos velas\"",
-"a": "Francisco J. Jiménez",
-"c": 1
 },
 {
 "k": [
@@ -15396,17 +15790,6 @@
 "i": "3dfb276284",
 "r": "Sala Segunda. Sentencia 75/2026, de 16 de noviembre de 2026. Recurso de amparo 359-2023. Promovido por don Rubén Rodríguez Ortiz en relación con las sentencias de las salas de lo penal del Tribunal Supremo, el Tribunal Superior de Justicia y la Audiencia Provincial de Navarra, que le condenaron por varios delitos. Supuesta vulneración de los derechos a la intimidad, a la presunción de inocencia, a un proceso con todas las garantías y al juez imparcial: desconexión de la antijuridicidad de la prueba -acceso a los dispositivos de almacenamiento masivo de información- obtenida con vulneración del derecho a la intimidad al prestar consentimiento el investigado ante el juez de instrucción y con asistencia letrada; garantía de la imparcialidad judicial respetada por el tribunal que inicialmente había conocido del recurso de apelación sin tomar posición sobre el contenido y la prueba incriminatoria. Voto particular.",
 "kn": 1
-},
-{
-"k": [
-"historia"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-20T15:45Z",
-"t": "Una pátina blanca empaña los frescos frente al Juicio Universal de la Capilla Sixtina",
-"u": "https://es.euronews.com/2026/12/20/una-patina-blanca-empana-los-frescos-frente-al-juicio-universal-de-la-capilla-sixtina",
-"i": "bf02ea7863"
 },
 {
 "k": [
