@@ -1,6 +1,255 @@
 {
-"fecha": "2026-12-28T17:56Z",
+"fecha": "2026-12-28T20:54Z",
 "noticias": [
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series",
+"Juegos de mesa"
+],
+"s": "3dj",
+"d": "2026-12-28T20:46Z",
+"t": "Una de las mejores series de fantasía basadas en Dungeons & Dragons prepara su regreso con una temporada final que ya tiene ventana de estreno",
+"u": "https://www.3djuegos.com/tv-series/noticias/mejores-series-fantasia-basadas-dungeons-dragons-prepara-su-regreso-temporada-final-que-tiene-ventana-estreno",
+"i": "98a01d8ea1",
+"r": "Tras encandilar a miles de fans de la fantasía y Dungeons & Dragons a lo largo de cuatro temporadas, Critical Role y Amazon Studios han confirmado que los últimos capítulos de La Leyenda de Vox Machina ya tienen una ventana de estreno. Por lo tanto, si has estado siguiendo las aventuras de Vex, Vax, Percy, Keyleth…",
+"a": "Brenda Giacconi",
+"im": 0.3
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-28T20:30Z",
+"t": "Jason Statham, sobre el único superhéroe que le gustaría interpretar: \"Sólo tenéis que darme la oportunidad\"",
+"u": "https://www.espinof.com/actores-y-actrices/jason-statham-unico-superheroe-que-le-gustaria-interpretar-solo-teneis-que-darme-oportunidad",
+"i": "ba34aa4362",
+"r": "Jason Statham es el gran héroe de acción de los últimos años. Puede que tenga películas peores y mejores, pero trabaja sin parar y es perfectamente consciente de sus limitaciones. Eso sí, hubo una vez que reconoció cuál es el único superhéroe que le gustaría interpretar: Daredevil.",
+"a": "Mikel Zorrilla",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2026-12-28T20:27Z",
+"t": "EURONEWS HOY | Las noticias del lunes 28 de diciembre de 2026: EE.UU. bombardea una instalación militar cubana",
+"u": "https://es.euronews.com/2026/12/28/euronews-hoy-las-noticias-del-lunes-28-de-diciembre-de-2026-eeuu-bombardea-una-instalacion",
+"i": "acd40ef79a",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-28T20:08Z",
+"t": "Fuerte nevada en Srinagar, Cachemira administrada por India, causa daños y trastorna los viajes",
+"u": "https://es.euronews.com/video/2026/12/28/fuerte-nevada-en-srinagar-cachemira-administrada-por-india-causa-danos-y-trastorna-los-via",
+"i": "d5a610deb3",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-28T20:00Z",
+"t": "J.K. Rowling baja al barro para defender al nuevo Snape: \"Solo dediqué 17 años a Harry Potter, pero ¿qué sabré yo?\"",
+"u": "https://www.espinof.com/series-de-ficcion/j-k-rowling-baja-al-barro-para-defender-a-paapa-essiedu-su-snape-solo-dedique-17-anos-a-harry-potter-que-sabre-yo",
+"i": "cf773277a0",
+"r": "Si algo tiene de positivo el estreno de la nueva adaptación de 'Harry Potter', esta vez en forma de serie de televisión para HBO, es que ha conseguido que J.K. Rowling haya dejado de teclear —solo por un momento, no nos flipemos— mensajes de odio contra la comunidad trans en su cuenta de X. Ahora, además de su…",
+"a": "Víctor López G.",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-28T20:00Z",
+"t": "Mar Santamaría, arquitecta: \"Muchos de los municipios que consideramos consolidados aún tienen carencias y mucho recorrido de mejora\"",
+"u": "https://www.xataka.com/magnet/mar-santamaria-arquitecta-muchos-municipios-que-consideramos-consolidados-tienen-carencias-recorrido-mejora",
+"i": "8f07f876ec",
+"r": "Hablar de calidad tiene siempre un componente subjetivo, uno que se vuelve especialmente delicado cuando afrontamos realidades tan poliédricas como una ciudad. ¿Es posible medir la calidad de un barrio? Y si la respuesta es ‘sí’, ¿cómo hacerlo, en qué fijarse? ¿Qué parámetros valorar y cómo encajarlos entre sí?",
+"a": "Carlos Prego",
+"im": 0.0
+},
+{
+"k": [
+"ciencia"
+],
+"g": [
+"Clima"
+],
+"s": "sinc",
+"d": "2026-12-28T20:00Z",
+"t": "Así colonizaron las tortugas bobas las playas españolas: impulsadas por el cambio climático",
+"u": "https://www.agenciasinc.es/Noticias/asi-colonizaron-las-tortugas-bobas-las-playas-espanolas-impulsadas-por-el-cambio-climatico",
+"i": "a5f36203d0",
+"r": "Un análisis genómico de 23 años demuestra que esta especie, tradicionalmente fiel a sus playas natales, está estableciendo con rapidez una nueva población reproductora en las costas españolas gracias al aumento de las temperaturas y al cruce genético entre individuos del Mediterráneo oriental y el Atlántico.",
+"a": "Antonio Villarreal",
+"im": 0.8,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-28T19:55Z",
+"t": "Moody's eleva la nota soberana de Azerbaiyán a Baa2, su nivel más alto desde la independencia",
+"u": "https://es.euronews.com/2026/12/28/moodys-eleva-la-nota-soberana-de-azerbaiyan-a-baa2-su-nivel-mas-alto-desde-la-independenci",
+"i": "a5d23887e5",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España",
+"América"
+],
+"s": "eld",
+"d": "2026-12-28T19:55Z",
+"t": "Cientos de personas denuncian desde Madrid el ataque de Estados Unidos a Cuba: “Es un acto de agresión imperialista”",
+"u": "https://www.eldiario.es/madrid/cientos-personas-denuncian-madrid-ataque-estados-unidos-cuba-acto-agresion-imperialista_1_13763157.html",
+"i": "6a5f06669f",
+"r": "La protesta, convocada frente al Ministerio de Asuntos Exteriores por la Asamblea Antiimperialista de Madrid, ha mostrado su solidaridad con el pueblo cubano y ha exigido el levantamiento del embargo comercial contra Cuba y sanciones internacionales a Trump y EEUU Trump amenaza con una ofensiva “devastadora” si Cuba responde y abre la puerta a más ataques “si no cambia”",
+"a": "Guillermo Martínez",
+"im": 0.55,
+"ev": "6a5f06669f",
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-28T19:46Z",
+"t": "Derribo controlado sale mal en Estambul: edificio se desploma sobre la autopista E-5 sin heridos",
+"u": "https://es.euronews.com/video/2026/12/28/derribo-controlado-sale-mal-en-estambul-edificio-se-desploma-sobre-la-autopista-e-5-sin-he",
+"i": "3114717954",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2026-12-28T19:19Z",
+"t": "El presidente cubano, Miguel Díaz Canel, afirma que la isla \"nunca atacará a EE.UU.\"",
+"u": "https://es.euronews.com/2026/12/28/el-presidente-cubano-miguel-diaz-canel-afirma-que-la-isla-nunca-atacara-a-eeuu",
+"i": "abfd3a48ac",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2026-12-28T19:11Z",
+"t": "Protestas en Roma y Berlín contra los bombardeos de EE.UU. sobre Cuba",
+"u": "https://es.euronews.com/video/2026/12/28/protestas-en-roma-y-berlin-contra-los-bombardeos-de-eeuu-sobre-cuba",
+"i": "71d7309245",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-28T19:00Z",
+"t": "Estas son las 10 mejores bandas sonoras de 2026: maestros veteranos, nuevos sonidos electrónicos y country épico",
+"u": "https://www.espinof.com/listas/estas-10-mejores-bandas-sonoras-2026-maestros-veteranos-nuevos-sonidos-electronicos-country-epico",
+"i": "10ff38cdd8",
+"r": "Hacer la banda sonora correcta para una película es un arte complejo. Hacer algo excesivamente bello puede ser una distracción o algo que subraye demasiado lo que ya se aprecia y cause molestia al espectador. Pasarse de minimalista tiene también la cualidad de no ofrecer nada que no pudiera haber ofrecido el silencio.",
+"a": "Pedro Gallego",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-28T18:59Z",
+"t": "Camerún: suben a 21 los muertos por avalancha humana antes del concierto de Tiakola",
+"u": "https://es.euronews.com/video/2026/12/28/camerun-suben-a-21-los-muertos-por-avalancha-humana-antes-del-concierto-de-tiakola",
+"i": "32ad466f53",
+"im": 1.05,
+"ev": "32ad466f53"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2026-12-28T18:48Z",
+"t": "Mientras Sánchez guarda silencio, Feijóo reclama una \"transición pacífica\" en Cuba",
+"u": "https://es.euronews.com/2026/12/28/mientras-sanchez-guarda-silencio-feijoo-reclama-una-transicion-pacifica-en-cuba",
+"i": "56856cd13c",
+"im": 0.6
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2026-12-28T18:21Z",
+"t": "Día de los Inocentes 2026: contenidos que te has podido creer, pero que eran inocentadas",
+"u": "https://maldita.es/desinfo/20261228/dia-de-los-inocentes-2026/",
+"i": "03442586aa",
+"r": "Os contamos otras bromas que han circulado en este nuevo día de los Inocentes y que se han difundido como reales:",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-28T18:00Z",
+"t": "'Puedes verlo todo' retuerce como ninguna otra la frontera entre la verdad y la mentira. Una obra fundamental a la que seguiremos dando vueltas durante años",
+"u": "https://www.espinof.com/documentales/puedes-verlo-todo-retuerce-como-ninguna-otra-frontera-verdad-mentira-obra-fundamental-a-que-seguiremos-dando-vueltas-durante-anos",
+"i": "d30c7ebfd8",
+"r": "Nos mienten a la cara a todas horas, todo el tiempo, sin parar. El engaño ha pasado de ser despreciable a convertirse casi en un arte, y los maestros del mismo son los que gobiernan el mundo mientras nos miran a la cara y nos prometen que no saben mentir. ¿Por qué tendría que engañarte? No tiene ningún motivo para…",
+"a": "Randy Meeks",
+"im": -0.05
+},
 {
 "k": [
 "videojuegos"
@@ -41,7 +290,7 @@
 "i": "ac2a9ce80d",
 "r": "Este vídeo de un bombardeo grabado desde una terraza no es del ataque de Estados Unidos a Cuba en diciembre de 2026, es de octubre de 2024. La búsqueda inversa de algunos fotogramas da como resultado publicaciones de ese momento en Maariv o TRT World y en redes sociales, donde identificaban el suceso como un ataque…",
 "im": 1.05,
-"ev": "ac2a9ce80d"
+"ev": "6a5f06669f"
 },
 {
 "k": [
@@ -52,10 +301,10 @@
 ],
 "s": "eld",
 "d": "2026-12-28T17:44Z",
-"t": "PNV y Compromís trasladan al rey su rechazo a un acuerdo PP-Vox: \"Preocupa la normalización de la extrema derecha\"",
+"t": "Frente Amplio, PNV y Compromís trasladan al rey su rechazo a un gobierno PP-Vox: \"Hay una amenaza real para la democracia\"",
 "u": "https://www.eldiario.es/politica/pnv-compromis-trasladan-rey-rechazo-acuerdo-pp-vox-preocupa-normalizacion-extrema-derecha_1_13762540.html",
 "i": "6cd6af4aa3",
-"r": "El líder del PP cuenta con sumar la mayoría absoluta de su partido y Vox y solo ha conseguido este lunes el 'sí' claro de UPN en la ronda de consultas, que continuará este martes con Abascal, Armengol y el propio Feijóo Feijóo llega a la ronda de consultas sin un acuerdo con Vox que ofrecer al rey",
+"r": "El líder del PP, que cuenta con la mayoría absoluta de su partido y Vox, solo ha conseguido este lunes el 'sí' de UPN en la ronda de consultas. El rey verá este martes a Abascal, Armengol y el propio Feijóo Feijóo llega a la ronda de consultas sin un acuerdo con Vox que ofrecer al rey",
 "a": "elDiario.es",
 "im": 0.55,
 "c": 1
@@ -73,7 +322,7 @@
 "u": "https://es.euronews.com/2026/12/28/ataque-eeuu-cuba-estrategia-trump-sin-invasion-analisis-rogelio-nunez-elcano",
 "i": "72514eef7b",
 "im": 0.25,
-"ev": "ac2a9ce80d"
+"ev": "6a5f06669f"
 },
 {
 "k": [
@@ -149,8 +398,7 @@
 "t": "La UE pide \"máxima contención\" a Trump tras la intervención militar de EE.UU. en Cuba",
 "u": "https://es.euronews.com/2026/12/28/la-ue-pide-maxima-contencion-a-trump-tras-la-intervencion-militar-de-eeuu-en-cuba",
 "i": "e1f90ae8bc",
-"im": 1.05,
-"ev": "e1f90ae8bc"
+"im": 1.05
 },
 {
 "k": [
@@ -166,8 +414,7 @@
 "i": "98f3e01812",
 "r": "La cadena de regalos de Epic Games no ha llegado a su fin. De hecho, los padres de Fortnite hoy nos dan un buen motivo para conectarnos a su tienda digital de PC y reclamar su nuevo juego gratis. Y es que se ha desvelado que los jugadores ahora pueden obtener el aplaudido Alien: Isolation sin pagar ni un solo céntimo…",
 "a": "Brenda Giacconi",
-"im": -0.6,
-"ev": "98f3e01812"
+"im": -0.6
 },
 {
 "k": [
@@ -429,7 +676,7 @@
 ],
 "s": "eurn",
 "d": "2026-12-28T15:08Z",
-"t": "La disidencia cubana respalda \"el fin de un ciclo histórico\", pero sin \"derramamiento de sangre\"",
+"t": "La disidencia cubana ve con buenos ojos \"el fin de un ciclo histórico\", pero sin \"derramamiento de sangre\"",
 "u": "https://es.euronews.com/2026/12/28/disidencia-cubana-respalda-intervencion-eeuu-evitar-derramamiento-sangre",
 "i": "28ab411356",
 "im": 1.05
@@ -1039,7 +1286,7 @@
 "r": "Tras días de constantes rumores sobre una intervención armada y en medio de la asfixia económica impuesta por la Casa Blanca, el ejército estadounidense ha atacado Cuba, donde se han oído explosiones y se ha registrado al menos un herido Estados Unidos ataca Cuba",
 "a": "Icíar Gutiérrez, Diego Larrouy",
 "im": 0.55,
-"ev": "ac2a9ce80d",
+"ev": "6a5f06669f",
 "c": 1
 },
 {
@@ -1230,11 +1477,10 @@
 ],
 "s": "eurn",
 "d": "2026-12-28T11:01Z",
-"t": "Intervención de EE.UU. en Cuba: España pide respeto al derecho internacional y la UE, \"una rápida desescalada\"",
+"t": "Intervención de EE.UU. en Cuba: la UE y la ONU piden no escalar la situación, China y Rusia condenan el ataque",
 "u": "https://es.euronews.com/2026/12/28/rusia-brasil-condenan-ataque-trump-cuba-bruselas-ue",
 "i": "416da2032a",
-"im": 1.05,
-"ev": "e1f90ae8bc"
+"im": 1.5
 },
 {
 "k": [
@@ -1387,7 +1633,7 @@
 "r": "Es cierto que China aún no está a la altura de SpaceX y mucho menos de todo Estados Unidos, pero su cadencia de lanzamientos demuestra que tiene claro que quiere hacerles la competencia. Así lo han asegurado varios medios de comunicación de Pakistán, un país aliado de China en temas espaciales. Según APP, hasta el 27…",
 "a": "Azucena Martín",
 "im": 0.8,
-"ev": "ac2a9ce80d"
+"ev": "6a5f06669f"
 },
 {
 "k": [
@@ -1741,7 +1987,7 @@
 "r": "Donad Trump amenazó en la noche del domingo a Cuba asegurando que contaba con un plan de fabricación de drones y misiles Trump amenaza con una ofensiva “devastadora” si Cuba responde al bombardeo ilegal y abre la puerta a más ataques “si no cambia”",
 "a": "elDiario.es",
 "im": 0.55,
-"ev": "ac2a9ce80d",
+"ev": "6a5f06669f",
 "c": 1
 },
 {
@@ -1773,7 +2019,7 @@
 "u": "https://es.euronews.com/2026/12/28/trump-anuncia-el-bloqueo-de-los-envios-de-dinero-a-somalia-por-presuntos-vinculos-con-el-t",
 "i": "008d755006",
 "im": 0.6,
-"ev": "ac2a9ce80d"
+"ev": "6a5f06669f"
 },
 {
 "k": [
@@ -2311,7 +2557,7 @@
 "u": "https://es.euronews.com/2026/12/27/un-caricom-dividido-pide-a-estados-unidos-abstenerse-de-invadir-cuba",
 "i": "2984e14bb3",
 "im": 0.6,
-"ev": "ac2a9ce80d"
+"ev": "6a5f06669f"
 },
 {
 "k": [
@@ -2950,7 +3196,8 @@
 "t": "Al menos 21 muertos en una estampida durante un concierto en Camerún",
 "u": "https://es.euronews.com/2026/12/27/al-menos-9-muertos-en-una-avalancha-ante-concierto-de-tiakola-en-camerun",
 "i": "330db4949b",
-"im": 1.05
+"im": 1.05,
+"ev": "32ad466f53"
 },
 {
 "k": [
@@ -3429,7 +3676,7 @@
 "u": "https://es.euronews.com/2026/12/27/diaz-canel-asegura-que-cuba-no-se-rendira-ante-una-posible-agresion-militar-de-estados-uni",
 "i": "ff658226ee",
 "im": 0.6,
-"ev": "ac2a9ce80d"
+"ev": "6a5f06669f"
 },
 {
 "k": [
@@ -4293,7 +4540,7 @@
 "r": "Está siendo una gran Navidad para aquellos jugadores de PC que llevan días ampliando su biblioteca sin gastar un solo euro. Tras haber regalado títulos como Sea of Stars: Sunset Edition en Nochebuena y Deathloop durante el día de Navidad, Epic Games Store continúa regalando juegos gratis cada día. En esta ocasión, los…",
 "a": "Adrián Mira",
 "im": 0.3,
-"ev": "98f3e01812"
+"ev": "d4fb5fb6b8"
 },
 {
 "k": [
@@ -5727,7 +5974,7 @@
 "r": "El regalo de Navidad de Epic Games ya está aquí. La compañía ha estado repartiendo juegos gratis de forma diaria durante los últimos días, pero se ha reservado una de las jornadas más especiales de las fiestas invernales para entregar un título con el que más de un jugador se conectará rápidamente a la tienda de PC…",
 "a": "Brenda Giacconi",
 "im": -0.6,
-"ev": "98f3e01812"
+"ev": "d4fb5fb6b8"
 },
 {
 "k": [
@@ -6962,7 +7209,6 @@
 "i": "d00da1fb20",
 "r": "Más allá de alertar de los riesgos de las pantallas, se busca mostrar \"lo bueno\" de no utilizar exclusivamente teléfonos y otros aparatos Unidad institucional total detrás de Euskaltzaindia para la promoción y protección del euskera",
 "a": "María Laura Ferreira Niño",
-"im": 0.1,
 "c": 1
 },
 {
@@ -6974,8 +7220,7 @@
 "d": "2026-12-24T20:31Z",
 "t": "Felipe VI llama a superar las divisiones y recuperar el diálogo en su mensaje de Navidad",
 "u": "https://es.euronews.com/2026/12/24/felipe-vi-llama-superar-divisiones-recuperar-dialogo-mensaje-de-navidad",
-"i": "f0eceba0b9",
-"im": -0.3
+"i": "f0eceba0b9"
 },
 {
 "k": [
@@ -6989,7 +7234,6 @@
 "i": "c5c3aaa1ae",
 "r": "El hallazgo de un recetario familiar en Lanzarote rescata 50 platos olvidados y reivindica la autoría de las mujeres frente a la memoria gastronómica que homogeneizó la posguerra",
 "a": "Carlota Martínez",
-"im": 0.1,
 "c": 1
 },
 {
@@ -7006,7 +7250,6 @@
 "i": "e282105b98",
 "r": "El Gobierno de Pedro Sánchez protegió a Felipe VI de la corrupción de Juan Carlos I pero chocó con el rey por las fotos con periodistas hostiles al Ejecutivo, y por la gestión de crisis como la dana de Valencia o la última entrada masiva de inmigrantes en Ceuta El Mensaje de Navidad - El rey reclama \"proteger los derechos básicos de los inmigrantes\" en plena ofensiva de las derechas",
 "a": "José Manuel Romero",
-"im": 0.55,
 "c": 1
 },
 {
@@ -7025,7 +7268,6 @@
 "i": "c224132312",
 "r": "El director del Instituto Superior de Sociología, Economía y Política (ISSEP) en España felicita públicamente a una veintena de diputados y senadores del partido de Abascal elegidos tras el 29N que son profesores, antiguos alumnos o ponentes del centro Las organizaciones ultra se preparan para influir en el futuro Gobierno",
 "a": "Marta Borraz",
-"im": 0.55,
 "c": 1
 },
 {
@@ -7044,7 +7286,6 @@
 "i": "055c07a5c3",
 "r": "El Departamento de Alejandro Nolasco no renovó el programa pese a contar con informes favorables de las tres provincias, según una de las educadoras afectadas. El Colegio de Educadores Sociales denuncia que hubo menores que pasaron semanas sin una persona de apoyo asignada Aragón aprueba unas cuentas marcadas por la agenda ultra, con la prioridad nacional y la rebaja fiscal como banderas",
 "a": "Pablo Alvira Fuertes",
-"im": 0.1,
 "c": 1
 },
 {
@@ -7059,7 +7300,6 @@
 "i": "52b136503a",
 "r": "El expresidente de la Generalitat incrementó el gasto en propaganda en 2025 hasta los 18 millones de euros y optó por regar a los medios conservadores y castigar a las cabeceras críticas Hemeroteca - Mazón regó a las grandes cabeceras de papel y radio y disparó a El Español y El Periòdic con la publicidad institucional",
 "a": "Laura Martínez, Yuly Jara",
-"im": 0.1,
 "c": 1
 },
 {
@@ -7076,7 +7316,6 @@
 "i": "c3f16047c8",
 "r": "El periodista y escritor reflexiona sobre la culpa, la ética, el goce y la generosidad que se esconden detrás de cada plato para constatar que comer no es para nada lo mismo que alimentarse Callos para desayunar, domingueros y porrón: la tradición del ‘esmorzar de forquilla’ vive una segunda juventud",
 "a": "Sandra Vicente",
-"im": 0.1,
 "c": 1
 },
 {
@@ -7092,7 +7331,6 @@
 "i": "630cda4e33",
 "r": "El 80% de las presas en España son madres, pero la gran mayoría cumple condena en prisiones diseñadas por y para hombres donde la falta de perspectiva de género convierte la gestación y la crianza en una carrera de obstáculos La vida de las mujeres en las cárceles de hombres: “Son infantilizadas y algunas van esposadas hasta al ginecólogo”",
 "a": "Irene Martínez Martínez",
-"im": 0.55,
 "c": 1
 },
 {
@@ -7108,8 +7346,7 @@
 "u": "https://www.eldiario.es/cultura/singapur-paga-gente-leer-libros-sera-solucion-crisis-lectura_1_13757907.html",
 "i": "070879ce88",
 "r": "Los psicólogos afirman que esta medida puede funcionar porque niños y adolescentes son proclives a reaccionar positivamente a las recompensas; aunque no debe percibirse como un salario, sino utilizar su potencial como detonante Ni el colegio ni la biblioteca, los nuevos lectores se forman en las redes: “Sin TikTok no estaría aquí”",
-"a": "Ella Creamer",
-"im": -0.35
+"a": "Ella Creamer"
 },
 {
 "k": [
@@ -7123,7 +7360,6 @@
 "i": "f0de6f80b0",
 "r": "El Consell d'Informatius elabora un informe en el que habla de \"menosprecio a los informativos\" y critican la deriva de la cadena en los programas externalizados; el responsable de informativos señala que el informe no recoge casos concretos y pide amparo al Consejo de Administración À Punt ya emula a Canal 9: denuncias de manipulación, censura de voces críticas con el PP e insultos contra Pedro Sánchez",
 "a": "Laura Martínez",
-"im": 0.1,
 "c": 1
 },
 {
@@ -7138,7 +7374,6 @@
 "i": "b72f9c3fbe",
 "r": "El Ayuntamiento de Porreres sostiene que la planta debía haber cesado su actividad y que la Guardia Civil detectó que estaban \"vertiendo líquido de huevo y restos al alcantarillado general\" La Justicia confirma el archivo de la causa contra la “granja de los horrores” de Mallorca",
 "a": "Nicolás Ribas",
-"im": 0.1,
 "c": 1
 },
 {
@@ -7153,7 +7388,6 @@
 "i": "d3b2ceb49c",
 "r": "Dos proyectos de ley aprobados por el Congreso brasileño aprietan las tuercas a las Big Tech, muy cuestionadas tras las injerencias en las elecciones presidenciales que acabó ganando Lula da Silva Qué ha cambiado en Australia tras un año del veto de redes sociales a los menores de 16 años: “En la práctica, se lo saltan”",
 "a": "Bernardo Gutiérrez",
-"im": 0.55,
 "c": 1
 },
 {
@@ -7170,7 +7404,6 @@
 "i": "08f2164f25",
 "r": "La apertura de cinco calles en el epicentro de las afecciones causadas por la negligente construcción de la línea 7B de Metro llega en un momento en que los vecinos damnificados han tenido que recurrir a los tribunales para recibir una indemnización justa Tres horas de corte en la línea 6 de Metro de Madrid en plena hora punta de este lunes por una avería en la catenaria",
 "a": "Guillermo Martínez",
-"im": 0.1,
 "c": 1
 },
 {
@@ -7185,7 +7418,6 @@
 "i": "8058adce7e",
 "r": "Es una prestación para familias numerosas, monoparentales y con menores con discapacidad que se pagaba desde los tres a los siete años y ahora se hará hasta que cumplan ocho El Estado desoye las llamadas a una quita de la deuda de Tubos Reunidos y pide en los juzgados cobrarla con preferencia",
 "a": "Iker Rioja Andueza",
-"im": 0.1,
 "c": 1
 },
 {
@@ -7200,7 +7432,6 @@
 "i": "f8c31707e8",
 "r": "El PP y Vox aprueban el proyecto de la nueva normativa que sustituye a la anterior de 1993 contra la que Acció Ecologista-Agró presentó 109 enmiendas y denuncia que, entre otras cosas, recorta el área de influencia forestal, por prevención de incendios, de 500 a 400 metros; el PSPV y Compromís ven la ley “especuladora y opaca” l PP valenciano presiona con mensajes y llamadas a una diputada de Compromís embarazada para acelerar la Ley del Suelo",
 "a": "Carlos Navarro Castelló",
-"im": 0.1,
 "c": 1
 },
 {
@@ -7217,7 +7448,6 @@
 "i": "c41f445ba5",
 "r": "Los vecinos han reunido los 688,76 euros de deuda pendiente y la intervención de dos representantes municipales ha permitido desbloquear la situación en menos de una hora, justo antes de Navidad",
 "a": "Francisco J. Jiménez",
-"im": -0.8,
 "c": 1
 },
 {
@@ -7235,7 +7465,6 @@
 "i": "098959f7e4",
 "r": "Felipe VI recuerda las \"tragedias ferroviarias de Adamuz y Urda\" o el \"asalto masivo\" a Ceuta, sin mencionar a Marruecos, mientras alerta de la \"sensación de deterioro del Estado del bienestar\", de la \"degradación de los servicios públicos\" o de \"la pérdida de poder adquisitivo\" Vox insiste en expulsar de España a “millones de personas” en plenas negociaciones con el PP",
 "a": "Aitor Riveiro",
-"im": 0.55,
 "c": 1
 },
 {
@@ -7251,8 +7480,7 @@
 "u": "https://www.espinof.com/estrenos/he-vuelto-a-ver-harry-potter-piedra-filosofal-serie-hbo-tiene-muy-facil-para-ser-mejor-que-pelicula-daniel-radcliffe-aspecto-clave",
 "i": "3965978948",
 "r": "Quedan ya apenas unas horas para el estreno de la esperadísima serie de 'Harry Potter' de HBO. Las primeras reacciones a la misma han sido bastante positivas, pero en Warner han preferido apostar por el mayor hermetismo posible y no ha facilitado el acceso a la prensa, así que las críticas profesionales todavía…",
-"a": "Mikel Zorrilla",
-"im": 0.3
+"a": "Mikel Zorrilla"
 },
 {
 "k": [
@@ -7265,8 +7493,7 @@
 "u": "https://www.xataka.com/historia-tecnologica/boton-cerrar-puertas-ascensor-lleva-30-anos-hacer-nada-muchos-edificios-estados-unidos",
 "i": "875e5e75a0",
 "r": "Lo veo siempre que me desplazo en transporte público o estoy en una gran zona comercial: cuando me meto en un ascensor con otros desconocidos, alguien pulsa el botón para cerrar las puertas con la intención de así partir hacia la planta a la que queremos ir más pronto. Y resulta que, en muchos ascensores de Estados…",
-"a": "Miguel López",
-"im": 0.35
+"a": "Miguel López"
 },
 {
 "k": [
@@ -7279,8 +7506,7 @@
 "u": "https://www.3djuegos.com/retro-gaming/noticias/hace-30-anos-sega-regalo-demo-que-se-transformaba-juego-navideno-cuando-llegaba-diciembre",
 "i": "4af5fb8d21",
 "r": "¿Quién no recuerda esa época en la que comprar una revista de videojuegos podía traernos un disco con distintas demos de regalo? A veces incluso los propios videojuegos, como Tekken 4, incluían uno de estos CDs. Entre todos estos adelantos, uno de los más particulares sería Christmas NiGHTS into Dreams, una aventura…",
-"a": "Raquel Cervantes",
-"im": -0.6
+"a": "Raquel Cervantes"
 },
 {
 "k": [
@@ -7293,8 +7519,7 @@
 "d": "2026-12-24T18:04Z",
 "t": "Rusia acusa al Vaticano de \"acto hostil\" tras el traslado de un concierto en Roma por protestas ucranianas",
 "u": "https://es.euronews.com/2026/12/24/rusia-acusa-vaticano-acto-hostil-tras-traslado-concierto-roma-por-protestas-ucranianas",
-"i": "68f4f925d0",
-"im": 1.05
+"i": "68f4f925d0"
 },
 {
 "k": [
@@ -7309,8 +7534,7 @@
 "u": "https://www.xataka.com/magnet/invencion-panettone-obsesion-espana-dulce-italiano-le-pisa-talones-al-tradicional-roscon",
 "i": "76702befaa",
 "r": "En la última década, el panetone ha inundado el mercado español, provocando una guerra entre los fabricantes italianos y cambiando sustancialmente algunos de los hábitos más asentados de la Navidad española. La pregunta es... ¿por qué? Y hay parte de la explicación que es consustancial a las modas culinarias, claro…",
-"a": "Javier Jiménez",
-"im": 0.35
+"a": "Javier Jiménez"
 },
 {
 "k": [
@@ -12932,20 +13156,6 @@
 "k": [
 "actualidad"
 ],
-"g": [],
-"s": "eld",
-"d": "2026-12-22T20:45Z",
-"t": "Eneko Andueza avisa de una campaña \"orquestada\" de \"descalificaciones\" del PNV para atacarle tras las generales",
-"u": "https://www.eldiario.es/euskadi/eneko-andueza-avisa-campana-orquestada-descalificaciones-pnv-atacarle-generales_1_13754113.html",
-"i": "7d0a065889",
-"r": "El líder del PSE-EE insiste en su tesis de que los socialistas serán los que peleen con EH Bildu en las municipales y forales La Euskadi política mira a las elecciones de mayo ahora con Denis Itxaso pero a la espera de los candidatos forales del PP",
-"a": "Iker Rioja Andueza",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
 "g": [
 "Europa"
 ],
@@ -12969,191 +13179,6 @@
 "t": "SpaceX hace historia al capturar por completo el cohete orbital Starship por primera vez en su base de Texas",
 "u": "https://es.euronews.com/2026/12/22/spacex-hace-historia-capturar-completo-cohete-orbital-starship-primera-vez-base-texas-eeuu",
 "i": "b9c564ca6b"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-22T20:30Z",
-"t": "Alcaldes, exministros y deportistas olímpicos, entre los nuevos diputados",
-"u": "https://www.eldiario.es/politica/alcaldes-exministros-deportistas-olimpicos-nuevos-diputados_1_13750764.html",
-"i": "4a6abe5a2b",
-"r": "Casi la mitad de los 350 diputados se estrenan este miércoles en el Congreso en una legislatura marcada por la renovación de perfiles, el regreso de antiguos diputados y la salida de figuras destacadas de la política nacional Feijóo elige a Cayetana Álvarez de Toledo como presidenta del Congreso",
-"a": "Sara Marón",
-"c": 1
-},
-{
-"k": [
-"sociedad",
-"actualidad"
-],
-"g": [
-"Educación"
-],
-"s": "eld",
-"d": "2026-12-22T20:30Z",
-"t": "Las comunidades del PP, contra el profesorado de la escuela pública: \"Es una estrategia mundial\"",
-"u": "https://www.eldiario.es/sociedad/comunidades-pp-profesorado-escuela-publica-estrategia-mundial_1_13753290.html",
-"i": "a825ddc87d",
-"r": "Las medidas de Galicia, la Comunitat Valenciana y Madrid contra el supuesto adoctrinamiento en la escuela se concretan en expedientes y autocensura. \"Están consiguiendo que se discuta si la educación pública adoctrina mientras se mantiene un absoluto silencio sobre la concertada\", advierte un experto Las familias exigen a Ayuso que negocie con el profesorado en huelga",
-"a": "Daniel Sánchez Caballero",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Europa"
-],
-"s": "eld",
-"d": "2026-12-22T20:30Z",
-"t": "¿Pretende Rusia atacar Europa? Esto es lo que creen los servicios de espionaje",
-"u": "https://www.eldiario.es/internacional/theguardian/pretende-rusia-atacar-europa-creen-servicios-espionaje_1_13753791.html",
-"i": "d2ef51ea5a",
-"r": "Ante el endurecimiento de la retórica rusa, y con una campaña de sabotajes cada vez más descarada, surgen temores de que Putin busque poner a prueba los límites de la OTAN Putin no cede en sus objetivos en Ucrania pese al cortejo a Trump y fortificará Kaliningrado entre advertencias a Europa",
-"a": "Shaun Walker",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-22T20:30Z",
-"t": "Un presunto secuestro, un arma sin rastro y la muerte de Bilal a manos de la Policía: \"Seguimos sin saber la verdad\"",
-"u": "https://www.eldiario.es/murcia/sociedad/presunto-secuestro-arma-rastro-muerte-bilal-manos-policia-seguimos_1_13753412.html",
-"i": "ec980c172e",
-"r": "Ocho días después de la muerte del joven de 21 años, la Guardia Civil investiga si los agentes hicieron un uso proporcionado de la fuerza, mientras la familia cuestiona la versión policial La Audiencia de Asturias condena a dos años de cárcel a un policía local por un delito de lesiones",
-"a": "Aldo Conway",
-"c": 1
-},
-{
-"k": [
-"historia"
-],
-"g": [
-"Libros"
-],
-"s": "eld",
-"d": "2026-12-22T20:30Z",
-"t": "La novela contra el trabajo que nos quita la vida: \"Nos tiramos en el sofá y esperamos a que llegue el lunes\"",
-"u": "https://www.eldiario.es/cultura/libros/novela-trabajo-quita-vida-tiramos-sofa-esperamos-llegue-lunes_1_13753215.html",
-"i": "f397dd08a8",
-"r": "El escritor Teodoro Jiménez Pozo debuta con ‘Estructuras Invisibles S.L’, un relato sobre la precariedad laboral ubicado en el mundo de los camioneros en Tenerife Las mejores novelas españolas de debut de 2026",
-"a": "Clara Nuño",
-"c": 1
-},
-{
-"k": [
-"historia"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-22T20:30Z",
-"t": "Los mejores ensayos científicos de 2026",
-"u": "https://www.eldiario.es/cultura/libros/mejores-ensayos-cientificos-2026_1_13752120.html",
-"i": "839e833836",
-"r": "Recopilamos diez libros para explorar desde los secretos del cuerpo humano hasta los desafíos medioambientales, pasando por los avances de la genética forense y los misterios del universo Los mejores ensayos políticos de 2026",
-"a": "Laura García Higueras",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"España"
-],
-"s": "eld",
-"d": "2026-12-22T20:30Z",
-"t": "Los vecinos que seguirán viendo coches pese al soterramiento de la A-5 en Madrid: \"Estamos peor que antes\"",
-"u": "https://www.eldiario.es/madrid/somos/vecinos-seguiran-viendo-coches-pese-soterramiento-5-madrid-peor_1_13750563.html",
-"i": "b9fed5de51",
-"r": "Los barrios de Campamento y Aluche quedan fuera del Paseo Verde del Suroeste pese a sufrir las obras: el túnel estará frente a casas o una biblioteca, un \"agravio por 700 metros sin cubrir\" que el Ayuntamiento explica por la Operación Campamento o el Metro y que Almeida pretende atender en una segunda fase Almeida rectifica y extenderá el soterramiento de la A-5 hasta el final de Cuatro Vientos, como pedían los vecinos",
-"a": "Guillermo Hormigo",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-22T20:30Z",
-"t": "Docentes de nueve institutos de Zaragoza y de la Universidad exigen que se retire la \"censura\" a 'Historia de una maestra'",
-"u": "https://www.eldiario.es/aragon/cultura/docentes-nueve-institutos-zaragoza-universidad-exigen-retire-censura-historia-maestra_1_13754730.html",
-"i": "c62a30a202",
-"r": "El manifiesto 'Contra la censura' suma apoyos más allá de los departamentos de Lengua, mientras el pleno rechaza, con los votos de PP, Vox y de la tránsfuga Marisa Gaspar, una moción de ZeC para que ninguna obra vuelva a ser excluida por su contenido El PP de Zaragoza veta una obra de teatro para jóvenes sobre una maestra republicana por no ser “neutral”",
-"a": "Luis Faci",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"España"
-],
-"s": "eld",
-"d": "2026-12-22T20:30Z",
-"t": "La Guardia Civil apunta un trato de favor “por afinidad” al presidente de Diputación en las oposiciones investigadas en Mijas",
-"u": "https://www.eldiario.es/andalucia/malaga/guardia-civil-apunta-trato-favor-afinidad-presidente-diputacion-oposiciones-investigadas-mijas_1_13754563.html",
-"i": "51055f41d6",
-"r": "Francisco Salado, alcalde de Rincón de la Victoria, presidente de la Diputación de Málaga y senador electo, informó al exjefe policial ahora en prisión de que su hijo se presentaba a las oposiciones El hijo del jefe y familiares de cargos del PP en Málaga destacan en las oposiciones a policía local investigadas en Mijas",
-"a": "Néstor Cenizo",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-22T20:30Z",
-"t": "La mina de Aznalcóllar asegura que en cinco meses tendrá la solución a los vertidos tóxicos que llegan a Doñana",
-"u": "https://www.eldiario.es/sevilla/mina-aznalcollar-asegura-cinco-meses-tendra-solucion-vertidos-toxicos-llegan-donana_1_13747605.html",
-"i": "eaad153003",
-"r": "Anuncia que ha recibido los permisos para un proyecto que presentó en 2018 y que, mediante un canal y un dique de hormigón, pretende conducir el agua de lluvia para que no se mezcle con las escombreras mineras y evitar así que lleguen metales pesados al parque nacional a través del río Guadiamar Agua contaminada con metales pesados de la vieja mina de Aznalcóllar se filtra al Guadiamar y llega hasta Doñana",
-"a": "Antonio Morente",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"España"
-],
-"s": "eld",
-"d": "2026-12-22T20:30Z",
-"t": "De Peret a Rosalía: la rumba catalana tiene mil y una vidas",
-"u": "https://www.eldiario.es/catalunya/peret-rosalia-rumba-catalana-mil-vidas_1_13717178.html",
-"i": "5f3947b2ec",
-"r": "Este estilo, que se ha convertido en la banda sonora de Barcelona, es mucho más que un género musical. El periodista Jordi Barrachina repasa su historia y sus principales figuras en ‘Las mil y una rumbas’ (Comanegra) Petitet, el gitano que llevó la rumba al templo de la ópera: “No quiero a los mejores músicos, sólo buenas personas”",
-"a": "Luis Benavides",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-22T20:30Z",
-"t": "El nuevo Congreso echa a andar mientras el PP presiona para un Gobierno de coalición que Vox ve \"al 50%\"",
-"u": "https://www.eldiario.es/politica/nuevo-congreso-echa-andar-pp-presiona-gobierno-coalicion-vox-ve-50_1_13754646.html",
-"i": "eaaea4bb4b",
-"r": "La elección de Álvarez de Toledo para presidir la Cámara Baja augura una legislatura bronca y azuza el temor de la izquierda y nacionalistas a un posible recorte de derechos parlamentarios Perfil - Cayetana Álvarez de Toledo, una aristócrata para presidir el Congreso",
-"a": "Aitor Riveiro, Gonzalo Cortizo, Daniel Ríos",
-"c": 1
 },
 {
 "k": [
@@ -13232,22 +13257,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-22T19:10Z",
-"t": "Fenavin, la Feria Nacional del Vino que no se celebrará por primera vez en 25 años con un gobierno PP y Vox",
-"u": "https://www.eldiario.es/castilla-la-mancha/agroalimentaria/fenavin-feria-nacional-vino-no-celebrara-primera-vez-25-anos-gobierno-pp-vox_1_13753256.html",
-"i": "a14297d552",
-"r": "Una repercusión directa en la economía de Ciudad Real, distintas valoraciones entre bodegas grandes y pequeñas y consenso total sobre la necesidad de dar \"una vuelta\" a una cita que tiene importantes competidoras en el panorama nacional e internacional El Tribunal de Recursos Contractuales anula parte del pliego de la asistencia técnica de Fenavin",
-"a": "Pilar Virtudes",
-"c": 1
-},
-{
-"k": [
 "espacio",
 "ciencia"
 ],
@@ -13301,22 +13310,6 @@
 "t": "Trump quiere ampliar la Casa Blanca comprando la sede histórica de la Cruz Roja",
 "u": "https://es.euronews.com/2026/12/22/trump-quiere-ampliar-la-casa-blanca-comprando-la-sede-historica-de-la-cruz-roja",
 "i": "1a3ec4da02"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-22T18:37Z",
-"t": "Armengol tacha de \"radical\" a Álvarez de Toledo y anticipa que el PSOE peleará por las lenguas cooficiales en el Congreso",
-"u": "https://www.eldiario.es/politica/armengol-tacha-radical-alvarez-toledo-anticipa-psoe-peleara-lenguas-cooficiales-congreso_1_13754734.html",
-"i": "cb7536313e",
-"r": "La presidenta de la gestora socialista se muestra orgullosa del \"legado\" del Gobierno y del que deja ella como presidenta de la Cámara Baja y promete que el partido lo defenderá \"con uñas y dientes\" Armengol decide mantener a Patxi López y Juan Espadas como portavoces del PSOE en el Congreso y el Senado",
-"a": "Daniel Ríos",
-"c": 1
 },
 {
 "k": [
