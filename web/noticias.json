@@ -1,6 +1,512 @@
 {
-"fecha": "2026-12-29T11:56Z",
+"fecha": "2026-12-29T15:00Z",
 "noticias": [
+{
+"k": [
+"tecnologia"
+],
+"g": [],
+"s": "iee",
+"d": "2026-12-29T15:00Z",
+"t": "Who Gets the Moon’s Radio Spectrum?",
+"u": "https://spectrum.ieee.org/moon-radio-spectrum",
+"en": 1,
+"i": "22d883547d",
+"a": "Margo Anderson",
+"im": -0.7
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-29T14:56Z",
+"t": "Europa se queda atrás frente a EE.UU. en el ranking de empresas más valiosas",
+"u": "https://es.euronews.com/2026/12/29/europa-se-queda-atras-frente-a-eeuu-en-el-ranking-de-empresas-mas-valiosas",
+"i": "0d2c257093",
+"im": 0.6
+},
+{
+"k": [
+"sociedad",
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "eld",
+"d": "2026-12-29T14:53Z",
+"t": "Así han colonizado las tortugas bobas las playas españolas en los últimos 20 años",
+"u": "https://www.eldiario.es/sociedad/han-colonizado-tortugas-bobas-playas-espanolas-ultimos-20-anos_1_13764258.html",
+"i": "7736f0dd0e",
+"r": "Un análisis genómico de 23 años demuestra que esta especie, tradicionalmente fiel a sus playas natales, está estableciendo con rapidez una nueva población reproductora en las costas españolas, gracias al aumento de las temperaturas y al cruce genético entre individuos del Mediterráneo oriental y el Atlántico Lo que el pez cebra revela sobre la fertilidad masculina",
+"a": "Antonio Villareal",
+"im": 0.55,
+"ev": "7736f0dd0e",
+"c": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Inteligencia artificial",
+"Internet"
+],
+"s": "xat",
+"d": "2026-12-29T14:30Z",
+"t": "Facebook pasó de ser la red social más querida a una de las empresas más odiadas. Anthropic está siguiendo sus pasos",
+"u": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos",
+"i": "20922f16f9",
+"r": "Hay empresas que se ganan una reputación en sus comienzos y, con el paso de los años, terminan despertando opiniones contrarias a las del inicio. Porque no cumplieron las expectativas, terminaron abandonando a los usuarios o explotando en exceso su información personal. Meta, la antigua Facebook, es un buen ejemplo de…",
+"a": "Iván Linares",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-29T14:19Z",
+"t": "Feijóo presiona a Abascal y pide a Álvarez de Toledo ser investido en la semana del 11 de enero",
+"u": "https://www.eldiario.es/politica/feijoo-presiona-abascal-pide-alvarez-toledo-investido-semana-11-enero_1_13764142.html",
+"i": "fa101bfc89",
+"r": "El líder del PP traslada al jefe del Estado su \"voluntad de acortar los plazos lo máximo posible\" mientras señala a la presidenta del Congreso las fechas para ser elegido jefe del Gobierno Abascal confirma que hará presidente a Feijóo “en cualquier circunstancia”: “Aunque me lance adoquines a la cabeza el día de la investidura”",
+"a": "Aitor Riveiro",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad",
+"tecnologia"
+],
+"g": [
+"Inteligencia artificial"
+],
+"s": "eurn",
+"d": "2026-12-29T14:14Z",
+"t": "1 de cada 8 adultos en el Reino Unido confía en agentes de IA para invertir su dinero",
+"u": "https://es.euronews.com/2026/12/29/uno-de-cada-8-adultos-en-el-reino-unido-confia-en-agentes-de-ia-para-invertir-su-dinero",
+"i": "b117203646",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T14:13Z",
+"t": "Grecia aplicará desde enero de 2027 la prohibición de redes para menores de 15",
+"u": "https://es.euronews.com/2026/12/29/grecia-aplicara-desde-enero-de-2027-la-prohibicion-de-redes-para-menores-de-15",
+"i": "db00ab4e41",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PC"
+],
+"s": "3dj",
+"d": "2026-12-29T14:00Z",
+"t": "Tiene un 98% de reseñas positivas en Steam, pero solo lo han jugado 18 personas. La culpa es de Valve, dice su creador",
+"u": "https://www.3djuegos.com/pc/noticias/tiene-98-resenas-positivas-steam-solo-han-jugado-18-personas-culpa-valve-dice-su-creador",
+"i": "5566d980a0",
+"r": "No muchos desarrolladores pueden presumir de que casi la totalidad de las reseñas de su último videojuego en Steam sean positivas. Sin embargo, de poco sirve semejante porcentaje si, tras casi cuatro meses a la venta, apenas has conseguido que 85 jugadores se animen a valorar tu trabajo. Esta es la situación en la que…",
+"a": "Alberto Lloria",
+"im": 0.3
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T14:00Z",
+"t": "Denis Villeneuve revela que 'El Padrino' es la película que más ha visto en su vida y explica su homenaje en 'Dune: Parte Tres': \"Es como la Biblia del cine\"",
+"u": "https://www.espinof.com/directores-y-guionistas/denis-villeneuve-revela-que-padrino-pelicula-que-ha-visto-su-vida-explica-su-homenaje-dune-parte-tres-como-biblia-cine",
+"i": "e628d3fba1",
+"r": "Las películas de 'Dune' de Denis Villeneuve beben de muchas influencias, pero hay una que parece haber dejado una huella especialmente profunda en su última entrega: la trilogía de 'El Padrino', dirigida por Francis Ford Coppola.",
+"a": "Belén Prieto",
+"im": 0.3,
+"ev": "e628d3fba1"
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Inteligencia artificial"
+],
+"s": "iee",
+"d": "2026-12-29T14:00Z",
+"t": "The Top 5 AI Stories of 2026",
+"u": "https://spectrum.ieee.org/top-ai-news-2026",
+"en": 1,
+"i": "4eabcf33e1",
+"a": "Eliza Strickland",
+"im": -0.7
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-29T13:58Z",
+"t": "La app de Digi gana dos funciones para el router: reinicio a distancia y optimización de los canales Wi-Fi",
+"u": "https://www.xataka.com/router/app-digi-gana-dos-funciones-para-router-reinicio-a-distancia-optimizacion-canales-wi-fi",
+"i": "4ac5a62d2e",
+"r": "Digi ha ampliado las posibilidades que abarca Mi DIGI, su app para gestionar la conexión y planes de sus clientes. Tal y como explican desde BandaAncha, ahora sus clientes podrán tanto reiniciar el router a distancia como optimizar los canales de la red Wi-Fi. Ambas opciones se incluyen en el repaso que ha publicado…",
+"a": "Antonio Vallejo",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eurn",
+"d": "2026-12-29T13:34Z",
+"t": "Felipe VI propone a Feijóo como candidato a la investidura como presidente del Gobierno",
+"u": "https://es.euronews.com/2026/12/29/felipe-vi-propone-a-feijoo-como-candidato-a-la-presidencia-del-gobierno-y-abre-la-via-a-su",
+"i": "3daab9b059",
+"im": 1.05,
+"ev": "3daab9b059"
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T13:30Z",
+"t": "Prime Video cancela la serie de acción más cara de la historia: un thriller de los directores de 'Vengadores: Doomsday' eclipsado por 'Reacher'",
+"u": "https://www.espinof.com/series-de-ficcion/prime-video-cancela-serie-accion-cara-historia-thriller-directores-vengadores-doomsday-eclipsado-reacher",
+"i": "b470ba0f06",
+"r": "Amazon Prime Video por fin ha tomado una decisión sobre el futuro de la segunda serie de televisión más cara de todos los tiempos, pues 'Citadel' ha sido cancelada y finalmente no tendremos temporada 3 del thriller de acción protagonizado por Richard Madden y Proyanka Chopra.",
+"a": "Mikel Zorrilla",
+"im": 0.3
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Inteligencia artificial"
+],
+"s": "xat",
+"d": "2026-12-29T13:30Z",
+"t": "La nueva letra pequeña de PlayStation permite entrenar IA con tus datos. Y no incluye un botón para decir que no",
+"u": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
+"i": "145607c244",
+"r": "El 26 de diciembre, justo después de Navidad, muchos usuarios de PlayStation recibieron un correo anunciando una actualización pensada para unificar sus políticas de privacidad y aclarar cómo se usan los datos. El detalle que ha levantado ampollas está en el calendario: el mensaje indicaba que los cambios entraron en…",
+"a": "Pepu Ricca",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-29T13:30Z",
+"t": "Muere un hombre sin hogar en el incendio de una chabola en Palma",
+"u": "https://www.eldiario.es/illes-balears/sociedad/muere-hombre-hogar-incendio-chabola-palma_1_13764505.html",
+"i": "5a46ad6000",
+"r": "La víctima ha sufrido quemaduras en el 100% de su cuerpo. Unides Podem denuncia un \"crimen social\" y acusa al Ayuntamiento de negligencia política por la situación de abandono de las personas sin hogar",
+"a": "Esther Ballesteros",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"España"
+],
+"s": "eld",
+"d": "2026-12-29T13:22Z",
+"t": "El Gobierno de Ayuso niega haber insultado a los profesores en huelga pese a calificarlos de “garrapatas” y “energúmenos”",
+"u": "https://www.eldiario.es/madrid/gobierno-ayuso-niega-haber-insultado-profesores-huelga-pese-calificarlos-garrapatas-energumenos_1_13763855.html",
+"i": "e120193fd4",
+"r": "La consejera de Educación sostiene que las declaraciones de la presidenta madrileña se referían a determinadas actuaciones durante las movilizaciones y no al conjunto del profesorado Un informe del Gobierno de Ayuso reconoce que Madrid es la comunidad que menos invierte por alumno",
+"a": "Sara Marón",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T13:16Z",
+"t": "Finlandia compra un radar antidrones de 80 millones tras la incursión de un misil ruso en su espacio aéreo",
+"u": "https://es.euronews.com/2026/12/29/finlandia-compra-un-radar-antidrones-de-80-millones-tras-un-misil-ruso-en-su-espacio-aereo",
+"i": "a85bb3a8f7",
+"im": 0.6,
+"ev": "a85bb3a8f7"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T12:53Z",
+"t": "5 empresas de Santander X que desarrollan soluciones en distintos sectores",
+"u": "https://es.euronews.com/2026/12/29/5-empresas-de-santander-x-que-desarrollan-soluciones-en-distintos-sectores",
+"i": "920ab8df00",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T12:52Z",
+"t": "Baterías del tamaño de una mochila, la alternativa para ahorrar en electricidad ante la crisis energética",
+"u": "https://es.euronews.com/2026/12/29/baterias-del-tamano-de-una-mochila-ayudan-a-negocios-de-nueva-york-a-reducir-la-factura-de",
+"i": "955c7e495f",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-29T12:47Z",
+"t": "El PSOE pide al Supremo que impute a los financiadores de Alvise y que testifiquen sus antiguos eurodiputados",
+"u": "https://www.eldiario.es/politica/psoe-pide-supremo-impute-financiadores-alvise-testifiquen-antiguos-eurodiputados_1_13764147.html",
+"i": "7d8a9774c0",
+"r": "La acusación popular solicita al juez que investiga la financiación de SALF en 2024 que testifiquen tanto Diego Solier como Nora Junco y que comparezcan como imputados los empresarios que pagaron miles de euros a la candidatura europea para saber si existieron \"compromisos o acuerdos previos\" para impulsar el partido a cambio de trato político de favor La Policía sospecha que un gran empresario inmobiliario financió a Alvise para tener “influencia” en el Parlamento Europeo",
+"a": "Elena Herrera, Alberto Pozas",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Inteligencia artificial",
+"Móviles"
+],
+"s": "xat",
+"d": "2026-12-29T12:46Z",
+"t": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil",
+"u": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
+"i": "c237bc1806",
+"r": "OpenAI ha añadido a Codex Cloud, su agente de programación en la nube, una vista previa interactiva de aplicaciones para iPhone y iPad. Esto quiere decir que ahora el usuario puede describir en ChatGPT la app que tiene en mente y podrá probarla en el navegador, pedir cambios sobre la marcha, y todo desde el móvil. Eso…",
+"a": "Antonio Vallejo",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-29T12:42Z",
+"t": "Guardiola lleva a la Asamblea la segunda universidad privada de Extremadura en 14 meses",
+"u": "https://www.eldiario.es/extremadura/politica/guardiola-lleva-asamblea-segunda-universidad-privada-extremadura-14-meses_1_13764190.html",
+"i": "54e9a6165a",
+"r": "El Gobierno de PP y Vox aprueba el anteproyecto de la Universidad Abierta de Extremadura, promovida por el grupo Planeta en modalidad online y que tendrá sede en Badajoz PP y Vox aprueban la primera universidad privada de Extremadura sin completar la tramitación y con informes negativos",
+"a": "Santiago Manchado",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad",
+"tecnologia",
+"videojuegos"
+],
+"g": [
+"Inteligencia artificial",
+"Cine y series"
+],
+"s": "eurn",
+"d": "2026-12-29T12:41Z",
+"t": "Actores resucitados y rodajes más baratos: así podría transformar la IA Hollywood en 2027",
+"u": "https://es.euronews.com/2026/12/29/hollywood-en-2027-la-ia-podria-cambiar-actores-y-rodajes",
+"i": "9aea8f5c16",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PC"
+],
+"s": "3dj",
+"d": "2026-12-29T12:30Z",
+"t": "A golpe de contratos millonarios se puede poner a 86 streamers a jugar al mismo RPG en Twitch. Lo difícil es que vuelvan a hacerlo gratis",
+"u": "https://www.3djuegos.com/juegos/silver-palace/noticias/a-golpe-contratos-millonarios-se-puede-poner-a-86-streamers-a-jugar-al-rpg-twitch-dificil-que-vuelvan-a-hacerlo-gratis",
+"i": "2acb631d2f",
+"r": "Si sois usuarios asiduos de Twitch o de cualquier otra plataforma de streaming actual, sabréis que, por norma general, dominan los juegos más notorios como GTA 6, Fortnite o League of Legends. Sin embargo, de tanto en tanto se cuela algún juego aparentemente desconocido, al menos para el gran público, que llama la…",
+"a": "Alberto Lloria",
+"im": 0.3
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T12:30Z",
+"t": "Silka Luisa, creadora de 'Blade Runner 2099', sobre el final de la serie: \"La línea divisoria entre humanos y replicantes es muy difusa\"",
+"u": "https://www.espinof.com/directores-y-guionistas/silka-luisa-creadora-blade-runner-2099-final-serie-linea-divisoria-humanos-replicantes-muy-difusa",
+"i": "02681fa36f",
+"r": "El final de 'Blade Runner 2099' ha dejado a los espectadores con una de esas preguntas que la ciencia ficción plantea y que no siempre está dispuesta a responder: ¿qué nos convierte realmente en humanos? La serie de Silka Luisa, protagonizada por Hunter Schafer y Michelle Yeoh, recupera uno de los grandes dilemas de…",
+"a": "Belén Prieto",
+"im": 0.3
+},
+{
+"k": [
+"ciencia"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-29T12:30Z",
+"t": "Siempre hemos creído que el tiempo pasa más rápido al hacernos mayores. La ciencia cree que hay otras razones",
+"u": "https://www.xataka.com/investigacion/siempre-hemos-creido-que-tiempo-pasa-rapido-al-hacernos-mayores-ciencia-cree-que-hay-otras-razones",
+"i": "3eb62e7546",
+"r": "Otra vez es diciembre. Cuesta asimilar que hace apenas un parpadeo estábamos despidiendo el año anterior y, casi sin darnos cuenta, las luces navideñas y las uvas vuelven a estar encima. Es una sensación universal que suele resumirse en una frase hecha que repetimos en casi cualquier sobremesa: cuanto más mayores nos…",
+"a": "José A. Lizana",
+"im": 0.35
+},
+{
+"k": [
+"verificacion"
+],
+"g": [
+"Imágenes falsas"
+],
+"s": "maldita",
+"d": "2026-12-29T12:30Z",
+"t": "No, este vídeo no muestra a las tropas estadounidenses llegando a Cuba en paracaídas, es de unos ejercicios de entrenamiento en Texas en 2022",
+"u": "https://maldita.es/desinfo/20261229/un-video-muestra-la-fuerza-aerea-de-estados-unidos-lanzando-en-paracaidas-a-tropas-del-ejercito-en-cub/",
+"i": "c60296d091",
+"r": "Puedes consultar más verificaciones como esta sobre el ataque de Estados Unidos a Cuba en este artículo.",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "eld",
+"d": "2026-12-29T12:19Z",
+"t": "'Las tres mellizas' vuelven 31 años después con una serie animada en su versión \"más punki\"",
+"u": "https://www.eldiario.es/catalunya/tres-mellizas-vuelven-31-anos-despues-serie-animada-version-punki_1_13763908.html",
+"i": "2411d2d4c5",
+"r": "TV3 estrena este miércoles 26 capítulos de 11 minutos que conservan los elementos y personajes centrales de la trama, pero incorporan una visión renovada, así como una técnica de ilustración con acuarela que la hace \"menos digital\" que las últimas emisiones ¿Qué dibujos animados aportan más a los niños pequeños? La ciencia tiene su claro ganador y lo recomienda a todos los padres",
+"a": "elDiario.es Catalunya",
+"im": -0.25,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T12:13Z",
+"t": "Paraguay bajo el agua: la crecida récord del río Paraguay obliga a evacuar a la población",
+"u": "https://es.euronews.com/video/2026/12/29/el-rio-paraguay-alcanza-maximos-historicos-y-obliga-a-evacuaciones",
+"i": "1428d520bb",
+"im": 1.05
+},
+{
+"k": [
+"actualidad",
+"economia"
+],
+"g": [
+"España",
+"Vivienda"
+],
+"s": "eld",
+"d": "2026-12-29T12:10Z",
+"t": "Euskadi blindará las zonas tensionadas si PP y Vox derogan la ley de Vivienda y hace frente común con Navarra y Catalunya",
+"u": "https://www.eldiario.es/euskadi/euskadi-blindara-zonas-tensionadas-si-pp-vox-derogan-ley-vivienda-frente-comun-navarra-catalunya_1_13763593.html",
+"i": "9418eecb25",
+"r": "El consejero socialista Itxaso, a punto de dejar el cargo, anuncia reformas normativas para salvar ventajas como las bonificaciones fiscales, los programas de ayudas o el veto a los pisos turísticos, pero da por perdido el tope de precios y la prórroga de contratos y queda en el aire el futuro de Erandio Euskadi aprueba de una tacada los presupuestos para 2027 y cuatro reformas legislativas más en materia de Vivienda",
+"a": "Iker Rioja Andueza",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad",
+"historia"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T12:06Z",
+"t": "Max, el cachorro de chow chow que rompe con décadas de tradición en el Vaticano y conquista al Papa León",
+"u": "https://es.euronews.com/2026/12/29/segun-los-medios-el-papa-leo-xiv-acoge-a-un-chow-chow-en-el-vaticano",
+"i": "256a3899c5",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T12:00Z",
+"t": "La historia real detrás de 'Harry el sucio', el clásico de Clint Eastwood",
+"u": "https://www.espinof.com/actores-y-actrices/harry-sucio-historia-real-clasico-clint-eastwood",
+"i": "1471ee6a16",
+"r": "En 1971, Clint Eastwood se metió en la piel de Harry Callahan, un inspector de policía dispuesto a saltarse cualquier límite para atrapar a los criminales que aterrorizaban San Francisco. 'Harry el sucio', dirigida por Don Siegel, se convirtió rápidamente en uno de los grandes referentes del cine policiaco. Sin…",
+"a": "Víctor Mopez",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-29T11:58Z",
+"t": "Europa concentra casi la mitad de los anuncios de Airbnb del mundo: ¿Qué países tienen más?",
+"u": "https://es.euronews.com/2026/12/29/francia-encabeza-la-lista-de-paises-europeos-con-mas-anuncios-de-airbnb",
+"i": "2c8d796697",
+"im": -0.3
+},
 {
 "k": [
 "actualidad"
@@ -10,7 +516,7 @@
 ],
 "s": "eurn",
 "d": "2026-12-29T11:55Z",
-"t": "Interpol detiene a 161 fugitivos en una operación entre Europa y Latinoamérica",
+"t": "Interpol detiene a 161 fugitivos en una macrooperación contra el crimen organizado con España y América Latina",
 "u": "https://es.euronews.com/2026/12/29/interpol-detiene-a-161-fugitivos-en-una-operacion-entre-europa-y-latinoamerica",
 "i": "a74485429f",
 "im": 0.6
@@ -132,10 +638,10 @@
 ],
 "s": "eld",
 "d": "2026-12-29T11:13Z",
-"t": "Abascal confirma que hará presidente a Feijóo \"en cualquier circunstancia\": \"Aunque me lance adoquines a la cabeza el día de la investidura\"",
+"t": "Abascal confirma que apoyará a Feijóo \"en cualquier circunstancia\": \"Aunque me lance adoquines a la cabeza en la investidura\"",
 "u": "https://www.eldiario.es/politica/abascal-confirma-reapaldo-feijoo-verse-rey-pide-comprension-secretismo-negociaciones-pp_1_13763951.html",
 "i": "fabaab3ec5",
-"r": "El líder de Vox mantiene la incógnita sobre si entrará en el Gobierno y pide \"comprensión\" por el secretismo de las negociaciones, que embarrancan en la política exterior El ataque de EEUU a Cuba evidencia las contradicciones de Feijóo y Abascal en política exterior",
+"r": "El líder de Vox mantiene la incógnita sobre si entrará en el Gobierno y pide \"comprensión\" por el secretismo de las negociaciones, que embarrancan en la política exterior Actualización - Feijóo presiona a Abascal y pide a Álvarez de Toledo ser investido en la semana del 11 de enero",
 "a": "Aitor Riveiro",
 "im": 1.0,
 "c": 1
@@ -224,7 +730,7 @@
 "g": [],
 "s": "eurn",
 "d": "2026-12-29T11:01Z",
-"t": "Un minuto para perder los ahorros de toda una vida: así combate Tailandia las redes de estafas en Internet",
+"t": "Un minuto para perder los ahorros de toda una vida: así combate Tailandia las redes de estafas en internet",
 "u": "https://es.euronews.com/2026/12/29/un-minuto-para-perder-los-ahorros-de-toda-una-vida-asi-combate-tailandia-las-redes-de-esta",
 "i": "ba7d26e779",
 "im": 1.05
@@ -316,7 +822,8 @@
 "u": "https://maldita.es/desinfo/20261229/finlandia-aeronave-ucrania-rusia/",
 "i": "01d2e0eddc",
 "r": "",
-"im": 1.05
+"im": 1.05,
+"ev": "a85bb3a8f7"
 },
 {
 "k": [
@@ -412,8 +919,8 @@
 "PC"
 ],
 "s": "3dj",
-"d": "2026-12-29T10:16Z",
-"t": "Ni siquiera ha salido en Steam y ya tiene una copia en Roblox. Lo curioso es que es una copia oficial y gratis por miedo a la IA",
+"d": "2026-12-29T10:15Z",
+"t": "Ni siquiera ha salido en Steam y ya tiene una copia en Roblox. Lo curioso es que es una 'copia oficial' y gratis creada por miedo a la IA",
 "u": "https://www.3djuegos.com/pc/noticias/siquiera-ha-salido-steam-tiene-copia-roblox-curioso-que-copia-oficial-gratis-ia",
 "i": "9a466f5695",
 "r": "Hasta hace relativamente poco, anunciar un título independiente y conseguir que se hiciese viral en redes sociales era la excusa perfecta para descorchar el champán y celebrar el éxito por todo lo alto. Sin embargo, con el auge de la IA y los modelos más avanzados de Anthropic u OpenAI, capaces de replicar conceptos…",
@@ -458,12 +965,12 @@
 ],
 "s": "xat",
 "d": "2026-12-29T10:00Z",
-"t": "En plena fiebre del turrón, hay un producto que se está comiendo el mercado navideño en España: la marca blanca",
+"t": "Los grandes fabricantes de turrón llevan años reinventando el sector. Ahora la marca blanca se lo está comiendo",
 "u": "https://www.xataka.com/magnet/plena-fiebre-turron-hay-producto-que-se-esta-comiendo-mercado-navideno-espana-marca-blanca",
 "i": "696b3ac503",
 "r": "Ni idea de qué cenaréis en casa esta Nochevieja, pero me arriesgaría a decir que a la hora del postre o incluso antes de que os sentéis a comer, a modo de picoteo, habrá una bandejita con turrón de marca blanca. Y este último detalle es importante. En plena fiebre turronera, con los fabricantes apostando por sabores…",
 "a": "Carlos Prego",
-"im": -0.55
+"im": 0.35
 },
 {
 "k": [
@@ -1321,7 +1828,8 @@
 "i": "f7d50b6700",
 "r": "Convertirse en otra persona nunca había sonado tan desagradable. Robert Pattinson se mete en la piel de Scytale en 'Dune: Parte Tres', el asesino capaz de modificar su apariencia física para adoptar la identidad de otros personajes. Una habilidad que no solo exigía un importante trabajo visual, sino también una…",
 "a": "Víctor Mopez",
-"im": 0.3
+"im": 0.3,
+"ev": "e628d3fba1"
 },
 {
 "k": [
@@ -1440,7 +1948,7 @@
 "r": "El líder de Vox comprometerá ante Felipe VI su apoyo al candidato del PP pese a que siguen las negociaciones para un acuerdo y, en teoría, no ha decidido si quiere o no formar parte de un Gobierno de coalición Feijóo llega a la ronda de consultas sin un acuerdo con Vox que ofrecer al rey",
 "a": "Aitor Riveiro, José Enrique Monrosi",
 "im": 1.0,
-"ev": "5bd00daef5",
+"ev": "3daab9b059",
 "c": 1
 },
 {
@@ -1522,7 +2030,7 @@
 "t": "‘En nombre de otro’, el último éxito del cine español del año: “Si no estás pendiente desde el primer minuto, te vas a perder”",
 "u": "https://www.eldiario.es/cultura/cine/nombre-ultimo-exito-cine-espanol-ano-si-no-pendiente-primer-minuto-vas-perder_1_13762488.html",
 "i": "ff78e34eb1",
-"r": "Oriol Paulo cuenta las claves de su nueva película. Un thriller lleno de giros que protagonizan Eduard Fernández, Mario Casas y Blanca Suárez, y que ha comenzado como uno de las más vistas de la plataforma Nanni Moretti: “No es casual que en un tiempo tan cargado de odio yo haya hecho una película de amor”",
+"r": "Oriol Paulo cuenta las claves de su nueva película. Un thriller lleno de giros que protagonizan Eduard Fernández, Mario Casas y Blanca Suárez, y que ha comenzado como una de las más vistas de la plataforma Nanni Moretti: “No es casual que en un tiempo tan cargado de odio yo haya hecho una película de amor”",
 "a": "Javier Zurro",
 "im": 0.2,
 "c": 1
@@ -1791,6 +2299,7 @@
 "r": "Un análisis genómico de 23 años demuestra que esta especie, tradicionalmente fiel a sus playas natales, está estableciendo con rapidez una nueva población reproductora en las costas españolas gracias al aumento de las temperaturas y al cruce genético entre individuos del Mediterráneo oriental y el Atlántico.",
 "a": "Antonio Villarreal",
 "im": 0.8,
+"ev": "7736f0dd0e",
 "c": 1
 },
 {
@@ -1904,7 +2413,7 @@
 ],
 "s": "esp",
 "d": "2026-12-28T19:00Z",
-"t": "Estas son las 10 mejores bandas sonoras de 2026: maestros veteranos, nuevos sonidos electrónicos y country épico",
+"t": "De John Williams a Ludwig Göransson e increíbles baladas country: estas son las mejores bandas sonoras del cine 2026",
 "u": "https://www.espinof.com/listas/estas-10-mejores-bandas-sonoras-2026-maestros-veteranos-nuevos-sonidos-electronicos-country-epico",
 "i": "10ff38cdd8",
 "r": "Hacer la banda sonora correcta para una película es un arte complejo. Hacer algo excesivamente bello puede ser una distracción o algo que subraye demasiado lo que ya se aprecia y cause molestia al espectador. Pasarse de minimalista tiene también la cualidad de no ofrecer nada que no pudiera haber ofrecido el silencio.",
@@ -2428,7 +2937,7 @@
 ],
 "s": "ce",
 "d": "2026-12-28T15:10Z",
-"t": "Statement von der Leyen on Cuba",
+"t": "Statement by President von der Leyen on Cuba",
 "u": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
 "i": "e1f9143a05",
 "r": "We are actively monitoring the situation in Cuba after the US military strikes. We call for maximum restraint, rapid de-escalation and respect for international...",
@@ -2651,7 +3160,7 @@
 "g": [],
 "s": "xat",
 "d": "2026-12-28T14:00Z",
-"t": "Japón necesita extranjeros, pero quiere que antes hagan sus deberes: 620 horas de estudio del idioma para instalarse",
+"t": "En plena hecatombe demográfica, Japón quiere ponérselo más difícil a los inmigrantes: 620 horas de estudio del idioma",
 "u": "https://www.xataka.com/magnet/plan-japon-extranjeros-que-se-mudan-alli-conozcan-pais-que-estudien-idioma-600-horas",
 "i": "fb826602df",
 "r": "Japón lleva años sumido en un invierno demográfico que está drenando su población, envejeciendo la sociedad y lastrando la natalidad, un cóctel explosivo que le obliga a mirar a la inmigración en busca de mano de obra. Sin embargo, el país no está dispuesto a abrir sus puertas a cualquier precio. Aunque el Gobierno ya…",
@@ -3284,7 +3793,7 @@
 "u": "https://es.euronews.com/2026/12/28/felipe-vi-inicia-la-ronda-de-consultas-para-la-investidura-de-feijoo",
 "i": "093cbe5d71",
 "im": 1.05,
-"ev": "5bd00daef5"
+"ev": "3daab9b059"
 },
 {
 "k": [
@@ -4468,7 +4977,7 @@
 "r": "Las derechas mantienen su negociación secreta, posponen el pacto a 2027 y dejan en el aire la entrada de los ultras en el Gobierno, divididos internamente sobre una posible coalición, mientras ambos avanzan en su toma de control de las instituciones tras el 29N El Mensaje de Navidad - El rey reclama \"proteger los derechos básicos de los inmigrantes\" en plena ofensiva de las derechas",
 "a": "Aitor Riveiro",
 "im": 0.55,
-"ev": "5bd00daef5",
+"ev": "3daab9b059",
 "c": 1
 },
 {
@@ -5299,7 +5808,6 @@
 "r": "En su primer mensaje público desde el discurso de Navidad del rey, el líder del primer partido del Congreso y único candidato a la investidura ha pedido a soberanistas e independentistas que \"reconsideren su posición\" Abascal advierte de que PP y Vox pueden llegar a las consultas con el rey sin acuerdo para la investidura de Feijóo",
 "a": "elDiario.es",
 "im": 0.55,
-"ev": "5bd00daef5",
 "c": 1
 },
 {
@@ -7994,8 +8502,7 @@
 "u": "https://www.xataka.com/medicina-y-salud/sindrome-corazon-festivo-existe-justo-navidad-donde-probable-que-se-sufra",
 "i": "b2b32afc8e",
 "r": "Las cenas de empresa, la Nochebuena y la Nochevieja (y alguna tardebuena también) suelen dejar a la mañana siguiente una serie de síntomas muy característicos como el cansancio, el dolor de cabeza o la sed. Sin embargo, hay un síndrome realmente interesante que aparece en estas fechas tan señaladas y que se llama…",
-"a": "José A. Lizana",
-"im": -0.55
+"a": "José A. Lizana"
 },
 {
 "k": [
@@ -8008,8 +8515,7 @@
 "d": "2026-12-25T15:00Z",
 "t": "Familias ucranianas honran a sus caídos en un cementerio de Leópolis en Nochebuena",
 "u": "https://es.euronews.com/video/2026/12/25/familias-ucranianas-honran-a-sus-caidos-en-un-cementerio-de-leopolis-en-nochebuena",
-"i": "bdf12ca526",
-"im": 0.15
+"i": "bdf12ca526"
 },
 {
 "k": [
@@ -8020,8 +8526,7 @@
 "d": "2026-12-25T14:41Z",
 "t": "El presidente de Finlandia, Stubb: \"El objeto derribado el miércoles probablemente era un misil ruso\"",
 "u": "https://es.euronews.com/2026/12/25/finlandia-afirma-que-el-objeto-que-ha-abatido-era-probablemente-un-misil-ruso",
-"i": "9057698dcc",
-"im": 0.7
+"i": "9057698dcc"
 },
 {
 "k": [
@@ -8036,8 +8541,7 @@
 "u": "https://www.3djuegos.com/playstation/noticias/1993-alguien-utilizo-foto-programa-diseno-3d-aquello-provoco-que-terminase-todos-tus-juegos-favoritos",
 "i": "d89e0819b0",
 "r": "Que al empezar una partida a Banjo-Kazooie te topases de lleno con un pedazo del cementerio de Mortal Kombat 3 estaba lejos de ser una casualidad, pero como ya habrás imaginado tampoco era algo premeditado con la intención de generar traumitas entre los críos de la época. Para encontrarle una explicación a la mezcla…",
-"a": "Rubén Márquez",
-"im": -0.6
+"a": "Rubén Márquez"
 },
 {
 "k": [
@@ -8052,8 +8556,7 @@
 "u": "https://www.espinof.com/directores-y-guionistas/steve-rogers-no-ve-tele-al-vengadores-doomsday-me-ha-dejado-esa-sensacion-uno-sus-mayores-giros-argumentales-que-siquiera-sus-directores-entienden",
 "i": "884afcb57b",
 "r": "Tras la despedida a Tony Stark en 'Vengadores: Endgame', parecía que Robert Downey Jr. había dejado para siempre en Universo Cinematográfico de Marvel. Pero entonces en Marvel Studios pegaron un volantazo anunciando con todo bombo y platillo que el actor sería el encargado de encarnar al Doctor Muerte, uno de los…",
-"a": "Mariló Delgado",
-"im": 0.3
+"a": "Mariló Delgado"
 },
 {
 "k": [
@@ -8066,8 +8569,7 @@
 "u": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
 "i": "4a37e988a0",
 "r": "Acompañadme en esta triste historia. En marzo de 2021, un ransomware tumbó el SEPE. La Agencia Española de Protección de Datos investigó el caso y concluyó que el organismo \"no disponía de las medidas de seguridad razonables\" y que, además, había avisado tarde. El castigo fue un apercibimiento, es decir, un toque de…",
-"a": "Jose García",
-"im": 0.35
+"a": "Jose García"
 },
 {
 "k": [
@@ -8080,8 +8582,7 @@
 "u": "https://spectrum.ieee.org/top-consumer-electronics-news-2026",
 "en": 1,
 "i": "45ccb0ec80",
-"a": "Michael Koziol",
-"im": -0.7
+"a": "Michael Koziol"
 },
 {
 "k": [
@@ -8092,8 +8593,7 @@
 "d": "2026-12-25T13:23Z",
 "t": "Budapest acoge por primera vez la mayor entrega navideña de comida para personas sin hogar",
 "u": "https://es.euronews.com/2026/12/25/budapest-acoge-por-primera-vez-la-mayor-entrega-navidena-de-comida-para-personas-sin-hogar",
-"i": "0075eed006",
-"im": 0.15
+"i": "0075eed006"
 },
 {
 "k": [
@@ -8106,8 +8606,7 @@
 "d": "2026-12-25T13:16Z",
 "t": "El Papa León XIV reza por Gaza, Sudán y Ucrania en su bendición navideña",
 "u": "https://es.euronews.com/2026/12/25/el-papa-leon-xiv-reza-por-gaza-sudan-y-ucrania-en-su-bendicion-navidena",
-"i": "e4c16d2013",
-"im": 0.15
+"i": "e4c16d2013"
 },
 {
 "k": [
@@ -8123,8 +8622,7 @@
 "u": "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
 "i": "9b5ea4ba3f",
 "r": "Los líderes de la IA se han unido. Han dejado atrás sus diferencias y sus intereses y han decidido salvarte a ti… de ellos. Fue Dario Amodei, CEO de Anthropic, quien, en un ensayo titulado ‘We must pace the frontier’, llamó a ralentizar el desarrollo de nuevos modelos ante el riesgo de perder el control de su propia…",
-"a": "José Rodriguez Sojo",
-"im": 0.0
+"a": "José Rodriguez Sojo"
 },
 {
 "k": [
@@ -8138,7 +8636,6 @@
 "i": "3094284ac5",
 "r": "Una reciente biografía del pintor explicó el proceso por el que pasó por culpa de esta pintura para honrar la amnistía a los presos políticos y acabó convirtiéndose en símbolo de la lucha por la democracia El rey reclama “proteger los derechos básicos de los inmigrantes” en plena ofensiva de las derechas",
 "a": "elDiario.es",
-"im": -0.7,
 "c": 1
 },
 {
@@ -8154,8 +8651,7 @@
 "u": "https://www.3djuegos.com/xbox-series-xs/noticias/modder-ha-fabricado-xbox-portatil-que-muchos-esperaban-microsoft-series-s-que-se-puede-jugar-a-gta-6",
 "i": "1dc38b6fc7",
 "r": "Microsoft ha apostado por el mercado de los PC consolizados portátiles junto a ASUS. De ahí nacieron las ROG XBOX Ally, dispositivos pensados para jugar a videojuegos que en la práctica son un ordenador con Windows. Sin embargo, hay jugadores que llevan años deseando una consola portátil capaz de ejecutar de forma…",
-"a": "Adrián Mira",
-"im": 0.3
+"a": "Adrián Mira"
 },
 {
 "k": [
@@ -8170,8 +8666,7 @@
 "u": "https://www.3djuegos.com/fenomeno-fan/noticias/solo-ha-aparecido-tres-veces-dungeons-dragons-dios-poderoso-rpg-probablemente-te-suena-su-nombre",
 "i": "febf1613ca",
 "r": "El noble paladín, prácticamente derrotado en el suelo, reza una rápida oración a Tyr con la esperanza de recibir las fuerzas necesarias para levantarse una vez más. El mago erudito, siempre con la nariz metida entre libros, da gracias a Mystra en silencio por permitirle usar la Urdimbre que canaliza su magia en bruto…",
-"a": "Brenda Giacconi",
-"im": 0.3
+"a": "Brenda Giacconi"
 },
 {
 "k": [
@@ -8184,8 +8679,7 @@
 "u": "https://www.xataka.com/aplicaciones/discord-xbox-estan-rehaciendo-sus-apps-lenguaje-plena-crisis-ram-noticia-fabulosa",
 "i": "f3d31d1597",
 "r": "La app de Xbox para PC tarda, según Xbox, 10,7 segundos en llegar a la pantalla de inicio en una ROG Ally X20. Con el rediseño de noviembre, la espera baja a 4,6 segundos y, con la versión que acaban de reescribir en Rust, a 1,7. Esta nueva versión llega apenas unos días después de que Discord desplegase una versión…",
-"a": "Jose García",
-"im": 0.35
+"a": "Jose García"
 },
 {
 "k": [
@@ -8200,8 +8694,7 @@
 "u": "https://www.espinof.com/cine-clasico/vuelve-a-cines-mejores-peliculas-romanticas-historia-que-tambien-perfecta-para-navidad",
 "i": "7b4ecc295e",
 "r": "Todos los años tenemos esfuerzos más o menos claros por elaborar un nuevo clásico navideño recurrente para carteleras y plataformas que se sumen a los títulos canónicos de siempre. Es más fácil de decir que hacer, y al final las nuevas joyas festivas lo son de una manera más orgánica, decididas por el espectador a…",
-"a": "Pedro Gallego",
-"im": -0.6
+"a": "Pedro Gallego"
 },
 {
 "k": [
@@ -8214,8 +8707,7 @@
 "u": "https://www.xataka.com/opinion/temo-convertirme-padre-que-no-deseo-navidad",
 "i": "bd5f0178f1",
 "r": "\"Aberfan, ¿te suena Aberfan?\". Uno busca esa sonrisa, esos ojos iluminados, esa magia flotando en el salón la mañana del 6 de enero; pero lo que le acaba preguntando a su hijo de cinco años es si le suena un remoto pueblo galés que fue sepultado en 1966 por unos 40.000 metros cúbicos de escombros de las minas del…",
-"a": "Javier Jiménez",
-"im": -0.55
+"a": "Javier Jiménez"
 },
 {
 "k": [
@@ -12517,22 +13009,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-23T14:48Z",
-"t": "Una estimación con los datos del CIS da al PP más escaños y a Vox menos que el 29N",
-"u": "https://www.eldiario.es/politica/estimacion-datos-cis-da-pp-escanos-vox-29n_1_13756582.html",
-"i": "f1a3013aef",
-"r": "El PP logra 141 diputados, siete más que en las generales, Vox pierde ocho y se queda con 44, mientras el PSOE mantiene sus 117, el Frente Amplio gana uno, hasta los 11, crece EH Bildu hasta los nueve y Junts cae a solo tres El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox",
-"a": "Iñigo Aduriz, Yuly Jara",
-"c": 1
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -12747,53 +13223,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-23T13:50Z",
-"t": "La oposición señala a Azcón por el caso Forestalia tras la destitución del director del Inaga: \"No basta con cesar a un cargo\"",
-"u": "https://www.eldiario.es/aragon/politica/oposicion-senala-azcon-caso-forestalia-destitucion-director-inaga-no-basta-cesar-cargo_1_13756564.html",
-"i": "448d3f5df1",
-"r": "IU reclama al presidente que asuma \"responsabilidades políticas\" y paralice todos los proyectos de la empresa, el PSOE pide su comparecencia en las Cortes y Teruel Existe exige que aclare con Nolasco quién decidió mantener a Simal al frente del Inaga El Gobierno de Aragón cesa al director del Inaga nombrado por Azcón por sus mensajes con el dueño de Forestalia",
-"a": "ElDiarioAragón",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política",
-"España"
-],
-"s": "eld",
-"d": "2026-12-23T13:48Z",
-"t": "El Gobierno andaluz rechaza el órdago judicial de las universidades públicas para exigir más fondos: \"Jamás han tenido tanto\"",
-"u": "https://www.eldiario.es/andalucia/gobierno-andaluz-desdena-ordago-judicial-universidades-publicas-exigir-fondos-han-tenido_1_13756394.html",
-"i": "277e42fe6d",
-"r": "La vicepresidenta, consejera de Hacienda y portavoz de la Junta, Carolina España, defiende el \"esfuerzo\" del Ejecutivo en la financiación de las universidades públicas, pese al consenso de los rectores para acudir a la vía judicial para salir de su asfixia Seis universidades públicas andaluzas abren la vía judicial para reclamar al Gobierno de Moreno la financiación pendiente",
-"a": "elDiarioand",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-23T13:37Z",
-"t": "Estos son los 350 diputados de la XVI legislatura en el Congreso",
-"u": "https://www.eldiario.es/politica/son-350-diputados-xvi-legislatura-congreso_1_13754834.html",
-"i": "f05b3ab0ee",
-"r": "La jura o promesa de los parlamentarios se ha producido tras la elección de Cayetana Álvarez de Toledo como presidenta del nuevo hemiciclo Alcaldes, exministros y deportistas olímpicos, entre los nuevos diputados",
-"a": "Yuly Jara, Ainhoa Díez, Raúl Sánchez, Carlos Albaladejo",
-"c": 1
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -12854,38 +13283,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [
-"España"
-],
-"s": "eld",
-"d": "2026-12-23T13:09Z",
-"t": "Desahuciada una familia de Vicálvaro justo antes de Navidad y con la madre cerca de dar a luz",
-"u": "https://www.eldiario.es/madrid/somos/desahuciada-familia-vicalvaro-justo-navidad-madre-cerca-dar-luz_1_13755689.html",
-"i": "34d5601480",
-"r": "Varios grupos de activistas por el derecho a la vivienda se han reunido desde primera hora frente a la casa de la vecina, que tiene ya dos hijos, después de que el lunes se paralizara otro intento de desalojo David, desahuciado el mismo día que Maricarmen, sigue en lucha contra Morgan Stanley",
-"a": "Lourdes Barragán",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-23T13:05Z",
-"t": "La Fiscalía pide dos años de cárcel para el concejal del PP investigado por agredir al delegado del Gobierno en Cantabria",
-"u": "https://www.eldiario.es/cantabria/fiscalia-pide-anos-carcel-concejal-pp-investigado-agredir-delegado-gobierno-cantabria_1_13756288.html",
-"i": "b92f438f09",
-"r": "El ministerio fiscal considera que los hechos suponen un delito de \"atentado contra la autoridad\" y solicita una multa de nueve meses, con cuota diaria de 9 euros, con importe total de 2.430 euros Antecedentes - El delegado del Gobierno en Cantabria denuncia que un concejal del PP le pegó una bofetada en una feria de ganado",
-"a": "elDiario.es Cantabria",
-"c": 1
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -12918,23 +13315,6 @@
 "k": [
 "actualidad"
 ],
-"g": [
-"Política",
-"España"
-],
-"s": "eld",
-"d": "2026-12-23T13:00Z",
-"t": "Álvarez de Toledo reivindica el \"español\" como \"lengua común\" y anuncia una \"ambiciosa\" reforma del Congreso",
-"u": "https://www.eldiario.es/politica/alvarez-toledo-anuncia-reforma-congreso-forzar-gobierno-cenirse-cuestion-limitar-reales-decretos-leyes_1_13756291.html",
-"i": "dec7192896",
-"r": "\"Nadie en este hemiciclo puede decir que no la entiende y nadie puede decir que es sólo suya. El español no es una imposición, es una posibilidad extraordinaria\", afirma la nueva presidenta de la Cámara Baja El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox",
-"a": "Iñigo Aduriz, Aitor Riveiro",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
 "g": [],
 "s": "xat",
 "d": "2026-12-23T12:53Z",
@@ -12943,24 +13323,6 @@
 "i": "fd7bab7bd4",
 "r": "Andreas Hofer (Lucerna, Suiza) es arquitecto, especialista en vivienda cooperativa y director de la Exposición Internacional de Construcción de la Región de Stuttgart (IBA´27). También una de las mentes europeas que lleva tiempo reflexionando sobre desarrollo urbano, vivienda y cómo transformar metrópolis industriales…",
 "a": "Carlos Prego"
-},
-{
-"k": [
-"actualidad",
-"economia"
-],
-"g": [
-"España",
-"Empleo"
-],
-"s": "eld",
-"d": "2026-12-23T12:49Z",
-"t": "El Parlamento andaluz aumenta un 4,5% los ingresos de los diputados al subirles el salario y las dietas por viajes",
-"u": "https://www.eldiario.es/andalucia/parlamento-andaluz-aumenta-ingresos-diputados-subirles-salario-dietas-viajes-4-5_1_13755540.html",
-"i": "5dceae03fd",
-"r": "La Mesa de la Cámara acuerda un incremento salarial a sus señorías en 2027, equivalente a la subida para los empleados públicos aprobada por el Gobierno, y lo hace extensible a los pluses para gastos de desplazamiento, que oscilan entre los 209 y los 522 euros",
-"a": "elDiarioand",
-"c": 1
 },
 {
 "k": [
@@ -12977,20 +13339,6 @@
 "i": "4d6f045a29",
 "r": "Llevamos un mes de diciembre de ciberataques que apunta a batir todos los récords (para mal). Tanto es así que, además de contaros todo lo más relevante desde Xataka, estos días hemos visto proyectos muy informativos, visuales y necesarios, como brechas.es, de Miguel Ángel Durán (@midudev), que recopila los…",
 "a": "César Muela"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-23T12:39Z",
-"t": "El presidente de las Cortes de Castilla y León, del PP, obliga al PSOE a retirar una hucha de cerdo que evocaba a la Trama Eólica",
-"u": "https://www.eldiario.es/castilla-y-leon/politica/presidente-cortes-castilla-leon-pp-obliga-psoe-retirar-hucha-cerdo-evocaba-trama-eolica_1_13755486.html",
-"i": "a8506221c5",
-"r": "\"El PSOE ha colocado un cerdo cuando los únicos cerdos son los que acompañaban a Sánchez en el Peugeot\", protesta el portavoz de Vox Los jueces de la Trama Eólica dejan en libertad al ex alto cargo de Castilla y León condenado a 15 años de prisión",
-"a": "Alba Camazón",
-"c": 1
 },
 {
 "k": [
@@ -13041,38 +13389,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [
-"España"
-],
-"s": "eld",
-"d": "2026-12-23T12:11Z",
-"t": "Un conseller del PP reivindica Balears como \"país\" y Vox le responde que España es \"una y no 51\"",
-"u": "https://www.eldiario.es/illes-balears/politica/conseller-pp-reivindica-balears-pais-vox-le-responde-espana-no-51_1_13755860.html",
-"i": "241fb04a52",
-"r": "La controversia se ha producido durante el pleno extraordinario del Consell de Mallorca, en el que la formación de extrema derecha ha defendido su \"nacionalespañolismo\" frente al \"regionalismo\" de los populares PP y Vox blindan al alto cargo ultra imputado por el uso privado de coches oficiales en Mallorca: “Investigado no es condenado”",
-"a": "Esther Ballesteros",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-23T12:10Z",
-"t": "Anticorrupción pide al juez Calama que deje el caso Zapatero y se lo devuelva a Ismael Moreno por una cuestión de competencia",
-"u": "https://www.eldiario.es/politica/anticorrupcion-pide-calama-deje-caso-zapatero-devuelva-ismael-moreno-cuestion-competencia_1_13754707.html",
-"i": "c249b54a0b",
-"r": "La petición se produce después de que el juez Calama rechazara imputar al expresidente por malversación como pedía la fiscal, quien argumenta que una vez archivada la causa contra un imputado relacionado con el primer juez del caso, este debe asumirlo de nuevo",
-"a": "Pedro Águeda, Javier Lillo",
-"c": 1
-},
-{
-"k": [
 "verificacion"
 ],
 "g": [
@@ -13084,20 +13400,6 @@
 "u": "https://maldita.es/desinfo/20261223/eurodiputado-gonzalez-pons-pp-tiene-26-asesores/",
 "i": "2b69273b79",
 "r": "La legislación europea limita a cuatro los asistentes individuales que puede tener cada uno de los eurodiputados. Además, puede tener como máximo diez “asistentes locales” que le asesoren desde su Estado [art. 30]. La normativa también permite que los eurodiputados de una misma formación compartan asesores en…"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-23T12:02Z",
-"t": "Dos procesados por presuntas agresiones sexuales a menores de tres a seis años en la escuela Waldorf Munay de Zaragoza",
-"u": "https://www.eldiario.es/aragon/sociedad/procesados-presuntas-agresiones-sexuales-menores-tres-seis-anos-escuela-infantil-zaragoza_1_13755126.html",
-"i": "7cbeed94aa",
-"r": "El auto atribuye al trabajador de la escuela infantil presuntas “conductas de naturaleza sexual” con niños y niñas, y a la responsable del centro, un papel de “pasividad” frente a estas acciones. Ambos continuarán en libertad, aunque deberán asumir una fianza de 225.000 euros Un año de los presuntos abusos sexuales en una guardería de Zaragoza: “Mi hija sigue con pánico a estar sola”",
-"a": "Luis Faci",
-"c": 1
 },
 {
 "k": [
@@ -13142,38 +13444,6 @@
 "t": "El Tribunal Supremo confirma una indemnización por agresiones sexuales a dos menores y aplica el nuevo concepto de la perspectiva del trauma en la víctima",
 "u": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-una-indemnizacion-por-agresiones-sexuales-a-dos-menores-y-aplica-el-nuevo-concepto-de-la-perspectiva-del-trauma-en-la-victima-",
 "i": "8af0ca43be"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-23T11:59Z",
-"t": "Las derechas reeligen a Pedro Rollán como presidente del Senado",
-"u": "https://www.eldiario.es/politica/derechas-reeligen-pedro-rollan-presidente-senado_1_13755874.html",
-"i": "2dc81d3da4",
-"r": "El PP tiene en la Mesa de la Cámara Alta otros dos miembros además del presidente, mientras el PSOE se queda con dos representantes y Vox y Frente Amplio se reparten un puesto cada uno El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox",
-"a": "elDiario.es",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"España"
-],
-"s": "eld",
-"d": "2026-12-23T11:59Z",
-"t": "Catalunya impone la primera multa, por 720.000 euros, a un gran tenedor que ha incumplido el tope de alquileres",
-"u": "https://www.eldiario.es/catalunya/catalunya-impone-primera-multa-720-000-euros-gran-tenedor-incumplido-tope-alquileres_1_13755884.html",
-"i": "18f4d0b81f",
-"r": "La propiedad alquila habitaciones en dos pisos por un precio que, en conjunto, supera el límite legal en hasta un 64% y, además, imponía contratos de temporada cuando se trata de vivienda habitual Más de la mitad de contratos de alquiler firmados en Catalunya superan el tope de precio establecido por ley, según Idra",
-"a": "Sandra Vicente",
-"c": 1
 },
 {
 "k": [
@@ -16665,17 +16935,6 @@
 },
 {
 "k": [
-"historia"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-21T14:28Z",
-"t": "Los 20 mejores álbumes de 2026: Fontaines D.C., Phoebe Bridgers y Agnes Obel encabezan la lista del año",
-"u": "https://es.euronews.com/2026/12/21/los-mejores-discos-de-2026-segun-euronews-culture-fontaines-dc-lidera-la-lista",
-"i": "bc4bb63b17"
-},
-{
-"k": [
 "verificacion"
 ],
 "g": [
@@ -18995,17 +19254,6 @@
 "r": "Mental disorders are a major contributor to illness and disability among adolescents and young adults. Access to care remains inequitable for racialized, Indigenous, immigrant, and refugee youth, partly because services are built largely on Western, English-language frameworks. Digital platforms could address this gap through culturally adapted design. This review examines how cultural competence is operationalized within digital mental health interventions for youth. We searched MEDLINE, PsycINFO, Embase, and CINAHL for primary studies published between January 2013 and September 2026 (original search to April 2025; updated search run on 1 October 2026). The search focused on digital mental health platforms incorporating culturally competent features and addressing stress, anxiety, depression, or suicidal ideation in studies focusing on people aged 10–29. The review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 statement, with the protocol registered on the Open Science Framework (https://doi.org/10.17605/OSF.IO/N4WH6). Two reviewers independently screened articles, and data were extracted on study design, platform features, and cultural adaptations. Study quality was appraised with a modified version of Hawker’s checklist. Fourteen studies (19 reports) from nine countries met inclusion criteria, spanning high-income (n = 9) and low- and middle-income (n = 5) settings. Most platforms were mobile apps (n = 8). Cultural competence was enacted through language adaptation, community co-design across development stages, and access-focused delivery. Reported improvements were most consistent for well-being and psychological distress, mainly from uncontrolled studies, with limited evidence for reduced depressive symptoms and emerging gains in mental health literacy and self-compassion. Co-design approaches were reported with Indigenous, immigrant, refugee, and other minority groups; however, no study developed a culturally specific assessment tool, relying instead on adapted Western measures. Device access, connectivity, and digital literacy were recurring barriers. Eight of the fourteen studies were qualitative or design-focused and only three were randomized trials, so findings on intervention effectiveness remain preliminary. The evidence is also concentrated in high-income settings and limited to short-term evaluations. Studies of culturally competent, community-designed digital platforms generally reported high acceptability and engagement among youth. Future work should prioritize co-creation with immigrant and refugee communities, culturally grounded measurement, and longer-term evaluation across diverse global contexts. Trial registration The protocol for this review was registered on the Open Science Framework on 27 May 2025, before full-text screening commenced (registration DOI: https://doi.org/10.17605/OSF.IO/N4WH6). The registration is publicly accessible.",
 "a": "Sarah Alakshar; Katarina Bursac; Heya Desai; Nadine Elsahli; Jasmin Bhawra; Tarun Reddy Katapally",
 "kn": 1
-},
-{
-"k": [
-"sociedad"
-],
-"g": [],
-"s": "pj",
-"d": "2026-12-14T14:00Z",
-"t": "La Audiencia Nacional condena a penas de hasta 4 años de cárcel a 57 miembros de una organización que extorsionó a los usuarios de una web de servicios sexuales",
-"u": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Audiencia-Nacional/Oficina-de-Comunicacion/Notas-de-prensa/La-Audiencia-Nacional-condena-a-penas-de-hasta-4-anos-de-carcel-a-57-miembros-de-una-organizacion-que-extorsiono-a-los-usuarios-de-una-web-de-servicios-sexuales",
-"i": "7370e8b03b"
 },
 {
 "k": [
