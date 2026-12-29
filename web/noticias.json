@@ -1,6 +1,331 @@
 {
-"fecha": "2026-12-29T17:56Z",
+"fecha": "2026-12-29T20:57Z",
 "noticias": [
+{
+"k": [
+"actualidad",
+"tecnologia"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-29T20:51Z",
+"t": "La Guardia Civil detiene en Barcelona a un 'hacker' chino por el ciberataque contra la DGT",
+"u": "https://www.eldiario.es/politica/guardia-civil-detiene-barcelona-hacker-chino-ciberataque-dgt_1_13765410.html",
+"i": "23d8af0652",
+"r": "Los agentes han hallado en el registro de su domicilio evidencias de la autoría del ataque, como una herramienta de IA utilizada en el mismo, así como información de las bases de datos de la Dirección General de Tráfico El 'apagón' digital de la DGT por un ciberataque paraliza la entrega de vehículos",
+"a": "Pedro Águeda",
+"im": 1.0,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Xbox"
+],
+"s": "3dj",
+"d": "2026-12-29T20:46Z",
+"t": "Recibió decenas de críticas hace 12 días, pero sus autores ahora están descorchando el champán. Stranger Than Heaven tiene un logro que celebrar",
+"u": "https://www.3djuegos.com/juegos/stranger-than-heaven/noticias/recibio-decenas-criticas-hace-12-dias-sus-autores-ahora-estan-descorchando-champan-stranger-than-heaven-tiene-logro-que-celebrar",
+"i": "3605fbe5eb",
+"r": "RGG Studio será una de las desarrolladoras que marcará el inicio de 2027 con un nuevo juego, pero ya tiene motivos para montar una fiesta en la oficina. Stranger Than Heaven ha protagonizado varias noticias durante los últimos días por su demo, pues muchos de los jugadores que decidieron aprovechar esta oportunidad…",
+"a": "Brenda Giacconi",
+"im": -0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"América"
+],
+"s": "eurn",
+"d": "2026-12-29T20:06Z",
+"t": "El Gobierno italiano critica el ataque de EE.UU. a Cuba, pero la centroderecha se divide",
+"u": "https://es.euronews.com/2026/12/29/el-gobierno-italiano-critica-el-ataque-de-eeuu-a-cuba-pero-la-centroderecha-se-divide",
+"i": "be09f4b878",
+"im": 1.05
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Anime"
+],
+"s": "3dj",
+"d": "2026-12-29T20:00Z",
+"t": "Ha fallecido uno de los mangakas que inspiraron al creador de Silent Hill, y su legado va mucho más allá del terror japonés",
+"u": "https://www.3djuegos.com/manga-anime/noticias/ha-fallecido-uno-mangakas-que-inspiraron-al-creador-silent-hill-su-legado-va-mucho-alla-terror-japones",
+"i": "cd53bc8c2b",
+"r": "El terror japonés siempre ha destacado por tener la habilidad de transmitir las facetas más desagradables del ser humano, ya sea a través del manga, el cine o cualquier otro formato. En 1999, el primer Silent Hill consiguió plasmar lo mismo, pero no hubiera sido igual si el gran Hideshi Hino, autor de obras como El…",
+"a": "Raquel Cervantes",
+"im": 0.75
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T20:00Z",
+"t": "Elegimos los 25 mejores planos del año. Las imágenes más memorables de las películas que han marcado 2026",
+"u": "https://www.espinof.com/listas/mejores-planos-2026",
+"i": "7e6dd2a36a",
+"r": "Un año más, 2026 nos ha dejado momentos de cine de lo más memorables. Y conforme se incrementa la fetichización del “One Perfect Shot” desde las redes sociales, más se intenta dejar el plano singular que impacte y no el acto de intentar condensar ideas profundas desde la combinación de imagen en movimiento y sonido.",
+"a": "Pedro Gallego",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T19:54Z",
+"t": "Tragedia en Sierra Nevada: un padre de 53 años muere tras salvar la vida de su hijo de 18",
+"u": "https://es.euronews.com/2026/12/29/tragedia-en-sierra-nevada-un-padre-de-53-anos-muere-tras-salvar-la-vida-de-su-hijo-de-18",
+"i": "f81cff82a6",
+"im": 1.05
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T19:49Z",
+"t": "El molino de papel Richard-de-Bas mantiene vivo un oficio de siglos",
+"u": "https://es.euronews.com/video/2026/12/29/el-molino-de-papel-richard-de-bas-mantiene-vivo-un-oficio-de-siglos",
+"i": "0079b314ea",
+"im": 0.6
+},
+{
+"k": [
+"historia"
+],
+"g": [
+"Arte"
+],
+"s": "eld",
+"d": "2026-12-29T19:46Z",
+"t": "La censura a obras teatrales en Pinto se amplía a 20 obras según denuncia Más Madrid",
+"u": "https://www.eldiario.es/cultura/teatro/censura-obras-teatrales-pinto-amplia-20-obras-denuncia-madrid_1_13765291.html",
+"i": "c80e3714a6",
+"r": "La formación reclama que el Gobierno municipal del PP y Pinto Avanza, con el apoyo de Vox reprograme los espectáculos teatrales cancelados en diversos episodios a lo largo del último año Andrés Lima, Alba Flores y el reparto de 'Libres!!!' se rebelan con música contra la censura de obras de teatro en Pinto: “Hay que acabar con el politiquismo”",
+"a": "Laura García Higueras",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T19:30Z",
+"t": "'Los Bridgerton' y la historia de amor más pausada en la temporada 5 con Francesca y Michaela protagonizando \"un anhelo intenso y desgarrador\"",
+"u": "https://www.espinof.com/netflix/bridgerton-historia-amor-pausada-temporada-5-francesca-michaela-protagonizando-anhelo-intenso-desgarrador",
+"i": "05a6a2b248",
+"r": "La alta sociedad londinense volverá a llenarse de secretos, miradas y rumores, pero la quinta temporada de 'Los Bridgerton' tiene preparado un cambio especialmente significativo. Netflix pondrá el foco en Francesca Bridgerton y Michaela Stirling, dos mujeres que tendrán que enfrentarse a sus propios sentimientos en…",
+"a": "Víctor Mopez",
+"im": -0.95
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T19:27Z",
+"t": "Los astronautas salen por tercera vez al espacio para reparar el sistema de refrigeración de la EEI",
+"u": "https://es.euronews.com/2026/12/29/los-astronautas-salen-por-tercera-vez-al-espacio-para-reparar-el-sistema-de-refrigeracion-",
+"i": "56ff46b408",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PlayStation",
+"Xbox",
+"Nintendo",
+"PC"
+],
+"s": "3dj",
+"d": "2026-12-29T19:16Z",
+"t": "Retraso sorpresa para uno de los primeros RPG de 2027. El próximo juego de Warhammer 40.000 cae en uno de los periodos más complicados del año",
+"u": "https://www.3djuegos.com/juegos/warhammer-40000-dark-heresy/noticias/retraso-sorpresa-para-uno-primeros-rpg-2027-proximo-juego-warhammer-40-000-cae-uno-periodos-complicados-ano",
+"i": "32b2099b67",
+"r": "Cambio de planes con Warhammer 40.000: Dark Heresy. A menos de un mes de su lanzamiento original, Owlcat Games anuncia que el RPG de ciencia ficción necesita más tiempo de pulido; decisión que obliga a la compañía a empujar el lanzamiento del título de forma inesperada. No hablamos de un retraso importante, pues los…",
+"a": "Brenda Giacconi",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"América"
+],
+"s": "eurn",
+"d": "2026-12-29T19:00Z",
+"t": "\"Cuba y Venezuela formaban parte del mismo paquete\": Trump abraza los paralelismos, pero obvia las diferencias",
+"u": "https://es.euronews.com/2026/12/29/trump-abraza-los-paralelismos-pero-obvia-las-diferencias",
+"i": "fc37a705fe",
+"im": 0.25
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "xat",
+"d": "2026-12-29T19:00Z",
+"t": "Los arqueólogos llevan décadas intrigados por unas líneas en un mapa de Granada de 1924. Ahora creen que señala un palacio nazarí",
+"u": "https://www.xataka.com/magnet/arqueologos-llevan-decadas-intrigados-unas-lineas-mapa-granada-1924-ahora-creen-que-senala-palacio-nazari",
+"i": "c3a05c42a3",
+"r": "“Pese a ser uno de los monumentos más estudiados del mundo, la Alhambra todavía guarda capítulos de su historia por descubrir”. La frase es de Patricia del Pozo, consejera de la Junta de Andalucía, y adquiere un significado especial a la vista de lo que acaba de desenterrar un equipo liderado por el CSIC en el Cerro…",
+"a": "Carlos Prego",
+"im": 0.35
+},
+{
+"k": [
+"actualidad",
+"tecnologia"
+],
+"g": [
+"España"
+],
+"s": "eurn",
+"d": "2026-12-29T18:58Z",
+"t": "La Hacienda española sufre su segundo ciberataque en apenas 2 semanas que expone datos de contribuyentes",
+"u": "https://es.euronews.com/2026/12/29/hacienda-sufre-su-segundo-ciberataque-en-apenas-2-semanas-que-expone-datos-de-contribuyent",
+"i": "a30976a493",
+"im": 1.05
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-29T18:35Z",
+"t": "Cómo funciona el debate de investidura y qué escenarios hay para PP-Vox",
+"u": "https://www.eldiario.es/politica/funciona-debate-investidura-escenarios-hay-pp-vox_1_13764736.html",
+"i": "ff18bdc014",
+"r": "Feijóo tiene garantizado que saldrá investido presidente gracias al apoyo \"en cualquier circunstancia\" de Abascal, pero no está claro si llegará al 12 de enero con un acuerdo de medidas, de coalición o nada Cayetana Álvarez de Toledo convoca la investidura de Feijóo para el 12 y 13 de enero",
+"a": "elDiario.es",
+"im": 1.0,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PlayStation",
+"Nintendo"
+],
+"s": "3dj",
+"d": "2026-12-29T18:30Z",
+"t": "Uno de los juegos que definieron la primera PlayStation nació mientras su creador intentaba ganar una carrera de Super Mario Kart",
+"u": "https://www.3djuegos.com/retro-gaming/noticias/uno-juegos-que-definieron-primera-playstation-nacio-su-creador-intentaba-ganar-carrera-super-mario-kart",
+"i": "3266e88252",
+"r": "En la década de los noventa, Sony tenía muchos retos que afrontar para competir contra Nintendo y SEGA. Uno de ellos fue el nacimiento de mascotas icónicas, como el caso de Spyro, pero el género de carreras también tuvo su propio proceso. Uno de los títulos que más contribuyó a conseguir resultado positivos fue el…",
+"a": "Raquel Cervantes",
+"im": 0.3
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T18:30Z",
+"t": "El último thriller de acción de Jason Statham, la nueva película de un maestro de la ciencia ficción y más. 7 estrenos imprescindibles de cine en casa de diciembre de 2026",
+"u": "https://www.espinof.com/listas/ultimo-thriller-accion-jason-statham-nueva-pelicula-maestro-ciencia-ficcion-7-estrenos-imprescindibles-cine-casa-diciembre-2026",
+"i": "65f763c94f",
+"r": "En Espinof no podíamos permitir que el año llegase a su final sin mantener una de nuestra grandes tradiciones, por lo que aquí os traemos un repaso a los 7 estrenos imprescindibles de cine en casa de diciembre de 2026, aportando además alguna que otra mención especial.",
+"a": "Mikel Zorrilla",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"América"
+],
+"s": "eurn",
+"d": "2026-12-29T18:12Z",
+"t": "Feijóo defiende una \"transición pacífica\" en Cuba frente al respaldo de Vox a la intervención militar de Trump",
+"u": "https://es.euronews.com/2026/12/29/ataque-de-eeuu-a-cuba-feijoo-defiende-una-transicion-pacifica-frente-al-respaldo-de-vox-a-",
+"i": "b081e52d2e",
+"im": 0.6,
+"ev": "b081e52d2e"
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T18:00Z",
+"t": "\"Gritó tan fuerte\": Meryl Streep recuerda a Clint Eastwood en el rodaje de una de sus mejores películas, estrenada hace 31 años",
+"u": "https://www.espinof.com/actores-y-actrices/grito-fuerte-meryl-streep-recuerda-a-clint-eastwood-rodaje-sus-mejores-peliculas-estrenada-hace-31-anos",
+"i": "1e97ba86d9",
+"r": "Con 77 años y más de medio centenar de películas, Meryl Streep puede presumir de haber trabajado con muchos de los más grandes directores de las últimas cinco décadas, y eso incluye a Clint Eastwood, a cuyas órdenes se puso hace 31 años en uno de los mejores dramas románticos de todos los tiempos: 'Los puentes de…",
+"a": "Marcos Yasif",
+"im": -0.05
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T18:00Z",
+"t": "Guterres afirma que los ataques de EE.UU. contra La Habana vulneraron el derecho internacional",
+"u": "https://es.euronews.com/2026/12/29/guterres-los-ataques-de-eeuu-contra-la-habana-vulneraron-el-derecho-internacional",
+"i": "7bea19e72a",
+"im": 1.05
+},
+{
+"k": [
+"verificacion"
+],
+"g": [
+"Imágenes falsas"
+],
+"s": "maldita",
+"d": "2026-12-29T17:58Z",
+"t": "No, este vídeo no muestra a la Fuerza Delta de Estados Unidos entrando en Cuba: es un montaje de tres grabaciones que ya circulaban en otros contextos",
+"u": "https://maldita.es/desinfo/20261229/este-video-muestra-a-la-fuerza-delta-de-estados-unidos-entrando-en-cuba/",
+"i": "4c42fc8ca9",
+"r": "En este enlace puedes encontrar más verificaciones de Maldita.es sobre contenidos que están circulando tras el ataque de Estados Unidos a Cuba en diciembre de 2026.",
+"im": 0.6,
+"ev": "4c42fc8ca9"
+},
 {
 "k": [
 "videojuegos"
@@ -224,21 +549,6 @@
 "actualidad"
 ],
 "g": [
-"Política",
-"América"
-],
-"s": "eurn",
-"d": "2026-12-29T16:27Z",
-"t": "\"Cuba y Venezuela formaban parte del mismo paquete\": Trump abraza los paralelismos, pero obvia las diferencias",
-"u": "https://es.euronews.com/2026/12/29/trump-abraza-los-paralelismos-pero-obvia-las-diferencias",
-"i": "fc37a705fe",
-"im": 0.25
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
 "América"
 ],
 "s": "eurn",
@@ -305,7 +615,7 @@
 "g": [],
 "s": "eurn",
 "d": "2026-12-29T16:06Z",
-"t": "Francia agradece a \"Emily in Paris\" sus 36 M€ de gasto en rodajes en el país",
+"t": "El Gobierno francés agradece a 'Emily in Paris' sus 36 millones de euros de inversiones en rodajes",
 "u": "https://es.euronews.com/2026/12/29/francia-agradece-a-emily-in-paris-sus-36-m-de-gasto-en-rodajes-en-el-pais",
 "i": "bfa9dac72e",
 "im": 0.6
@@ -453,7 +763,7 @@
 "r": "Arabia Saudí quiere tener sus propios ojos en el espacio para detectar misiles, y Estados Unidos ha dado un primer paso para vendérselos. Hay quien lo considera justo y quien señala que este no debería ser el primer país en recibir satélites de detección de misiles de parte del país más poderoso del mundo. El debate…",
 "a": "Azucena Martín",
 "im": 0.35,
-"ev": "6d917445d7"
+"ev": "4c42fc8ca9"
 },
 {
 "k": [
@@ -468,6 +778,21 @@
 "u": "https://es.euronews.com/2026/12/29/europa-se-queda-atras-frente-a-eeuu-en-el-ranking-de-empresas-mas-valiosas",
 "i": "0d2c257093",
 "im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-29T14:55Z",
+"t": "La Junta de Castilla y León cesa al director de Somacyl que compatibilizó su cargo con la administración de una industria cárnica",
+"u": "https://www.eldiario.es/castilla-y-leon/politica/junta-castilla-leon-cesa-director-somacyl-compatibilizo-cargo-administracion-industria-carnica_1_13764749.html",
+"i": "b76d7d465a",
+"r": "El portavoz de la Junta asegura que seguirá vinculado a la sociedad pública con funciones que se encarguen desde el consejo Un director general de la Junta de Castilla y León administró una empresa durante cinco años pese a su total incompatibilidad",
+"a": "Laura Cornejo",
+"im": 0.1,
+"c": 1
 },
 {
 "k": [
@@ -1099,7 +1424,7 @@
 "i": "161dffee26",
 "r": "Este vídeo de una multitud se difunde como si fuera una “marcha de antorchas en Cuba” contra el ataque de Estados Unidos del 28 de diciembre de 2026. Pero es falso, las imágenes no son actuales. Pertenecen a la Marcha de las Antorchas del 27 de enero de 2026 y proceden de una retransmisión de Canal Caribe publicada en…",
 "im": 1.05,
-"ev": "6d917445d7"
+"ev": "4c42fc8ca9"
 },
 {
 "k": [
@@ -1163,7 +1488,7 @@
 "i": "40d143908e",
 "r": "No es la primera vez que esta cuenta de TikTok (@redmiasey), ubicada en Panamá según una herramienta de My OSINT tools, y creada en junio de 2026 publica una desinformación. En agosto, los fact-checkers venezolanos Cotejo.info verificaron otro vídeo, también con etiqueta de IA, compartido por este usuario donde…",
 "im": 0.6,
-"ev": "6d917445d7"
+"ev": "4c42fc8ca9"
 },
 {
 "k": [
@@ -1794,7 +2119,7 @@
 "u": "https://es.euronews.com/2026/12/29/los-26-paises-de-la-ue-piden-contencion-y-respeto-a-los-derechos-humanos-en-cuba",
 "i": "3454370874",
 "im": 1.05,
-"ev": "3454370874"
+"ev": "b081e52d2e"
 },
 {
 "k": [
@@ -2286,8 +2611,7 @@
 "t": "Macron critica la intervención de EE.UU. en Cuba y Trump le insta a concentrarse \"en la Revolución francesa\"",
 "u": "https://es.euronews.com/2026/12/28/macron-critica-la-intervencion-de-eeuu-en-cuba-y-trump-le-insta-a-concentrarse-en-la-revol",
 "i": "d8e5a231be",
-"im": 0.6,
-"ev": "3454370874"
+"im": 0.6
 },
 {
 "k": [
@@ -2373,7 +2697,7 @@
 "r": "La administración de Trump inauguró el año con la captura de Maduro en Venezuela y lo cierra con el bombardeo a instalaciones militares y un astillero en La Habana, duplicando los ataques respecto a 2025 Estados Unidos ataca Cuba",
 "a": "Yuly Jara, Ainhoa Díez",
 "im": 1.0,
-"ev": "6d917445d7",
+"ev": "4c42fc8ca9",
 "c": 1
 },
 {
@@ -2774,7 +3098,7 @@
 "r": "La protesta, convocada frente al Ministerio de Asuntos Exteriores por la Asamblea Antiimperialista de Madrid, ha mostrado su solidaridad con el pueblo cubano y ha exigido el levantamiento del embargo comercial contra Cuba y sanciones internacionales a Trump y EEUU Trump amenaza con una ofensiva “devastadora” si Cuba responde y abre la puerta a más ataques “si no cambia”",
 "a": "Guillermo Martínez",
 "im": 0.55,
-"ev": "6d917445d7",
+"ev": "4c42fc8ca9",
 "c": 1
 },
 {
@@ -2908,7 +3232,8 @@
 "t": "Mientras Sánchez guarda silencio, Feijóo reclama una \"transición pacífica\" en Cuba",
 "u": "https://es.euronews.com/2026/12/28/mientras-sanchez-guarda-silencio-feijoo-reclama-una-transicion-pacifica-en-cuba",
 "i": "56856cd13c",
-"im": 0.6
+"im": 0.6,
+"ev": "b081e52d2e"
 },
 {
 "k": [
@@ -2979,7 +3304,7 @@
 "i": "ac2a9ce80d",
 "r": "Este vídeo de un bombardeo grabado desde una terraza no es del ataque de Estados Unidos a Cuba en diciembre de 2026, es de octubre de 2024. La búsqueda inversa de algunos fotogramas da como resultado publicaciones de ese momento en Maariv o TRT World y en redes sociales, donde identificaban el suceso como un ataque…",
 "im": 1.05,
-"ev": "6d917445d7"
+"ev": "4c42fc8ca9"
 },
 {
 "k": [
@@ -3011,7 +3336,7 @@
 "u": "https://es.euronews.com/2026/12/28/ataque-eeuu-cuba-estrategia-trump-sin-invasion-analisis-rogelio-nunez-elcano",
 "i": "72514eef7b",
 "im": 0.25,
-"ev": "6d917445d7"
+"ev": "4c42fc8ca9"
 },
 {
 "k": [
@@ -3116,7 +3441,7 @@
 "u": "https://es.euronews.com/2026/12/28/la-ue-pide-maxima-contencion-a-trump-tras-la-intervencion-militar-de-eeuu-en-cuba",
 "i": "e1f90ae8bc",
 "im": 1.05,
-"ev": "3454370874"
+"ev": "b081e52d2e"
 },
 {
 "k": [
@@ -4051,7 +4376,7 @@
 "r": "Tras días de constantes rumores sobre una intervención armada y en medio de la asfixia económica impuesta por la Casa Blanca, el ejército estadounidense ha atacado Cuba, donde se han oído explosiones y se ha registrado al menos un herido Estados Unidos ataca Cuba",
 "a": "Icíar Gutiérrez, Diego Larrouy",
 "im": 0.55,
-"ev": "6d917445d7",
+"ev": "4c42fc8ca9",
 "c": 1
 },
 {
@@ -4410,7 +4735,7 @@
 "r": "Es cierto que China aún no está a la altura de SpaceX y mucho menos de todo Estados Unidos, pero su cadencia de lanzamientos demuestra que tiene claro que quiere hacerles la competencia. Así lo han asegurado varios medios de comunicación de Pakistán, un país aliado de China en temas espaciales. Según APP, hasta el 27…",
 "a": "Azucena Martín",
 "im": 0.8,
-"ev": "6d917445d7"
+"ev": "4c42fc8ca9"
 },
 {
 "k": [
@@ -4794,7 +5119,7 @@
 "r": "Donad Trump amenazó en la noche del domingo a Cuba asegurando que contaba con un plan de fabricación de drones y misiles Trump amenaza con una ofensiva “devastadora” si Cuba responde al bombardeo ilegal y abre la puerta a más ataques “si no cambia”",
 "a": "elDiario.es",
 "im": 0.55,
-"ev": "6d917445d7",
+"ev": "4c42fc8ca9",
 "c": 1
 },
 {
@@ -4827,7 +5152,7 @@
 "u": "https://es.euronews.com/2026/12/28/trump-anuncia-el-bloqueo-de-los-envios-de-dinero-a-somalia-por-presuntos-vinculos-con-el-t",
 "i": "008d755006",
 "im": 0.6,
-"ev": "6d917445d7"
+"ev": "4c42fc8ca9"
 },
 {
 "k": [
@@ -5409,7 +5734,7 @@
 "u": "https://es.euronews.com/2026/12/27/un-caricom-dividido-pide-a-estados-unidos-abstenerse-de-invadir-cuba",
 "i": "2984e14bb3",
 "im": 0.6,
-"ev": "6d917445d7"
+"ev": "4c42fc8ca9"
 },
 {
 "k": [
@@ -6529,7 +6854,7 @@
 "u": "https://es.euronews.com/2026/12/27/diaz-canel-asegura-que-cuba-no-se-rendira-ante-una-posible-agresion-militar-de-estados-uni",
 "i": "ff658226ee",
 "im": 0.6,
-"ev": "6d917445d7"
+"ev": "4c42fc8ca9"
 },
 {
 "k": [
@@ -8350,7 +8675,6 @@
 "i": "81b2dbdc51",
 "r": "La causa se abrió en 2018 y estuvo bajo secreto hasta 2025, cuando el magistrado Rubén Rus dictó una resolución en la que explicó la presunta operativa ilícita del despacho fundado por el exministro imputado Quién es quién en el equipo del exministro Montoro imputado por usar Hacienda para favorecer a empresas",
 "a": "Javier Lillo",
-"im": 0.55,
 "c": 1
 },
 {
@@ -8367,7 +8691,6 @@
 "i": "53e76ce379",
 "r": "Desde el 29-N, el presidente andaluz ha acelerado las políticas que le vinculan a sus socios de ultraderecha, rebasando su propio pacto con los Abascal. \"España ha cambiado\", dice, entregado a un \"cambio sociológico\" que impugna el cambio climático, la ayuda al inmigrante o el aborto Bienvenidos a la Andalucía del Gobierno “imposible”: el PP busca otro socio dócil y Vox, la contrarrevolución a Juanma Moreno",
 "a": "Daniel Cela",
-"im": 0.1,
 "c": 1
 },
 {
@@ -8383,7 +8706,6 @@
 "i": "4f13b3b10f",
 "r": "Este neerlandés creía que el sol continuo del verano ártico derretía el hielo junto a los polos, dando paso a un \"mar polar abierto\" navegable si se conseguía atravesar la banquisa; fracasó dos veces y a la tercera se quedó atascado en el hielo: los 17 supervivientes fueron los primeros europeos en invernar en el Ártico Tom Crean, el anónimo irlandés que protagonizó las dos mayores hazañas de la exploración antártica y sobrevivió a Scott",
 "a": "Daniel Sánchez Caballero",
-"im": 0.55,
 "c": 1
 },
 {
@@ -8400,7 +8722,6 @@
 "i": "b34de13042",
 "r": "El oponente republicano más destacado del presidente de EEUU abandona el Congreso en enero, tras intensas y duras disputas como el 'impeachment' a Pete Hegseth o los archivos de Epstein Thomas Massie, uno de los congresistas más críticos con Trump, pierde las primarias republicanas ante el candidato del presidente",
 "a": "Chris Stein",
-"im": 0.55,
 "c": 1
 },
 {
@@ -8415,7 +8736,6 @@
 "i": "23b2a03826",
 "r": "Un juez ha puesto fin al proceso contra el mandatario argentino y la secretaria general de la presidencia por el caso $LIBRA, aunque quedan instancias judiciales, mientras la indagación sobre supuestos sobornos en el área de discapacidad no alcanza, por ahora, a la hermana del presidente Los vínculos de Milei con las estafas cripto: $LIBRA, CoinX y las sospechas de lavado de dinero del narco",
 "a": "Mercedes López San Miguel",
-"im": 1.0,
 "c": 1
 },
 {
@@ -8432,7 +8752,6 @@
 "i": "d403d9bee5",
 "r": "La Sala estima el recurso de un vecindario de Madrid y condena a un matrimonio a retirar el aparato que situaron en el patio interior del edificio para que lo pongan en la fachada: \"Una cosa es beneficiarse del aire acondicionado y otra bien distinta que cualquier copropietario pueda disponer de los elementos comunes para sus intereses\" Una comunidad de vecinos gana en el Supremo la lucha por instalar el ascensor tras diez años de pleitos",
 "a": "Alberto Pozas",
-"im": 0.55,
 "c": 1
 },
 {
@@ -8447,7 +8766,6 @@
 "i": "042d21140b",
 "r": "El proyecto ferroviario pretendía conectar el norte de la isla con el puerto de Alcúdia y abrir una alternativa comercial a Palma, según una investigación del historiador Ramón Molina. Los vecinos ofrecieron terrenos, jornales y carros para hacerlo posible Ferroviarios contra Franco: la historia silenciada de los obreros que pararon los trenes para frenar el fascismo en Mallorca",
 "a": "Esther Ballesteros",
-"im": 0.1,
 "c": 1
 },
 {
@@ -8464,7 +8782,6 @@
 "i": "847da9cf10",
 "r": "Agricultura admite que \"la elevada carga de trabajo\" en el Departamento impide llevar a cabo todos los análisis planificados La Guardia Civil investiga una granja de cerdos de Tauste con cadáveres abandonados entre animales vivos",
 "a": "Luis Faci",
-"im": 0.1,
 "c": 1
 },
 {
@@ -8483,7 +8800,6 @@
 "i": "2c55f897d8",
 "r": "El director y actor italiano estrena 'Sucederá esta noche', un filme con Louis Garrel y Jasmine Trinca, a quienes sigue un amor imposible a lo largo de los años, sin renunciar a la luminosidad y humor Los libros más leídos de 2026",
 "a": "Laura García Higueras",
-"im": 0.2,
 "c": 1
 },
 {
@@ -8498,7 +8814,6 @@
 "i": "3837cedc27",
 "r": "El Juzgado admite la querella de la Fiscalía e investiga al alcalde, Yonathan de León (PP), y al concejal de Festejos, Echedey Eugenio (CC), por presuntos delitos de fraude a la Administración, prevaricación y malversación en la contratación de fiestas Hemeroteca - La Fiscalía se querella contra el alcalde de Arrecife y un concejal por posibles delitos de corrupción en las fiestas de la ciudad",
 "a": "Natalia G. Vargas",
-"im": -0.8,
 "c": 1
 },
 {
@@ -8513,7 +8828,6 @@
 "i": "f9da38bf04",
 "r": "Tras décadas de la política del hijo único, la población del gigante asiático envejece a pasos agigantados: ya tiene más de 320 millones de personas mayores de 60 años; a día de hoy, cada pensión la respaldan 2,62 trabajadores, pero corre el riesgo de sostenerse solo sobre un empleado en 2050 China arrebata a Europa el cetro de potencia comercial y le gana cuota industrial en su propio mercado",
 "a": "Isidre Ambrós",
-"im": 0.55,
 "c": 1
 },
 {
@@ -8530,7 +8844,6 @@
 "i": "a14f0271e8",
 "r": "La Justicia condena al responsable del local 'Still High' ubicado en la calle de la Magdalena entre quejas de los acusados sobre cómo los policías responsables de la investigación sentían \"animadversión\" contra el club por denuncias previas que acabaron en absolución Un juez imputa a otro policía de Madrid por detención ilegal de empresarios del CBD y acusarlos de tráfico de drogas",
 "a": "Alberto Pozas",
-"im": 0.1,
 "c": 1
 },
 {
@@ -8545,7 +8858,6 @@
 "i": "dfe5d1d7dd",
 "r": "La novela 'El árbol más solitario del mundo' de Mariana Salomão Carrara parte de aquella desgracia, relacionada con los productos tóxicos antiplagas, el sistema de producción o las deudas de las familias Ana Paula Maia, finalista del premio Booker: “El mundo sigue siendo cruel y peligroso, nada ha cambiado”",
 "a": "Carmen López",
-"im": 1.0,
 "c": 1
 },
 {
@@ -8560,7 +8872,6 @@
 "i": "6c5354b525",
 "r": "La Sección Quinta de la Sala de lo Contencioso-Administrativo del TSJC ha estimado dos recursos interpuestos por UGT y ha declarado la nulidad de las resoluciones de 24 de mayo de 2024 mediante las que la Administración autonómica \"denunció unilateralmente\" los acuerdos de plantillas docentes suscritos el 27 de junio de 2023 UGT denuncia ante la Alta Inspección del Estado “la policía de educativa” del Gobierno valenciano",
 "a": "Carlos Navarro Castelló",
-"im": 0.1,
 "c": 1
 },
 {
@@ -8575,7 +8886,6 @@
 "i": "f5217418d3",
 "r": "La Generalitat Valenciana tiene que asumir el coste del derribo del complejo residencial Gemelos 28 de Benidorm tras una sentencia judicial que concluye que la autorización otorgada por el entonces responsable autonómico, Rafael Blasco, ocupa la zona de servidumbre de protección de la costa La factura del urbanismo salvaje: el derribo de dos rascacielos ilegales en Benidorm le costará a la Generalitat 100 millones de euros",
 "a": "Carlos Navarro Castelló",
-"im": 0.1,
 "c": 1
 },
 {
@@ -8590,7 +8900,6 @@
 "i": "031db1ee98",
 "r": "El grupo, nacido de la Orquesta Florida, solo grabó un single, hoy cotizado objeto de coleccionistas de la música de los 60 y 70 Hemeroteca - Los diez mejores discos de la Movida gallega y aledaños que (casi) nadie escuchó",
 "a": "Daniel Salgado",
-"im": 0.1,
 "c": 1
 },
 {
@@ -8605,7 +8914,6 @@
 "i": "40cdd287eb",
 "r": "Recalca que el alumnado sigue confiando en el centro porque no han descendido las matrículas tras el estallido de este caso, que forzó la suspensión cautelar de la docente señalada por los denunciantes Especial - Toda la cobertura del caso de vejaciones en el aula de arpa de Musikene",
 "a": "Iker Rioja Andueza",
-"im": 0.1,
 "c": 1
 },
 {
@@ -8621,8 +8929,7 @@
 "u": "https://www.espinof.com/estrenos/robert-downey-jr-ha-conseguido-vengadores-doomsday-convertir-a-marvel-nuevo-concepto-rentismo-cinematografico",
 "i": "3b7698d1cc",
 "r": "Robert Downey Jr. fue anunciado como gran golpe de impacto para mantener excitante y esperado el siguiente evento crossover de Marvel, que ha llegado finalmente a nuestras salas como ‘Vengadores: Doomsday’. Una maniobra que se ha vuelto resumen de la película en sí: agitar al público con la aparición más chocante, sin…",
-"a": "Pedro Gallego",
-"im": 0.3
+"a": "Pedro Gallego"
 },
 {
 "k": [
@@ -8633,8 +8940,7 @@
 "d": "2026-12-25T19:37Z",
 "t": "Nadadores invernales de Berlín mantienen el chapuzón navideño en lago a 3,5 °C",
 "u": "https://es.euronews.com/video/2026/12/25/nadadores-invernales-de-berlin-mantienen-el-chapuzon-navideno-en-lago-a-35-c",
-"i": "3fe6c5a1bd",
-"im": -0.3
+"i": "3fe6c5a1bd"
 },
 {
 "k": [
@@ -8651,7 +8957,6 @@
 "i": "8f198dccfc",
 "r": "Lleva 15 años colaborando con la ONG Palestinian Agricultural Development (PARC), asociada en nuestro país a Asamblea de Cooperación por la Paz. “Esperamos que España no se desmarque de ese marco internacional multilateral que es esencial y mínimamente respetuoso con los derechos humanos”, añade Amaia Camacho, coordinadora de la organización española Eisenkot acaba con la era Netanyahu (de momento): el nefasto legado del político que más tiempo ha gobernado Israel",
 "a": "Carmen Bachiller",
-"im": -0.25,
 "c": 1
 },
 {
@@ -8665,8 +8970,7 @@
 "u": "https://www.xataka.com/magnet/cada-vez-somos-padres-tarde-eso-esta-teniendo-coste-enorme-que-solemos-pasar-alto-abuelidad",
 "i": "a764f38028",
 "r": "Cada vez somos padres y madres más tarde. Y eso si llegamos a serlo algún día, claro. El fenómeno está requeteestudiado y afecta a países de todo el globo, desde la lejana Corea del Sur o Japón a buena parte de Europa o Estados Unidos. Sin embargo, los estudios que analizan la edad a la que hombres y mujeres tienen su…",
-"a": "Carlos Prego",
-"im": 0.35
+"a": "Carlos Prego"
 },
 {
 "k": [
@@ -8681,8 +8985,7 @@
 "u": "https://www.espinof.com/actores-y-actrices/clint-eastwood-nos-regalo-uno-romances-desgarradores-historia-cine-todo-dramon-inolvidable-meryl-streep",
 "i": "1b065defcd",
 "r": "Hoy cuesta un poco más hablar de Clint Eastwood. Durante décadas ha sido una de esas figuras del cine que parecían formar parte de nuestro paisaje, alguien que siempre iba a estar ahí, ya fuera delante de una cámara con su inconfundible gesto serio o detrás de ella contando historias que se quedaban contigo durante…",
-"a": "Belén Prieto",
-"im": 0.3
+"a": "Belén Prieto"
 },
 {
 "k": [
@@ -12367,225 +12670,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-23T20:38Z",
-"t": "PP y Vox prometen una reforma en profundidad del Congreso y ponen en la diana las lenguas cooficiales",
-"u": "https://www.eldiario.es/politica/pp-vox-prometen-reforma-profundidad-congreso-ponen-diana-lenguas-cooficiales_1_13757362.html",
-"i": "0e89a7da1e",
-"r": "Álvarez de Toledo asume la Presidencia de la Cámara Baja sin anunciar expresamente el veto lingüistico, pero la derecha sí plantea un recorte económico a los grupos minoritarios La nueva presidenta cesa al letrado mayor del Congreso y lo releva por la candidata del PP de Ayuso al Constitucional",
-"a": "Aitor Riveiro, Daniel Ríos",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-23T20:38Z",
-"t": "Pedro Rollán, el hombre discreto al que Feijóo mantiene al frente del Senado",
-"u": "https://www.eldiario.es/politica/pedro-rollan-hombre-discreto-feijoo-mantiene-frente-senado_1_13755659.html",
-"i": "094e71cb59",
-"r": "El dirigente, que llegó a presidir la Comunidad de Madrid durante cuatro meses y fue rescatado por Feijóo tras la caída de Casado, afronta una nueva etapa al frente de una Cámara Alta que perderá peso como instrumento de oposición al Gobierno Cayetana Álvarez de Toledo, una aristócrata para presidir el Congreso",
-"a": "Sara Marón",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política",
-"Europa"
-],
-"s": "eld",
-"d": "2026-12-23T20:38Z",
-"t": "La Policía sospecha que un gran empresario inmobiliario financió a Alvise para tener \"influencia\" en el Parlamento Europeo",
-"u": "https://www.eldiario.es/politica/policia-sospecha-gran-empresario-inmobiliario-financio-alvise-influencia-parlamento-europeo_1_13756630.html",
-"i": "1924769cff",
-"r": "Un nuevo informe asegura que una fuente policial ha entregado datos y documentación sobre cómo Mariano Schoendorff, uno de los financiadores de Alvise, puso dinero para la candidatura a cambio de que Nora Junco fuera eurodiputada e impulsara legislaciones sobre carbono a su favor. El entorno de la parlamentaria lo niega La Policía lanza una operación contra el partido de Alvise Pérez por financiación ilegal con tres detenidos",
-"a": "Alberto Pozas, Pedro Águeda",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"América"
-],
-"s": "eld",
-"d": "2026-12-23T20:38Z",
-"t": "La vida en Cuba, amenazada y estrangulada por EEUU: \"La gente está agotada, sobreviviendo día a día\"",
-"u": "https://www.eldiario.es/internacional/theguardian/vida-cuba-amenazada-estrangulada-eeuu-gente-agotada-sobreviviendo-dia-dia_1_13756973.html",
-"i": "e24caf666d",
-"r": "A la miseria que la presión estadounidense ya ha provocado entre muchos cubanos se suma ahora, en vísperas de Navidad, la tensión por un posible ataque militar sobre el que no se deja de especular “Esto es medicina de guerra”: dentro de los hospitales y colegios cubanos golpeados por el bloqueo de Trump",
-"a": "Ruaridh Nicoll"
-},
-{
-"k": [
-"historia"
-],
-"g": [
-"Libros"
-],
-"s": "eld",
-"d": "2026-12-23T20:38Z",
-"t": "Los libros más leídos de 2026",
-"u": "https://www.eldiario.es/cultura/libros/libros-leidos-2026_1_13757057.html",
-"i": "e6c7f2b6fb",
-"r": "Recopilamos los grandes fenómenos literarios del año, de 'Cosamala' de Alana S. Portero a 'Comerás flores' de Lucía Solla Sobral, pasando por Tatiana Tibuleac, Delphine de Vigan y Elena Medel Resumen del año - Los mejores ensayos políticos de 2026",
-"a": "Laura García Higueras",
-"c": 1
-},
-{
-"k": [
-"actualidad",
-"salud"
-],
-"g": [
-"España"
-],
-"s": "eld",
-"d": "2026-12-23T20:38Z",
-"t": "Un ensayo clínico en un hospital de Reus logra retirar la metadona administrando dosis bajas de un alucinógeno",
-"u": "https://www.eldiario.es/catalunya/ensayo-clinico-hospital-reus-logra-retirar-metadona-administrando-dosis-bajas-alucinogeno_1_13754415.html",
-"i": "072518a1d1",
-"r": "El estudio apunta a las posibles propiedades de la ibogaína, un potente alcaloide psicoactivo, para contribuir a deshabituarse del consumo de opiáceos Hemeroteca - ¿Un alucinógeno africano podría curar las adicciones a las drogas? Un pionero ensayo clínico pretende demostrarlo",
-"a": "Pol Pareja",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-23T20:38Z",
-"t": "Anticorrupción apuntala la red narcoportuaria en València con la \"eficaz\" ayuda de los empresarios detenidos",
-"u": "https://www.eldiario.es/comunitat-valenciana/anticorrupcion-apuntala-red-narcoportuaria-valencia-eficaz-ayuda-empresarios-detenidos_1_13757097.html",
-"i": "b3187f4db4",
-"r": "El vicepresidente de Cosco en España, Gustavo F. S., confirmó en su declaración \"la realidad\" de los hechos investigados, según los dos fiscales encargados de la pieza separada de la 'Operación Spider' El juez deja en libertad al vicepresidente de Cosco encarcelado por la trama corrupta en el Puerto de València",
-"a": "Lucas Marco",
-"c": 1
-},
-{
-"k": [
-"sociedad",
-"actualidad"
-],
-"g": [
-"España"
-],
-"s": "eld",
-"d": "2026-12-23T20:38Z",
-"t": "El MERS, un coronavirus de alta letalidad que \"es francamente difícil que llegue a España\"",
-"u": "https://www.eldiario.es/sociedad/mers-coronavirus-alta-letalidad-francamente-dificil-llegue-espana_1_13750578.html",
-"i": "26e4696db2",
-"r": "Los expertos descartan una propagación generalizada tras los tres casos detectados en China como tampoco ocurrió en otros brotes El virus MERS reaparece en China once años después con tres casos y una muerte",
-"a": "Gemma Barra",
-"c": 1
-},
-{
-"k": [
-"sociedad",
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-23T20:38Z",
-"t": "Pamela Palenciano, activista: “Hay posibilidad de recuperar a esos jóvenes votantes de ultraderecha”",
-"u": "https://www.eldiario.es/sociedad/pamela-palenciano-activista-hay-posibilidad-recuperar-jovenes-votantes-ultraderecha_1_13741479.html",
-"i": "0bfe0161c9",
-"r": "Frente al dogmatismo de los “gurús de la masculinidad”, la activista propone crear espacios en los que se pueda “respirar” y urge a los hombres feministas a dar un paso al frente Menos machistas que antes pero más antifeministas: los adolescentes buscan apoyo frente a un mundo desconcertante",
-"a": "Ariadna Martínez",
-"c": 1
-},
-{
-"k": [
-"economia"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-23T20:38Z",
-"t": "La banca sube su apuesta por el crédito al consumo en plenas compras navideñas y con una ley que limita los intereses",
-"u": "https://www.eldiario.es/economia/banca-sube-apuesta-credito-consumo-plenas-compras-navidenas-ley-limita-intereses_1_13756887.html",
-"i": "28ef566739",
-"r": "La nueva legislación deja en manos del Banco de España los tipos máximos de este tipo de préstamos, mientras las entidades crecen vía adquisiciones, como la realizada por Caixabank en Portugal Los créditos al consumo se disparan en medio de la subida de precios y entre acusaciones de usura",
-"a": "Cristina G. Bolinches",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-23T20:38Z",
-"t": "La apisonadora de Vox en la gestión ambiental de Castilla y León: \"No sabemos quién va a dar de comer a los animales el 1 de enero\"",
-"u": "https://www.eldiario.es/politica/apisonadora-vox-gestion-ambiental-castilla-leon-no-dar-comer-animales-1-enero_1_13757050.html",
-"i": "ea2ac06372",
-"r": "Los trabajadores de la Fundación del Patrimonio Natural, dependiente de la Junta, sin información desde que el director de Caza y Pesca les aseguró que dejarán de recibir encomiendas de gestión de especies y proyectos de biodiversidad y que Tragsa abordará a partir de ahora ese área El consejero de Agricultura de Vox en Castilla y León desata una guerra contra los trabajadores de gestión ambiental",
-"a": "Laura Cornejo",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-23T20:38Z",
-"t": "Viajes pagados, maletas con droga y familias en vilo: tras la pista de una presunta red de captación de jóvenes murcianas",
-"u": "https://www.eldiario.es/murcia/sociedad/viajes-pagados-maletas-droga-familias-vilo-pista-presunta-red-captacion-jovenes-murcianas_1_13753552.html",
-"i": "480f7a68e8",
-"r": "Tres jóvenes murcianas están encarceladas en Reino Unido, Turquía y Tailandia por transportar marihuana mientras la Policía investiga la posible existencia de una red que capta a chicas sin empleo estable ofreciéndoles viajes con los gastos pagados",
-"a": "Erena Calvo",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"España"
-],
-"s": "eld",
-"d": "2026-12-23T20:38Z",
-"t": "A concurso el parking público de Madrid que factura 1,8 millones al año sin pagar canon gracias a una concesión franquista",
-"u": "https://www.eldiario.es/madrid/somos/concurso-parking-publico-madrid-factura-1-8-millones-ano-pagar-canon-gracias-concesion-franquista_1_13750725.html",
-"i": "a208f7ef7f",
-"r": "El Gobierno de Almeida decide volver a privatizar uno de los aparcamientos más rentables de la capital, situado junto a la Puerta del Sol y que gestiona desde el año 1962 la familia González Serrano El negocio de los parkings públicos de Madrid: las empresas pagan 170 euros por plaza y facturan 2.600 por cada una",
-"a": "Diego Casado",
-"c": 1
-},
-{
-"k": [
-"historia"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-23T20:38Z",
-"t": "Por qué nos dan vergüenza ajena nuestros villancicos",
-"u": "https://www.eldiario.es/cultura/musica/dan-verguenza-villancicos_1_13748785.html",
-"i": "b7317cd5ed",
-"r": "La manipulación del folclore durante el franquismo y la falta de renovación sonora explican el éxito de las canciones navideñas anglosajonas en España frente al repertorio propio Cinco películas para defender la Navidad como la mejor época del año",
-"a": "Francisco Gámiz",
-"c": 1
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -12598,20 +12682,6 @@
 "i": "750a4d41ac",
 "r": "La inteligencia artificial sigue abriéndose camino en Hollywood y provocando un debate que cada vez implica a más profesionales de la industria. Uno de los últimos en pronunciarse ha sido Denis Villeneuve, que ha dejado clara su postura: no tiene nada en contra de utilizar estas herramientas, siempre que no terminen…",
 "a": "Víctor Mopez"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-23T20:17Z",
-"t": "La Asamblea de la ONU nombra secretaria general interina a Catherine Pollard",
-"u": "https://www.eldiario.es/internacional/asamblea-onu-nombra-secretaria-general-interina-catherine-pollard_1_13757372.html",
-"i": "c44aa68056",
-"r": "La funcionaria guyanesa ocupará el cargo durante los meses de enero y febrero después de que las discrepancias entre los cinco miembros permanentes del Consejo de Seguridad impidieran alcanzar un consenso para elegir al sucesor de Guterres tras 11 rondas de sondeos informales Quién es Catherine Pollard, la veterana funcionaria de la ONU seleccionada para suceder a Guterres de manera provisional",
-"a": "Icíar Gutiérrez",
-"c": 1
 },
 {
 "k": [
@@ -12686,22 +12756,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-23T19:20Z",
-"t": "Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox",
-"u": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html",
-"i": "b6494b92d6",
-"r": "El rey se reunirá con Alberto Núñez Feijóo, el previsible candidato, en último lugar como representante de la fuerza más votada El nuevo Congreso echa a andar mientras el PP presiona para un Gobierno de coalición que Vox ve “al 50%”",
-"a": "Daniel Ríos, Aitor Riveiro",
-"c": 1
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -12744,20 +12798,6 @@
 "i": "c7c1f9a9eb",
 "r": "¿Qué verían los extraterrestres si dirigiesen sus telescopios hacia nosotros? Esta pregunta es similar a la que se hicieron recientemente los científicos de la NASA que trabajan con OSIRIS-APEX, la “segunda vida” de OSIRIS-REx, la sonda que en 2020 recogió muestras del asteroide Bennu y las trajo a la Tierra en 2023…",
 "a": "Azucena Martín"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-23T18:54Z",
-"t": "El portal de Belén 'povera' que Toledo tumbó en 1985",
-"u": "https://www.eldiario.es/castilla-la-mancha/provincias/toledo/portal-belen-povera-toledo-tumbo-1985_1_13745131.html",
-"i": "54c3fe622c",
-"r": "En las Navidades de 1985 la ciudad pudo haber disfrutado de esta expresión artística de la mano del recientemente desaparecido artista Fernando Villarroya Montolio pero no fue posible. Había que instalar un 'belén como Dios manda'. Esta es su historia José Luis Sánchez, el artista que quiso esculpir la niebla",
-"a": "Enrique Sánchez Lubián",
-"c": 1
 },
 {
 "k": [
