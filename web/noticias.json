@@ -1,6 +1,368 @@
 {
-"fecha": "2026-12-29T06:56Z",
+"fecha": "2026-12-29T09:10Z",
 "noticias": [
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-29T09:06Z",
+"t": "'Emily in Paris' se despide tras 6 temporadas: rutas por sus escenarios europeos",
+"u": "https://es.euronews.com/2026/12/29/emily-in-paris-se-despide-tras-6-temporadas-rutas-por-sus-escenarios-europeos",
+"i": "5440471a3d",
+"im": 0.25
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Anime",
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T09:00Z",
+"t": "'Black Clover' pisa el acelerador. El arrollador anime de fantasía confirma su temporada 3 para poner fin a la historia de Asta",
+"u": "https://www.espinof.com/anime/black-clover-pisa-acelerador-arrollador-anime-fantasia-confirma-su-temporada-3-para-poner-fin-a-historia-asta",
+"i": "da8ba61d37",
+"r": "La segunda temporada de 'Black Clover' ha sido uno de esos eventos por los que ha merecido la pena esperar. Tras cinco años de hiato, el anime de Studio Pierrot volvió por fin este 2026 con fuerzas renovadas, pero con la nueva filosofía del estudio de apostar por temporadas cortas de alta calidad nos toca despedirnos…",
+"a": "Mariló Delgado",
+"im": -0.95
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-29T08:48Z",
+"t": "Un ataque ruso mata a 3 personas en Sumy a las puertas de la tregua de Año Nuevo en Ucrania",
+"u": "https://es.euronews.com/2026/12/29/un-ataque-ruso-deja-3-muertos-en-sumy-mientras-se-prepara-un-intercambio-de-prisioneros",
+"i": "dd6bd545f2",
+"im": 1.05
+},
+{
+"k": [
+"ciencia"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-29T08:47Z",
+"t": "El agujero de la capa de ozono ha crecido hasta los 27,3 millones de km² en 2026, y ha sido uno de los mayores en casi medio siglo",
+"u": "https://www.xataka.com/investigacion/agujero-capa-ozono-ha-crecido-27-3-millones-km2-2026-ha-sido-uno-mayores-casi-medio-siglo",
+"i": "b31b472be3",
+"r": "Si en 2025 el agujero de la capa de ozono sobre la Antártida nos dio un respiro al registrarse como el quinto más pequeño desde 1992, este año ha dejado una fotografía muy distinta. Y es que, antes de cerrarse el pasado 5 de diciembre, el fenómeno alcanzó una extensión que lo sitúa entre los mayores observados en los…",
+"a": "José A. Lizana",
+"im": 0.35
+},
+{
+"k": [
+"actualidad",
+"economia"
+],
+"g": [
+"Vivienda"
+],
+"s": "eurn",
+"d": "2026-12-29T08:41Z",
+"t": "Comprar una vivienda en 2027: los países de la eurozona con las hipotecas más caras y más baratas",
+"u": "https://es.euronews.com/2026/12/29/hipotecas-en-la-eurozona-se-encarecen-tras-3-subidas-del-bce-los-paises-que-pagan-mas",
+"i": "399a05593c",
+"im": 1.05
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T08:30Z",
+"t": "Robert Eggers asegura que su 'Cuento de Navidad' se canceló por culpa de Ti West y Johnny Depp: \"Se nos adelantaron\"",
+"u": "https://www.espinof.com/directores-y-guionistas/robert-eggers-asegura-que-su-cuento-navidad-se-cancelo-culpa-ti-west-johnny-depp-se-nos-adelantaron",
+"i": "0170528aba",
+"r": "Suele decirse que, a estas alturas, después de que el ser humano lleve contando historias desde hace una eternidad, es cada vez más complicado innovar y hacer alarde de originalidad. Puede que este sea uno de los motivos, además de lo que muchos etiquetan como una suerte de \"electricidad en el ambiente\", que hacen que…",
+"a": "Víctor López G.",
+"im": -0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T08:15Z",
+"t": "¿Por qué los alemanes regalan cerditos de mazapán en Año Nuevo? El origen de una tradición centenaria",
+"u": "https://es.euronews.com/2026/12/29/alemania-recibe-el-ano-nuevo-con-cerditos-de-mazapan-de-la-suerte",
+"i": "b10f1b479c",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T08:13Z",
+"t": "La Iglesia ortodoxa rusa canoniza a Aleksandr Suvórov, responsable de una matanza de civiles en Varsovia",
+"u": "https://es.euronews.com/2026/12/29/la-iglesia-ortodoxa-rusa-canoniza-a-aleksandr-suvorov-el-general-de-la-matanza-de-civiles-",
+"i": "8013cabeec",
+"im": 0.6
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-29T08:07Z",
+"t": "EEUU saca al mayor fabricante chino de RAM de su lista de empresas vetadas. No esperamos un alivio en los precios",
+"u": "https://www.xataka.com/componentes/eeuu-saca-al-mayor-fabricante-chino-ram-su-lista-empresas-vetadas-no-esperamos-alivio-precios",
+"i": "cf585b87d1",
+"r": "En plena crisis de la memoria, EEUU ha dado un paso atrás muy medido en su pulso con China: según un aviso del Departamento de Defensa firmado el 23 de diciembre y con publicación programada para hoy, el Pentágono ha decidido retirar a CXMT, el mayor fabricante chino de DRAM, de su lista de «empresas militares chinas».",
+"a": "Pepu Ricca",
+"im": 0.35
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PlayStation",
+"Xbox"
+],
+"s": "3dj",
+"d": "2026-12-29T08:00Z",
+"t": "Ha pasado tres años trabajando en GTA 6, pero cree que \"ser adulto y jugar a videojuegos es perder el tiempo\"",
+"u": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/ha-pasado-tres-anos-trabajando-gta-6-cree-que-ser-adulto-jugar-a-videojuegos-perder-tiempo",
+"i": "8bf7969366",
+"r": "Para muchos de nosotros, salir en un Grand Theft Auto sería un hito en nuestras vidas, una ilusión que comparten artistas, programadores, actores de voz o cantantes. Sin embargo, para Michael Jai White, uno de los actores que han participado en GTA 6, ni siquiera haber cobrado el que posiblemente sea el mayor cheque…",
+"a": "Alberto Lloria",
+"im": 0.3
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T08:00Z",
+"t": "Zendaya recurrió a 'Euphoria' para convencer a Denis Villeneuve de que podía ser Chani en 'Dune': \"Perseguí esta oportunidad\"",
+"u": "https://www.espinof.com/actores-y-actrices/zendaya-recurrio-a-euphoria-para-convencer-a-denis-villeneuve-que-podia-ser-chani-dune-persegui-esta-oportunidad",
+"i": "89c9a79678",
+"r": "Mucho ha cambiado la carrera de Zendaya desde que comenzó a hacerse un hueco en Hollywood. Sin embargo, antes de convertirse en uno de los rostros principales de la saga 'Dune', la actriz tuvo que enfrentarse a una etiqueta que no terminaba de convencerla: la de antigua estrella juvenil de Disney. Y tenía bastante…",
+"a": "Víctor Mopez",
+"im": 0.3
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2026-12-29T08:00Z",
+"t": "Ardores y gases: cómo prevenir y tratar los síntomas de una digestión pesada",
+"u": "https://maldita.es/malditaciencia/20261229/ardores-gases-prevenir-tratar-digestion-pesada/",
+"i": "fb6a72e73e",
+"r": "Navidad, además de luces y villancicos, también es época de comidas y cenas pesadas. Estos excesos se pueden traducir en digestiones pesadas, acidez, ardor y gases. ¿Qué opciones tenemos para afrontarlo y para prevenirlo?",
+"kn": 1
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2026-12-29T08:00Z",
+"t": "Qué es la resaca y cómo \"curarla\": lo mejor, no beber",
+"u": "https://maldita.es/malditaciencia/20261229/que-es-la-resaca-como-curarla-no-beber/",
+"i": "6e9d14433d",
+"r": "La resaca, tan familiar y a la vez tan desconocida. A día de hoy es prácticamente imposible recopilar todas las teorías sobre la causa, prevención y posible solución de ese mal cuerpo que te da la lata durante la mañana (y a veces la tarde) siguiente a una noche de excesos. Y sin embargo, hay muy pocas cosas que…",
+"kn": 1
+},
+{
+"k": [
+"salud",
+"ciencia"
+],
+"g": [
+"Infecciones"
+],
+"s": "xat",
+"d": "2026-12-29T07:53Z",
+"t": "Llevas tres semanas tosiendo y el test de gripe y covid da negativo. Los datos explican qué nos está pasando esta Navidad",
+"u": "https://www.xataka.com/medicina-y-salud/llevas-tres-semanas-tosiendo-test-gripe-covid-da-negativo-datos-explican-que-nos-esta-pasando-esta-navidad",
+"i": "c05a3d945b",
+"r": "Basta con abrir cualquier red social o escuchar las conversaciones de sobremesa estas Navidades para detectar un patrón de personas que llevan dos o tres semanas arrastrando una tos interminable, con congestión, malestar y un test de farmacia que insiste en que no hay rastro de gripe y covid. Y la pregunta que se hace…",
+"a": "José A. Lizana",
+"im": -0.55
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"Europa",
+"América"
+],
+"s": "eurn",
+"d": "2026-12-29T07:50Z",
+"t": "26 países de la UE piden contención a Trump en Cuba tras el bloqueo de Eslovaquia a una declaración conjunta",
+"u": "https://es.euronews.com/2026/12/29/los-26-paises-de-la-ue-piden-contencion-y-respeto-a-los-derechos-humanos-en-cuba",
+"i": "3454370874",
+"im": 1.05,
+"ev": "3454370874"
+},
+{
+"k": [
+"actualidad",
+"salud"
+],
+"g": [
+"Cáncer"
+],
+"s": "eurn",
+"d": "2026-12-29T07:38Z",
+"t": "Ilarina, la 'Maricarmen portuguesa': Tiene 90 años, cáncer y afronta un desahucio tras 64 años en su casa",
+"u": "https://es.euronews.com/2026/12/29/ilarina-la-maricarmen-portuguesa-de-lisboa-afronta-un-desahucio-a-sus-90-anos",
+"i": "1672231e2c",
+"im": 1.05
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T07:30Z",
+"t": "Kit Harington tilda de \"desalentadora\" la falta de diversidad en el casting del nuevo James Bond. \"La lista de actores era sorprendentemente blanca\"",
+"u": "https://www.espinof.com/actores-y-actrices/kit-harington-tilda-desalentadora-falta-diversidad-casting-nuevo-james-bond-lista-actores-era-sorprendentemente-blanca",
+"i": "5f7a0bdac9",
+"r": "A pesar de que las conspiraciones sobre una presunta cultura woke y sobre una especie de tiranía de la corrección política están a la orden del día en las conversaciones sobre la industria hollywoodiense, el ansiado —y casi eterno— proceso de casting del nuevo James Bond se ha terminado traduciendo, para sorpresa de…",
+"a": "Víctor López G.",
+"im": 0.3
+},
+{
+"k": [
+"actualidad",
+"historia"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-29T07:29Z",
+"t": "Oulu, la ciudad finlandesa que aspira a convertirse en la gran capital creativa del norte de Europa",
+"u": "https://es.euronews.com/2026/12/29/oulu-capital-europea-de-la-cultura-impulsa-lumo-para-consolidar-su-futuro-creativo",
+"i": "18055bb17a",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"América"
+],
+"s": "eurn",
+"d": "2026-12-29T07:19Z",
+"t": "Los demócratas prometen frenar desde el Congreso la ofensiva militar de Trump contra Cuba",
+"u": "https://es.euronews.com/2026/12/29/los-democratas-prometen-frenar-la-ofensiva-de-trump-contra-cuba",
+"i": "643cce4640",
+"im": 1.05,
+"ev": "643cce4640"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"América"
+],
+"s": "eurn",
+"d": "2026-12-29T07:18Z",
+"t": "De Times Square a la Casa Blanca: los estadounidenses salen a la calle contra los ataques de Trump a Cuba",
+"u": "https://es.euronews.com/video/2026/12/29/protestas-en-nueva-york-y-washington-contra-los-ataques-militares-de-trump-a-cuba",
+"i": "d2f893336b",
+"im": 1.05
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa",
+"América"
+],
+"s": "eurn",
+"d": "2026-12-29T07:08Z",
+"t": "Los ataques de EE.UU. a Cuba provocan una oleada de protestas en capitales europeas y latinoamericanas",
+"u": "https://es.euronews.com/2026/12/29/protestas-contra-ataques-eeuu-cuba-europa-america-latina",
+"i": "ac612b1808",
+"im": 1.05
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T07:00Z",
+"t": "'Vengadores: Doomsday' no tiene un montaje alternativo. Los hermanos Russo confirman que la que hemos visto en cines \"es la versión del director\"",
+"u": "https://www.espinof.com/directores-y-guionistas/vengadores-doomsday-no-tiene-montaje-alternativo-hermanos-russo-confirman-que-que-hemos-visto-cines-version-director",
+"i": "ada1aa79ea",
+"r": "Como si de la superación de un duelo cualquiera se tratase, ciertos sectores del fandom del Universo Cinematográfico de Marvel han pasado de experimentar una fuerte negación sobre la cuestionable calidad de 'Vengadores: Doomsday' en términos cinematográficos a intentar agarrarse a un clavo ardiendo para defender a…",
+"a": "Víctor López G.",
+"im": -0.05
+},
+{
+"k": [
+"actualidad",
+"sociedad"
+],
+"g": [
+"Justicia"
+],
+"s": "gv",
+"d": "2026-12-29T07:00Z",
+"t": "Nuestras costas, nuestras historias: El derecho de los pueblos del Caribe a la tierra, al mar, al conocimiento y a su propio futuro",
+"u": "https://es.globalvoices.org/2026/12/29/nuestras-costas-nuestras-historias-el-derecho-de-los-pueblos-del-caribe-a-la-tierra-al-mar-al-conocimiento-y-a-su-propio-futuro/",
+"i": "76d2ce8302",
+"r": "\"Lo que se les quita a los caribeños cuando se les niega el acceso [a la playa] no es simplemente un espacio recreativo. Es parte del mundo que hemos construido juntos\".",
+"a": "Guest Contributor",
+"im": 0.45,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-29T06:58Z",
+"t": "El presupuesto de la UE, contra el reloj electoral: 4 escenarios que marcarán el futuro de Europa en 2027",
+"u": "https://es.euronews.com/2026/12/29/como-pueden-afectar-las-elecciones-de-2027-al-presupuesto-de-la-ue",
+"i": "e70378f50e",
+"im": 1.05
+},
 {
 "k": [
 "videojuegos"
@@ -350,7 +712,7 @@
 "u": "https://es.euronews.com/2026/12/28/macron-critica-la-intervencion-de-eeuu-en-cuba-y-trump-le-insta-a-concentrarse-en-la-revol",
 "i": "d8e5a231be",
 "im": 0.6,
-"ev": "d8e5a231be"
+"ev": "3454370874"
 },
 {
 "k": [
@@ -1082,10 +1444,10 @@
 ],
 "s": "eurn",
 "d": "2026-12-28T17:18Z",
-"t": "Fico se reúne de nuevo con Putin en Moscú y critica las sanciones de la UE al gas ruso",
+"t": "El primer ministro eslovaco Fico se reúne con Putin y pide el fin de las sanciones: \"La UE necesita a Rusia\"",
 "u": "https://es.euronews.com/2026/12/28/fico-se-reune-de-nuevo-con-putin-en-moscu-y-critica-las-sanciones-de-la-ue-al-gas-ruso",
 "i": "977a8103d9",
-"im": 1.05
+"im": 1.5
 },
 {
 "k": [
@@ -1176,7 +1538,7 @@
 "u": "https://es.euronews.com/2026/12/28/la-ue-pide-maxima-contencion-a-trump-tras-la-intervencion-militar-de-eeuu-en-cuba",
 "i": "e1f90ae8bc",
 "im": 1.05,
-"ev": "d8e5a231be"
+"ev": "3454370874"
 },
 {
 "k": [
@@ -1494,7 +1856,7 @@
 "g": [],
 "s": "xat",
 "d": "2026-12-28T15:00Z",
-"t": "10 años y 470 millones de reproducciones después, 'The Happy Song' es la gran aportación de la ciencia a la meta de tranquilizar bebés",
+"t": "Esta canción silencia el llanto de cualquier bebé y 470 millones de reproducciones después sigue pareciendo magia, pero es ciencia",
 "u": "https://www.xataka.com/magnet/10-anos-470-millones-reproducciones-despues-the-happy-song-gran-aportacion-ciencia-a-meta-tranquilizar-bebes",
 "i": "5bd1ba32ae",
 "r": "Un estornudo hace reír a un bebé, o eso respondió la mitad de los padres consultados para la composición de una canción destinada a calmar a niños de todo el mundo. Con ingredientes así se compuso en 2016 'The Happy Song', que aunque inicialmente se compuso como canción para divertir a los más pequeños, después de una…",
@@ -1517,7 +1879,7 @@
 "r": "El presidente de EEUU comparece públicamente tras el ataque militar contra Cuba lanzado en la madrugada de este lunes: \"Ya veremos qué pasa. Aún no hemos terminado. La primera fase la empezamos ahora, pero la primera fase no es el final\" Estados Unidos ataca Cuba",
 "a": "Andrés Gil",
 "im": 1.0,
-"ev": "9881682eee",
+"ev": "643cce4640",
 "c": 1
 },
 {
@@ -1925,7 +2287,7 @@
 "u": "https://es.euronews.com/2026/12/28/por-que-ha-atacado-eeuu-a-cuba-las-claves-de-la-ofensiva-de-trump",
 "i": "2f2a5336a2",
 "im": 0.6,
-"ev": "9881682eee"
+"ev": "643cce4640"
 },
 {
 "k": [
@@ -2370,7 +2732,7 @@
 "g": [],
 "s": "xat",
 "d": "2026-12-28T10:30Z",
-"t": "China pasó la primera década de siglo farmeando para EE.UU. y Europa, y ahora le ha pasado el trabajo sucio a África",
+"t": "En 2008, sabíamos de los videojuegos en China que cobraban por farmear para otros. Hoy pagan a jugadores de Kenia para que lo hagan",
 "u": "https://www.xataka.com/videojuegos/china-paso-primera-decada-siglo-farmeando-para-ee-uu-europa-ahora-le-ha-pasado-trabajo-sucio-a-africa",
 "i": "13d67b2624",
 "r": "Cambia la localización, pero no el trabajo: en 2008, un chino cuyo trabajo era pasar el día acumulando oro virtual, farmear para otros, ganaba de media unos 145 dólares al mes. Dieciocho años después, un keniano que hace algo muy parecido a jornada completa para jugadores chinos ronda los 154 al mes, incluso algo más…",
@@ -6978,8 +7340,7 @@
 "t": "León XIV celebra la misa de Nochebuena en el Vaticano y pide una paz mundial",
 "u": "https://es.euronews.com/video/2026/12/25/papa-leon-xiv-celebra-la-misa-de-nochebuena-en-el-vaticano-y-pide-paz-mundial",
 "i": "02876f5b89",
-"im": -0.3,
-"ev": "02876f5b89"
+"im": -0.3
 },
 {
 "k": [
@@ -7284,8 +7645,7 @@
 "t": "Una Navidad en las ruinas de doble terremoto en Venezuela: el silencio se corta con el llanto de las familias",
 "u": "https://es.euronews.com/2026/12/25/una-navidad-en-las-ruinas-de-doble-terremoto-en-venezuela-el-silencio-se-corta-con-el-llan",
 "i": "12bc89bd1a",
-"im": 0.15,
-"ev": "12bc89bd1a"
+"im": 0.15
 },
 {
 "k": [
@@ -7503,9 +7863,7 @@
 "d": "2026-12-25T09:04Z",
 "t": "Venezuela: Familias recuerdan en Navidad a las víctimas del doble terremoto",
 "u": "https://es.euronews.com/video/2026/12/25/venezuela-familias-recuerdan-en-navidad-a-las-victimas-de-los-terremotos",
-"i": "1cf8f006d2",
-"im": 0.15,
-"ev": "12bc89bd1a"
+"i": "1cf8f006d2"
 },
 {
 "k": [
@@ -7520,8 +7878,7 @@
 "u": "https://www.xataka.com/magnet/origen-arboles-navidad-luces-campana-marketing-1882-para-meter-electricidad-hogares",
 "i": "8a4846dd64",
 "r": "A estas alturas del año es probable que tengas en el salón, el balcón o quizás el jardín un bonito árbol iluminado con luces de colores. Y seguramente sea así porque llevas toda tu vida haciendo lo mismo: llega diciembre y toca sacar el abeto artificial de la caja, desempolvarlo y decorarlo con bolas, espumillón y…",
-"a": "Carlos Prego",
-"im": -0.55
+"a": "Carlos Prego"
 },
 {
 "k": [
@@ -7532,9 +7889,7 @@
 "d": "2026-12-25T08:53Z",
 "t": "León XIV pide en la misa de la noche de Navidad superar las injusticias y servir a la humanidad herida",
 "u": "https://es.euronews.com/2026/12/25/leon-xiv-pide-en-la-misa-de-la-noche-de-navidad-superar-las-injusticias-y-servir-a-la-huma",
-"i": "a86b4ec0d2",
-"im": -0.3,
-"ev": "02876f5b89"
+"i": "a86b4ec0d2"
 },
 {
 "k": [
@@ -7550,8 +7905,7 @@
 "d": "2026-12-25T08:51Z",
 "t": "Rosalía lanza en Amazon Music la película de su gira mundial 'LUX' por Navidad",
 "u": "https://es.euronews.com/2026/12/25/rosalia-lanza-en-amazon-music-la-pelicula-de-su-gira-mundial-lux-por-navidad",
-"i": "59acab527c",
-"im": -0.3
+"i": "59acab527c"
 },
 {
 "k": [
@@ -7564,8 +7918,7 @@
 "u": "https://www.3djuegos.com/tv-series/noticias/pesaban-casi-4-kilos-se-forjaron-toledo-poco-no-provocan-desgracia-historia-espadas-conan-barbaro",
 "i": "cec425685a",
 "r": "De chaval pasé mucho tiempo meditando sobre el enigma del acero. Para quien no la tenga fresca, Conan el bárbaro (Conan the Barbarian, 1982) arranca con el padre del protagonista contándole a su hijo, un jovencísimo Jorge Sanz, que unos gigantes le robaron a Crom el enigma del acero. También le advierte de que en este…",
-"a": "Chema Mansilla",
-"im": 0.3
+"a": "Chema Mansilla"
 },
 {
 "k": [
@@ -7576,8 +7929,7 @@
 "d": "2026-12-25T08:06Z",
 "t": "Así ha sido el seguimiento del reparto de Papa Noel de sus más de 5.000 millones de regalos",
 "u": "https://es.euronews.com/video/2026/12/25/norad-rastrea-a-santa-claus-mientras-reparte-mas-de-5000-millones-de-regalos",
-"i": "94f0c53752",
-"im": -0.3
+"i": "94f0c53752"
 },
 {
 "k": [
@@ -7605,8 +7957,7 @@
 "u": "https://www.3djuegos.com/juegos/god-of-war-ragnarok/noticias/al-llegar-a-chispa-mundo-god-of-war-ragnarok-se-escucha-algo-parecido-a-tambor-corazon-nonato",
 "i": "b84901f766",
 "r": "Hay pocos momentos más emocionantes que el de escuchar latir el corazón de tu hijo por primera vez en una ecografía. El ritmo al que suena, la fuerza con la que sale a través de los altavoces, la cara de estúpido que se te queda, de no ser absolutamente nada en esta bola de tierra en la que vivimos… Es, de lejos, el…",
-"a": "Rubén Márquez",
-"im": 0.3
+"a": "Rubén Márquez"
 },
 {
 "k": [
@@ -7621,8 +7972,7 @@
 "u": "https://www.espinof.com/estrenos/decimos-adios-a-2026-mejor-pelicula-ano-unas-cuantas-estampidas",
 "i": "81774393a7",
 "r": "Sería ideal que las últimas sorpresas cinematográficas de 2026 las hubiese dado la taquilla y no la parca, que nos ha dejado sin Clint Eastwood a punto de cerrar el curso, pero no ha sido el caso, porque el box office del pasado fin de semana ha dado un resultado exacto al que esperábamos: el estreno simultáneo de…",
-"a": "Víctor López G.",
-"im": 0.3
+"a": "Víctor López G."
 },
 {
 "k": [
@@ -7633,8 +7983,7 @@
 "d": "2026-12-25T08:00Z",
 "t": "Password repasa las grandes historias de tecnología y salud de 2026",
 "u": "https://es.euronews.com/2026/12/25/password-repasa-las-grandes-historias-de-tecnologia-y-salud-de-2026",
-"i": "ae82a18fcc",
-"im": 0.6
+"i": "ae82a18fcc"
 },
 {
 "k": [
@@ -7647,8 +7996,7 @@
 "d": "2026-12-25T07:44Z",
 "t": "Rusia y Ucrania se acusan de violar el alto el fuego navideño en su primer día",
 "u": "https://es.euronews.com/2026/12/25/rusia-y-ucrania-se-acusan-de-violar-el-alto-el-fuego-navideno-en-su-primer-dia",
-"i": "f6c270771d",
-"im": 0.15
+"i": "f6c270771d"
 },
 {
 "k": [
@@ -7661,8 +8009,7 @@
 "u": "https://www.3djuegos.com/juegos/tales-of-the-abyss-reprise/noticias/regreso-uno-mejores-jrpg-historia-preocupa-a-jugadores-culpa-tiene-juego-que-arraso-metacritic",
 "i": "e418d2af69",
 "r": "El lanzamiento de Tales of Arise marcó un antes y un después para una de las sagas más importantes de la historia del JRPG. Y no es solo porque el juego terminase convirtiéndose en la entrega más popular de la franquicia después de tres décadas con muchas obras de culto y pocos éxitos contundentes, también porque…",
-"a": "Bruno Ouviña",
-"im": 0.3
+"a": "Bruno Ouviña"
 },
 {
 "k": [
@@ -7674,8 +8021,7 @@
 "d": "2026-12-25T07:13Z",
 "t": "Maurizio Cattelan y Pierpaolo Ferrari firman un mensaje navideño más animal",
 "u": "https://es.euronews.com/2026/12/25/maurizio-cattelan-y-pierpaolo-ferrari-firman-un-mensaje-navideno-mas-animal",
-"i": "6a3cea1f61",
-"im": -0.3
+"i": "6a3cea1f61"
 },
 {
 "k": [
@@ -7686,8 +8032,7 @@
 "d": "2026-12-25T07:05Z",
 "t": "El canto de los pájaros hace más felices a las personas según un estudio",
 "u": "https://es.euronews.com/2026/12/25/mas-diversidad-de-aves-mas-felicidad-un-estudio-aleman-lo-vincula",
-"i": "7f099b3a91",
-"im": 0.6
+"i": "7f099b3a91"
 },
 {
 "k": [
@@ -7702,8 +8047,7 @@
 "u": "https://www.xataka.com/magnet/2009-centen-segoviano-se-vendio-800-000-euros-ahora-moneda-cara-toda-europa",
 "i": "95db328185",
 "r": "Monedas, billetes, medallas… la numismática es para los coleccionistas una aventura que nunca se termina. Pero de entre todas las opciones que ofrece esta categoría de coleccionismo las primeras son las preferidas de los expertos. Con el pago en tarjeta (o incluso con el móvil), las monedas ya apenas se usan, pero…",
-"a": "Albert Sanchis",
-"im": 0.35
+"a": "Albert Sanchis"
 },
 {
 "k": [
@@ -7720,7 +8064,6 @@
 "i": "5a287485aa",
 "r": "Para muchos, las comidas familiares de estas fechas son una fuente de estrés. Los expertos señalan que esto puede alterar el apetito y la saciedad, además de hacer resurgir viejas dinámicas y creencias sobre la imagen que tenemos de nuestro cuerpo.",
 "a": "Marcos D. Oliveros",
-"im": -0.1,
 "c": 1
 },
 {
@@ -12868,21 +13211,6 @@
 },
 {
 "k": [
-"historia",
-"videojuegos"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-23T09:05Z",
-"t": "Cinco personajes para recordar a Clint Eastwood más allá de Harry el Sucio",
-"u": "https://www.eldiario.es/cultura/cine/cinco-personajes-recordar-clint-eastwood-harry-sucio_1_13755082.html",
-"i": "63fa009bf7",
-"r": "Desde el fotógrafo Robert Kincaid en la romantiquísima 'Los puentes de Madison' al vecino y viudo gruñón Walt Kowalski de 'Gran Torino' Muere Clint Eastwood, leyenda del cine, a los 96 años",
-"a": "Laura García Higueras",
-"c": 1
-},
-{
-"k": [
 "videojuegos",
 "tecnologia"
 ],
@@ -13063,22 +13391,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-23T08:10Z",
-"t": "La acusación del PSOE en Kitchen pide que Fernández Díaz, su número dos y dos mandos policiales ingresen ya en prisión",
-"u": "https://www.eldiario.es/politica/acusacion-psoe-kitchen-pide-fernandez-diaz-numero-mandos-policiales-ingresen-prision_1_13753577.html",
-"i": "1c5783bd03",
-"r": "Los socialistas aluden al próximo Gobierno como uno de los motivos que puedan facilitar la huida del exministro del Interior, al haber actuado Fernández Díaz en Kitchen en \"beneficio\" del Partido Popular, y recuperan el caso de Ábalos, encarcelado antes de ser juzgado La Audiencia Nacional condena a 12 años de cárcel al exministro del Interior del PP Fernández Díaz por la operación Kitchen",
-"a": "Pedro Águeda",
-"c": 1
-},
-{
-"k": [
 "actualidad",
 "historia"
 ],
@@ -13133,20 +13445,6 @@
 },
 {
 "k": [
-"economia"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-23T08:00Z",
-"t": "La economía española creció más de lo previsto en verano, un 0,7%, gracias al tirón del consumo y las exportaciones",
-"u": "https://www.eldiario.es/economia/economia-espanola-crecio-previsto-verano-0-7-gracias-tiron-consumo-exportaciones_1_13755085.html",
-"i": "e103fc3983",
-"r": "El INE revisa una décima al alza la proyección del PIB del tercer trimestre, gracias a la solidez del gasto de los hogares y el vigor del mercado laboral El Banco de España prevé un freno en la inflación tras la caída del petróleo pero el IPC seguirá por encima del 3% en 2027",
-"a": "Álvaro Celorio",
-"c": 1
-},
-{
-"k": [
 "actualidad"
 ],
 "g": [
@@ -13168,38 +13466,6 @@
 "t": "Druidas y visitantes celebran el primer amanecer tras el solsticio en Stonehenge",
 "u": "https://es.euronews.com/video/2026/12/23/druidas-y-visitantes-celebran-el-primer-amanecer-tras-el-solsticio-en-stonehenge",
 "i": "256c50f7c5"
-},
-{
-"k": [
-"historia",
-"videojuegos"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-23T07:32Z",
-"t": "Clint Eastwood no irá al infierno de los cobardes",
-"u": "https://www.eldiario.es/cultura/cine/clint-eastwood-no-ira-infierno-cobardes_1_11480689.html",
-"i": "6509230508",
-"r": "El actor, director y productor ha fallecido a los 96 años tras una versátil carrera jalonada por éxitos de público, elogios de la crítica y polémicas políticas Muere Clint Eastwood, leyenda del cine, a los 96 años",
-"a": "Miguel Ángel Villena",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política",
-"España"
-],
-"s": "eld",
-"d": "2026-12-23T07:12Z",
-"t": "Vox abre expediente de expulsión a un diputado andaluz por cuestionar las decisiones de la dirección del partido",
-"u": "https://www.eldiario.es/andalucia/vox-abre-expediente-expulsion-diputado-andaluz-cuestionar-decisiones-direccion-partido_1_13755052.html",
-"i": "9569fb3877",
-"r": "El Comité de Garantías de la formación ultra sopesa echar de la Cámara a su número uno por Huelva, Rafael Segovia, uno de los veteranos parlamentarios de la formación, por criticar la designación de Tomás Fernández como cabeza de lista por su provincia en las elecciones generales",
-"a": "Daniel Cela",
-"c": 1
 },
 {
 "k": [
@@ -16293,28 +16559,6 @@
 "u": "https://maldita.es/desinfo/20261221/cable-cargador-telefono-robo/",
 "i": "8a92228f5b",
 "r": "Para evitar este tipo de ataques, el INCIBE recomienda no conectar a nuestros dispositivos otros cuyo origen se desconozca, desactivar la ejecución automática (autorun) en los sistemas operativos, descargar programas únicamente desde fuentes oficiales y utilizar un antivirus actualizado. También aconseja reportar…"
-},
-{
-"k": [
-"historia"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-21T08:31Z",
-"t": "El único abanico de plumas de avestruz de Tutankamón ya está en Giza",
-"u": "https://es.euronews.com/2026/12/21/el-unico-abanico-de-plumas-de-avestruz-de-tutankhamun-se-exhibe-en-el-gran-museo-egipcio-d",
-"i": "1fb828c5bc"
-},
-{
-"k": [
-"historia"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-21T08:25Z",
-"t": "'Avengers: Doomsday' rompe con récords de taquilla pese a las pésimas críticas",
-"u": "https://es.euronews.com/2026/12/21/avengers-doomsday-rompe-records-de-taquilla-pese-a-las-pesimas-criticas",
-"i": "1f2cad01f0"
 },
 {
 "k": [
