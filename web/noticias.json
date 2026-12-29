@@ -1,5 +1,5 @@
 {
-"fecha": "2026-12-29T09:10Z",
+"fecha": "2026-12-29T11:56Z",
 "noticias": [
 {
 "k": [
@@ -9,8 +9,617 @@
 "Europa"
 ],
 "s": "eurn",
+"d": "2026-12-29T11:55Z",
+"t": "Interpol detiene a 161 fugitivos en una operación entre Europa y Latinoamérica",
+"u": "https://es.euronews.com/2026/12/29/interpol-detiene-a-161-fugitivos-en-una-operacion-entre-europa-y-latinoamerica",
+"i": "a74485429f",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PlayStation",
+"Cine y series"
+],
+"s": "3dj",
+"d": "2026-12-29T11:46Z",
+"t": "Hay un director que parece haber nacido para hacer una película de Bloodborne. Si tú también lo crees, él es el primero en llevarte la contraria",
+"u": "https://www.3djuegos.com/juegos/bloodborne/noticias/hay-director-que-parece-haber-nacido-para-hacer-pelicula-bloodborne-tu-tambien-crees-primero-llevarte-contraria",
+"i": "aa31879161",
+"r": "La trayectoria de Robert Eggers tras las cámaras es breve, pero no por ello menos intensa. Si bien el neoyorquino empezó sus andanzas en Hollywood como diseñador de producción y de vestuario, no fue hasta 2015, con La bruja, su debut como director de largometrajes, cuando pasó a hacerse un nombre en la industria…",
+"a": "Alberto Lloria",
+"im": 0.3
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Móviles"
+],
+"s": "xat",
+"d": "2026-12-29T11:44Z",
+"t": "La Ley lo permite y los expertos lo avalan: \"Puedes instalar una cámara de seguridad en la plaza de garaje si se aprueba en junta\"",
+"u": "https://www.xataka.com/movilidad/ley-permite-expertos-avalan-puedes-instalar-camara-seguridad-plaza-garaje-se-aprueba-junta",
+"i": "0a8e8e79ec",
+"r": "Ocho de la mañana. Llegas a tu coche y alguien lo ha rallado. Ni una nota. Tu moto, que dejaste aparcada la noche anterior con todo el cuidado, en el suelo. De nuevo, la nota brilla por su ausencia . ¿Aquella bicicleta que dejaste aparcada? Desaparecida. Y harto, decides poner una cámara de seguridad.",
+"a": "Alberto de la Torre",
+"im": 0.8
+},
+{
+"k": [
+"verificacion"
+],
+"g": [
+"Imágenes falsas"
+],
+"s": "maldita",
+"d": "2026-12-29T11:44Z",
+"t": "No, esta imagen de una “convocatoria para cubanos en el exterior” no es real: es una “publicación satírica”",
+"u": "https://maldita.es/desinfo/20261229/la-cancilleria-de-cuba-hace-un-llamado-a-todos-los-cubanos-en-el-extranjero-para-defender-su-pais/",
+"i": "f05a26fff1",
+"r": "También hemos consultado con los consulados de Cuba en España, sin respuesta a 29 de noviembre de 2026.",
+"im": 0.6
+},
+{
+"k": [
+"verificacion"
+],
+"g": [
+"Política",
+"Imágenes falsas"
+],
+"s": "maldita",
+"d": "2026-12-29T11:39Z",
+"t": "No, este vídeo no muestra a miles de cubanos pidiéndole a Trump que libere a Cuba: ha sido generado con IA",
+"u": "https://maldita.es/desinfo/20261229/este-video-muestra-a-miles-de-cubanos-que-salen-a-las-calles-de-la-habana-para-pedir-a-donald-trump-que-libere-el-pais-de-la-dictadura-comunista/",
+"i": "a95bda8dc0",
+"r": "Partes del cuerpo con inconsistencias como manos sin definir, brazos con agujeros o rostros sin formar.",
+"im": 0.6
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-29T11:30Z",
+"t": "Huawei busca su propia \"fórmula MacBook Neo\". El objetivo: sacar a HarmonyOS PC del nicho en China",
+"u": "https://www.xataka.com/ordenadores/huawei-busca-su-propia-formula-macbook-neo-objetivo-sacar-a-harmonyos-pc-nicho-china",
+"i": "38d11d7e0b",
+"r": "Huawei parece perseguir una fórmula que le ha funcionado muy bien a Apple: su propio MacBook Neo, y lo necesita para empujar su portfolio de portátiles, ahora renovado con HarmonyOS PC que comparte núcleo y funciones cruzadas con móviles, tablets y más dispositivos. Según apuntan en Weibo, la compañía china prepara un…",
+"a": "Pepu Ricca",
+"im": 0.35
+},
+{
+"k": [
+"verificacion",
+"actualidad",
+"economia",
+"tecnologia"
+],
+"g": [
+"Estafas"
+],
+"s": "maldita",
+"d": "2026-12-29T11:22Z",
+"t": "El timo de las multas falsas de la DGT: cómo se hacen pasar por el organismo para robar tus datos personales y tu dinero",
+"u": "https://maldita.es/prebunking/20261229/dgt-multas-falsas-ciberataque/",
+"i": "5adb35c311",
+"r": "Los ciberdelincuentes utilizan falsas notificaciones de multas para suplantar a la Dirección General de Tráfico y conseguir los datos personales y bancarios de quienes reciben los mensajes. En algunos casos, envían un SMS o un correo electrónico que avisa de una supuesta sanción pendiente y amenaza con aplicar…",
+"kn": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T11:20Z",
+"t": "Un niño de 11 años, la décima reencarnación del Bogd que se convierte en líder espiritual de Mongolia",
+"u": "https://es.euronews.com/2026/12/29/nino-11-anos-estados-unidos-nuevo-lider-espiritual-mongolia-china",
+"i": "eb2cd0f474",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-29T11:13Z",
+"t": "Abascal confirma que hará presidente a Feijóo \"en cualquier circunstancia\": \"Aunque me lance adoquines a la cabeza el día de la investidura\"",
+"u": "https://www.eldiario.es/politica/abascal-confirma-reapaldo-feijoo-verse-rey-pide-comprension-secretismo-negociaciones-pp_1_13763951.html",
+"i": "fabaab3ec5",
+"r": "El líder de Vox mantiene la incógnita sobre si entrará en el Gobierno y pide \"comprensión\" por el secretismo de las negociaciones, que embarrancan en la política exterior El ataque de EEUU a Cuba evidencia las contradicciones de Feijóo y Abascal en política exterior",
+"a": "Aitor Riveiro",
+"im": 1.0,
+"c": 1
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2026-12-29T11:11Z",
+"t": "Bulos sobre el ataque de Estados Unidos a Cuba en diciembre de 2026",
+"u": "https://maldita.es/desinfo/20261229/bulos-desinformaciones-ataque-eeuu-cuba-2026/",
+"i": "161dffee26",
+"r": "Este vídeo de un bombardeo grabado desde una terraza no es del ataque de Estados Unidos a Cuba en diciembre de 2026, es de octubre de 2024. La búsqueda inversa de algunos fotogramas da como resultado publicaciones de ese momento en Maariv o TRT World y en redes sociales, donde identificaban el suceso como un ataque…",
+"im": 1.05,
+"ev": "161dffee26"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"España"
+],
+"s": "eld",
+"d": "2026-12-29T11:06Z",
+"t": "Absueltos los tres científicos juzgados por tirar zumo de remolacha a la Delegación del Gobierno en Barcelona",
+"u": "https://www.eldiario.es/catalunya/absueltos-tres-cientificos-juzgados-tirar-zumo-delegacion-gobierno-barcelona_1_13763825.html",
+"i": "27abbdc763",
+"r": "La Fiscalía les pedía 18 meses de prisión, pero el juez no considera probado que la acción de protesta requiriese una restauración profesional de la fachada Tres científicos, a juicio por tirar zumo a la Delegación del Gobierno en Barcelona: “La calle está más sucia por la orina de perro”",
+"a": "elDiario.es Catalunya",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"verificacion"
+],
+"g": [
+"Imágenes falsas"
+],
+"s": "maldita",
+"d": "2026-12-29T11:05Z",
+"t": "No, en esta foto no sale el padre de Cayetana Álvarez de Toledo con Videla: es Patricio Peralta Ramos, un pariente de su familia materna",
+"u": "https://maldita.es/desinfo/20261229/esta-imagen-muestra-al-padre-de-cayetana-alvarez-de-toledo-junto-al-dictador-argentino-jorge-rafael-videla/",
+"i": "d2c13fe650",
+"r": "Según las imágenes difundidas en 2010 por Canal 7, la televisión pública de Argentina, la foto que se ha viralizado tras la toma de posesión de Cayetana, se hizo en septiembre de 1978 durante la inauguración de la planta industrial de imprenta Papel Prensa, una proveedora de papel a periódicos y revistas en Argentina…",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-29T11:02Z",
+"t": "Juan Roig, presidente de Mercadona: \"Tener beneficios es indispensable para un empresario, pero no puede ser su principal propósito, no es sano\"",
+"u": "https://www.xataka.com/magnet/juan-roig-presidente-mercadona-tener-beneficios-indispensable-para-empresario-no-puede-ser-su-principal-proposito-no-sano",
+"i": "2141f81cae",
+"r": "Juan Roig y Amancio Ortega no solo son dos de los empresarios españoles más populares del mundo, dueños de patrimonios que lideran el ranking de las grandes fortunas del país. Ambos comparten otra característica mucho menos evidente pero igual de interesante: no son muy dados a conceder entrevistas. De ahí que cuando…",
+"a": "Carlos Prego",
+"im": 0.0
+},
+{
+"k": [
+"verificacion"
+],
+"g": [
+"Imágenes falsas"
+],
+"s": "maldita",
+"d": "2026-12-29T11:01Z",
+"t": "No, el vídeo de Marco Rubio diciendo que Estados Unidos ofreció el exilio en Turquía al presidente de Cuba y a los Castro no es real, fue generado con IA",
+"u": "https://maldita.es/desinfo/20261229/trump-ofrece-el-exilio-en-turquia-a-diaz-canel-y-a-los-castro-o-los-detendra-como-a-maduro/",
+"i": "40d143908e",
+"r": "No es la primera vez que esta cuenta de TikTok (@redmiasey), ubicada en Panamá según una herramienta de My OSINT tools, y creada en junio de 2026 publica una desinformación. En agosto, los fact-checkers venezolanos Cotejo.info verificaron otro vídeo, también con etiqueta de IA, compartido por este usuario donde…",
+"im": 0.6,
+"ev": "161dffee26"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T11:01Z",
+"t": "Un minuto para perder los ahorros de toda una vida: así combate Tailandia las redes de estafas en Internet",
+"u": "https://es.euronews.com/2026/12/29/un-minuto-para-perder-los-ahorros-de-toda-una-vida-asi-combate-tailandia-las-redes-de-esta",
+"i": "ba7d26e779",
+"im": 1.05
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T11:00Z",
+"t": "Nathan Fielder, sobre conocer a Elizabeth Holmes para hacer ‘Puedes verlo todo’: “Sé que es una mentirosa”",
+"u": "https://www.espinof.com/directores-y-guionistas/nathan-fielder-conocer-a-elizabeth-holmes-para-hacer-puedes-verlo-todo-se-que-mentirosa",
+"i": "2134f66b9d",
+"r": "Es uno de los documentales del año, y también casi la película del año porque poca gente quiere hablar de otra cosa. ‘Puedes verlo todo’ ha roto una increíble cantidad de esquemas a base de observar fijamente ese abismo que es Elizabeth Holmes, la antigua CEO de Theranos que cayó en desgracia tras destaparse una…",
+"a": "Pedro Gallego",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T11:00Z",
+"t": "Últimas noticias | 29 diciembre 2026 - Mediodía",
+"u": "https://es.euronews.com/video/2026/12/29/ultimas-noticias-29-diciembre-2026-mediodia",
+"i": "9a1d617d8e",
+"im": -0.3,
+"ev": "9a1d617d8e"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"América"
+],
+"s": "eurn",
+"d": "2026-12-29T11:00Z",
+"t": "Trump amenaza con ir hasta el final en Cuba mientras el régimen de Díaz-Canel se niega a ceder",
+"u": "https://es.euronews.com/2026/12/29/trump-amenaza-nuevos-ataques-cuba-condena-internacional",
+"i": "887d197ffe",
+"im": 0.6,
+"ev": "887d197ffe"
+},
+{
+"k": [
+"verificacion"
+],
+"g": [
+"Imágenes falsas"
+],
+"s": "maldita",
+"d": "2026-12-29T10:56Z",
+"t": "No, este vídeo no muestra calles de La Habana (Cuba): muestra la situación del barrio Kensington de Filadelfia (EEUU)",
+"u": "https://maldita.es/desinfo/20261229/video-de-las-calles-de-la-habana-con-gente-en-el-suelo-y-edificios-arrumbados/",
+"i": "67b3315edb",
+"r": "",
+"im": 0.6
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Móviles"
+],
+"s": "xat",
+"d": "2026-12-29T10:51Z",
+"t": "Los vecinos de la A-5 se las prometían muy felices con su nuevo túnel. Hasta que llegaron los atascos kilométricos en plenas vacaciones",
+"u": "https://www.xataka.com/movilidad/vecinos-a-5-se-prometian-muy-felices-su-nuevo-tunel-que-llegaron-atascos-kilometricos-plenas-vacaciones",
+"i": "f482139451",
+"r": "El 23 de diciembre se cumplieron los planes y Madrid abrió el túnel de la A-5, el soterramiento que permitirá crear un parque de casi cuatro kilómetros donde antes había una autopista urbana. Pero lo que parecía una gran noticia, rápidamente ha quedado empañado por los atascos en las horas más señaladas.",
+"a": "Alberto de la Torre",
+"im": 0.35
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2026-12-29T10:47Z",
+"t": "No, la aeronave que derribó Finlandia después de que entrara en su espacio aéreo no era ucraniana: era un misil ruso",
+"u": "https://maldita.es/desinfo/20261229/finlandia-aeronave-ucrania-rusia/",
+"i": "01d2e0eddc",
+"r": "",
+"im": 1.05
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Móviles"
+],
+"s": "xat",
+"d": "2026-12-29T10:40Z",
+"t": "El ejemplo más claro de cómo la RAM ha encarecido los móviles nos lo trae Nothing",
+"u": "https://www.xataka.com/moviles/ejemplo-claro-como-ram-ha-encarecido-moviles-nos-trae-nothing",
+"i": "e851a4d43e",
+"r": "A principios de año, el CEO de Nothing ya avisaba de la disyuntiva a la que se enfrentaría la industria por el encarecimiento de la memoria: subir precios o bien recortar especificaciones. Ahora, once meses después, tras frenar el sucesor de la submarca CMF porque no salían las cuentas, la firma cierra el curso…",
+"a": "Pepu Ricca",
+"im": 0.35
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T10:30Z",
+"t": "Un director de 'Vengadores: Doomsday' avisa que puede ser un error creer al villano de Robert Downey Jr. sobre el motivo de su venganza",
+"u": "https://www.espinof.com/directores-y-guionistas/vengadores-doomsday-podria-esconder-gran-mentira-doctor-doom-origen-su-venganza",
+"i": "f50e4ce0e8",
+"r": "¿Y si Steve Rogers no tuviera absolutamente nada que ver con la tragedia que convirtió a Victor Von Doom en el gran enemigo de los Vengadores? Una de las grandes incógnitas de 'Vengadores: Doomsday' podría tener una respuesta muy diferente a la que Marvel ha presentado en pantalla. Y las últimas declaraciones de Joe…",
+"a": "Víctor Mopez",
+"im": 0.3
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Móviles"
+],
+"s": "xat",
+"d": "2026-12-29T10:26Z",
+"t": "Samsung ya tiene listo el primer panel QD-OLED de 1.100 Hz. El reto será encontrar un PC capaz de aprovecharlo",
+"u": "https://www.xataka.com/perifericos/samsung-tiene-listo-primer-panel-qd-oled-1-100-hz-reto-sera-encontrar-pc-capaz-aprovecharlo",
+"i": "8309d65c8f",
+"r": "Estas últimas semanas, Samsung ya nos está dando algunas pistas de qué es lo que nos vamos a encontrar en su stand del CES 2027 el próximo mes de enero. La semana pasada nos adelantaron su próxima generación de paneles QD-OLED en televisores, prometiendo alcanzar picos de brillo de hasta 5.200 nits. En este artículo…",
+"a": "Antonio Vallejo",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eurn",
+"d": "2026-12-29T10:23Z",
+"t": "El Supremo desestima el recurso de Vox y ratifica la victoria electoral del PSOE en Melilla",
+"u": "https://es.euronews.com/2026/12/29/supremo-desestima-recurso-vox-pp-ratifica-victoria-psoe-melilla-elecciones",
+"i": "e26a9e3150",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T10:21Z",
+"t": "Miles de personas protestan en Chile contra Anglo American por la presunta contaminación del río Mapocho",
+"u": "https://es.euronews.com/video/2026/12/29/protestas-en-santiago-por-contaminacion-del-rio-mapocho-acaban-en-choques-con-la-policia",
+"i": "13476213a0",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T10:18Z",
+"t": "Nigeria despide el año con un carnaval de música, danza y color",
+"u": "https://es.euronews.com/video/2026/12/29/carnaval-en-nigeria-entre-navidad-y-ano-nuevo-celebra-su-cultura",
+"i": "fa13366c10",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PC"
+],
+"s": "3dj",
+"d": "2026-12-29T10:16Z",
+"t": "Ni siquiera ha salido en Steam y ya tiene una copia en Roblox. Lo curioso es que es una copia oficial y gratis por miedo a la IA",
+"u": "https://www.3djuegos.com/pc/noticias/siquiera-ha-salido-steam-tiene-copia-roblox-curioso-que-copia-oficial-gratis-ia",
+"i": "9a466f5695",
+"r": "Hasta hace relativamente poco, anunciar un título independiente y conseguir que se hiciese viral en redes sociales era la excusa perfecta para descorchar el champán y celebrar el éxito por todo lo alto. Sin embargo, con el auge de la IA y los modelos más avanzados de Anthropic u OpenAI, capaces de replicar conceptos…",
+"a": "Alberto Lloria",
+"im": -0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-29T10:04Z",
+"t": "El Supremo entierra las acusaciones de pucherazo de Vox en Melilla",
+"u": "https://www.eldiario.es/politica/supremo-entierra-acusaciones-pucherazo-vox-melilla_1_13763748.html",
+"i": "b84e441402",
+"r": "Los jueces desestiman el recurso del partido de Santiago Abascal y avalan los resultados de las pasadas elecciones generales en la Ciudad Autónoma, dando validez también a la proclamación de diputados y senadores Vox recurre ante el Supremo los resultados de las elecciones en Melilla",
+"a": "Alberto Pozas",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T10:03Z",
+"t": "Atenas ilumina el cielo con miles de farolillos para despedir 2026 y dar la bienvenida al Año Nuevo",
+"u": "https://es.euronews.com/video/2026/12/29/atenas-celebra-la-noche-de-los-deseos-con-miles-de-farolillos-en-el-cielo",
+"i": "1cddfb145f",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "xat",
+"d": "2026-12-29T10:00Z",
+"t": "En plena fiebre del turrón, hay un producto que se está comiendo el mercado navideño en España: la marca blanca",
+"u": "https://www.xataka.com/magnet/plena-fiebre-turron-hay-producto-que-se-esta-comiendo-mercado-navideno-espana-marca-blanca",
+"i": "696b3ac503",
+"r": "Ni idea de qué cenaréis en casa esta Nochevieja, pero me arriesgaría a decir que a la hora del postre o incluso antes de que os sentéis a comer, a modo de picoteo, habrá una bandejita con turrón de marca blanca. Y este último detalle es importante. En plena fiebre turronera, con los fabricantes apostando por sabores…",
+"a": "Carlos Prego",
+"im": -0.55
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-29T09:46Z",
+"t": "Zazie Todd, psicóloga animal, sobre los petardos: \"Es difícil calmar el miedo de tu perro, pero eso no significa que debas ignorarlo\"",
+"u": "https://www.xataka.com/magnet/zazie-todd-psicologa-animal-petardos-dificil-calmar-miedo-tu-perro-eso-no-significa-que-debas-ignorarlo",
+"i": "a70a20b4ce",
+"r": "Se acerca la Nochevieja, un día de celebración a lo largo y ancho del mundo que, desde hace ya bastante tiempo, también se ha convertido en una ocasión para disfrutar de fuegos artificiales, y escuchar algún que otro petardo. Sin embargo, lo que para nosotros es una forma de despedir el año entre luces y estruendos…",
+"a": "Marcos Yasif",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "eld",
+"d": "2026-12-29T09:39Z",
+"t": "Detenido por al menos cinco agresiones sexuales a menores en Huelva",
+"u": "https://www.eldiario.es/andalucia/huelva/detenido-cinco-agresiones-sexuales-menores-huelva_1_13763484.html",
+"i": "64bc3ed499",
+"r": "La Guardia Civil ha arrestado en el municipio de Valverde del Camino al acusado, al que también ha denunciado una víctima mayor de edad a la vez que no se descarta que se conozcan nuevos casos",
+"a": "elDiarioand",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T09:30Z",
+"t": "Alberto Gutiérrez, montador de 'La bola negra': \"Entré en pánico cuando los Javis me pidieron que, al acabar la película, tenía que hacer el tráiler. Es poco común\"",
+"u": "https://www.espinof.com/directores-y-guionistas/alberto-gutierrez-montador-bola-negra-panico-cuando-javis-me-pidieron-que-al-acabar-pelicula-tenia-que-hacer-trailer-poco-comun",
+"i": "1b656982d2",
+"r": "Alberto Gutiérrez es uno de esos nombres que quizá no todo el mundo reconoce, pero cuyo trabajo está detrás de algunas de las series y películas más importantes de los últimos años. De hecho, aunque no se llama Javi, muchos lo consideran el tercer integrante del dúo creativo formado por Javier Ambrossi y Javier Calvo.",
+"a": "Belén Prieto",
+"im": 0.3
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Inteligencia artificial",
+"Robots"
+],
+"s": "xat",
+"d": "2026-12-29T09:30Z",
+"t": "Claude analizó el ordenador de miles de usuarios sin avisar. Ahora Anthropic ha explicado por qué",
+"u": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
+"i": "941ffe2445",
+"r": "Qué es lo que puede hacer una herramienta como Claude en nuestro ordenador? Literalmente, casi cualquier cosa: desde configurar los ajustes de red a desarrollar una app para nuestro teléfono. Como tiene acceso a todo el equipo, siempre que le hayamos dejado, es como ponernos en manos de la herramienta. Y de Anthropic…",
+"a": "Iván Linares",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"España"
+],
+"s": "eld",
+"d": "2026-12-29T09:30Z",
+"t": "El Cercle d'Economia alerta al nuevo Gobierno de que una \"tentación recentralizadora sería inaceptable\"",
+"u": "https://www.eldiario.es/catalunya/cercle-d-economia-celebra-mayoria-parlamentaria-amplia-alerta-vox-no-altere-consensos-democraticos_1_13763557.html",
+"i": "1e62bfde09",
+"r": "La entidad reconoce el crecimiento de España bajo el mandato de Pedro Sánchez, considera necesario un cambio de ciclo que derive en una \"estabilidad que permita llevar a cabo las reformas necesarias\" La incertidumbre económica de las elecciones del 29N",
+"a": "Sandra Vicente",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Inteligencia artificial"
+],
+"s": "xat",
+"d": "2026-12-29T09:27Z",
+"t": "Madrid tiene un plan de 878 millones de euros para digitalizar su Administración: más IA, menos papeleo y un escudo contra ciberataques",
+"u": "https://www.xataka.com/seguridad/madrid-tiene-plan-878-millones-euros-para-digitalizar-su-administracion-ia-papeleo-escudo-ciberataques",
+"i": "abb552f121",
+"r": "La Comunidad de Madrid ha presentado su Estrategia de Digitalización 2026-2028, un plan en el que pretende invertir un total de 877,8 millones de euros. En él se reúnen 54 medidas y 18 iniciativas, y sustituye al de 2023-2026, cuyos objetivos el Ejecutivo autonómico asegura haber cumplido al 100%.",
+"a": "Antonio Vallejo",
+"im": 0.8
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-29T09:27Z",
+"t": "La Guardia Civil investiga a 15 personas en nueve provincias por una estafa en la compra de autobuses en Cuenca",
+"u": "https://www.eldiario.es/castilla-la-mancha/cuenca/guardia-civil-investiga-15-personas-nueve-provincias-estafa-compra-autobuses-cuenca_1_13763463.html",
+"i": "4050e4c7a8",
+"r": "La operación ha permitido frenar una estafa de más de 300.000 euros obtenidos fraudulentamente de una empresa de transportes de la provincia Detenidas 13 personas de un grupo criminal dedicado al tráfico de drogas en la localidad toledana de Yeles",
+"a": "elDiarioclm.es",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"salud",
+"ciencia"
+],
+"g": [],
+"s": "sinc",
+"d": "2026-12-29T09:20Z",
+"t": "Observan por primera vez cómo se desbloquea una maquinaria esencial para las células",
+"u": "https://www.agenciasinc.es/Noticias/observan-por-primera-vez-como-se-desbloquea-una-maquinaria-esencial-para-las-celulas",
+"i": "0bbcc9896c",
+"r": "La ARN polimerasa III es una enzima que participa en la lectura de la información genética almacenada en el ADN. Aunque ya se sabía que era capaz de superar por sí misma los bloqueos durante la transcripción, un nuevo estudio revela cómo se activa y qué cambios experimenta durante este proceso.",
+"a": "SINC",
+"im": 1.25,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Xbox"
+],
+"s": "3dj",
+"d": "2026-12-29T09:18Z",
+"t": "Bethesda ha escrito 1.720 palabras sobre The Elder Scrolls 6 y ha dejado claro qué tipo de RPG no quiere hacer",
+"u": "https://www.3djuegos.com/juegos/the-elder-scrolls-vi/noticias/bethesda-ha-escrito-1-720-palabras-the-elder-scrolls-6-ha-dejado-claro-que-tipo-rpg-no-quiere-hacer",
+"i": "84a819b393",
+"r": "Han pasado 15 años desde que Skyrim revolucionó los RPG de mundo abierto y, con más de 65 millones de copias vendidas, pocos podrían reprochar a Bethesda que apostase sobre seguro con su sucesor. Es decir, que tengamos \"otro Skyrim\" sería lo lógico a estas alturas. Sin embargo, los padres de la saga de fantasía tienen…",
+"a": "Alberto Lloria",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
 "d": "2026-12-29T09:06Z",
-"t": "'Emily in Paris' se despide tras 6 temporadas: rutas por sus escenarios europeos",
+"t": "'Emily in Paris' se despide tras 6 temporadas y deja una ruta inolvidable por sus escenarios europeos",
 "u": "https://es.euronews.com/2026/12/29/emily-in-paris-se-despide-tras-6-temporadas-rutas-por-sus-escenarios-europeos",
 "i": "5440471a3d",
 "im": 0.25
@@ -31,6 +640,22 @@
 "r": "La segunda temporada de 'Black Clover' ha sido uno de esos eventos por los que ha merecido la pena esperar. Tras cinco años de hiato, el anime de Studio Pierrot volvió por fin este 2026 con fuerzas renovadas, pero con la nueva filosofía del estudio de apostar por temporadas cortas de alta calidad nos toca despedirnos…",
 "a": "Mariló Delgado",
 "im": -0.95
+},
+{
+"k": [
+"tecnologia",
+"ciencia"
+],
+"g": [],
+"s": "sinc",
+"d": "2026-12-29T08:58Z",
+"t": "Combinan dos técnicas para comprender cómo vibran los átomos en los materiales",
+"u": "https://www.agenciasinc.es/Noticias/combinan-dos-tecnicas-para-comprender-como-vibran-los-atomos-en-los-materiales",
+"i": "3e3b881ffa",
+"r": "Una investigación con colaboración española ha unido la microscopía de efecto túnel con la espectroscopía Raman, y ha conseguido estudiar las interacciones molécula-superficie gracias a la luz. Los resultados permitirán ajustar las interacciones superficiales y controlar reacciones químicas a escala atómica.",
+"a": "SINC",
+"im": 0.8,
+"c": 1
 },
 {
 "k": [
@@ -122,7 +747,7 @@
 "g": [],
 "s": "xat",
 "d": "2026-12-29T08:07Z",
-"t": "EEUU saca al mayor fabricante chino de RAM de su lista de empresas vetadas. No esperamos un alivio en los precios",
+"t": "EEUU levanta uno de los vetos al mayor fabricante chino de RAM. La mala noticia está en cuándo se prevé un alivio en los precios",
 "u": "https://www.xataka.com/componentes/eeuu-saca-al-mayor-fabricante-chino-ram-su-lista-empresas-vetadas-no-esperamos-alivio-precios",
 "i": "cf585b87d1",
 "r": "En plena crisis de la memoria, EEUU ha dado un paso atrás muy medido en su pulso con China: según un aviso del Departamento de Defensa firmado el 23 de diciembre y con publicación programada para hoy, el Pentágono ha decidido retirar a CXMT, el mayor fabricante chino de DRAM, de su lista de «empresas militares chinas».",
@@ -426,7 +1051,7 @@
 "u": "https://es.euronews.com/video/2026/12/29/ultimas-noticias-29-diciembre-2026-manana",
 "i": "c3c8833dff",
 "im": -0.3,
-"ev": "c3c8833dff"
+"ev": "9a1d617d8e"
 },
 {
 "k": [
@@ -797,7 +1422,7 @@
 "r": "La administración de Trump inauguró el año con la captura de Maduro en Venezuela y lo cierra con el bombardeo a instalaciones militares y un astillero en La Habana, duplicando los ataques respecto a 2025 Estados Unidos ataca Cuba",
 "a": "Yuly Jara, Ainhoa Díez",
 "im": 1.0,
-"ev": "4c66c29d24",
+"ev": "161dffee26",
 "c": 1
 },
 {
@@ -1196,7 +1821,7 @@
 "r": "La protesta, convocada frente al Ministerio de Asuntos Exteriores por la Asamblea Antiimperialista de Madrid, ha mostrado su solidaridad con el pueblo cubano y ha exigido el levantamiento del embargo comercial contra Cuba y sanciones internacionales a Trump y EEUU Trump amenaza con una ofensiva “devastadora” si Cuba responde y abre la puerta a más ataques “si no cambia”",
 "a": "Guillermo Martínez",
 "im": 0.55,
-"ev": "4c66c29d24",
+"ev": "161dffee26",
 "c": 1
 },
 {
@@ -1401,7 +2026,7 @@
 "i": "ac2a9ce80d",
 "r": "Este vídeo de un bombardeo grabado desde una terraza no es del ataque de Estados Unidos a Cuba en diciembre de 2026, es de octubre de 2024. La búsqueda inversa de algunos fotogramas da como resultado publicaciones de ese momento en Maariv o TRT World y en redes sociales, donde identificaban el suceso como un ataque…",
 "im": 1.05,
-"ev": "4c66c29d24"
+"ev": "161dffee26"
 },
 {
 "k": [
@@ -1433,7 +2058,7 @@
 "u": "https://es.euronews.com/2026/12/28/ataque-eeuu-cuba-estrategia-trump-sin-invasion-analisis-rogelio-nunez-elcano",
 "i": "72514eef7b",
 "im": 0.25,
-"ev": "4c66c29d24"
+"ev": "161dffee26"
 },
 {
 "k": [
@@ -1507,7 +2132,7 @@
 "u": "https://es.euronews.com/video/2026/12/28/ultimas-noticias-28-diciembre-2026-tarde",
 "i": "6d7b4b4695",
 "im": -0.3,
-"ev": "c3c8833dff"
+"ev": "9a1d617d8e"
 },
 {
 "k": [
@@ -1830,10 +2455,10 @@
 ],
 "s": "eurn",
 "d": "2026-12-28T15:08Z",
-"t": "La disidencia cubana ve con buenos ojos \"el fin de un ciclo histórico\", pero sin \"derramamiento de sangre\"",
+"t": "La disidencia cubana reclama el fin del régimen sin sacrificar a la población civil",
 "u": "https://es.euronews.com/2026/12/28/disidencia-cubana-respalda-intervencion-eeuu-evitar-derramamiento-sangre",
 "i": "28ab411356",
-"im": 1.05
+"im": 0.6
 },
 {
 "k": [
@@ -2059,7 +2684,8 @@
 "t": "Yusif Eyvazov encarna a Calaf en la desafiante 'Turandot' de París",
 "u": "https://es.euronews.com/2026/12/28/yusif-eyvazov-encarna-a-calaf-en-la-desafiante-turandot-de-paris",
 "i": "5d6b0d4af3",
-"im": 0.6
+"im": 0.6,
+"ev": "5d6b0d4af3"
 },
 {
 "k": [
@@ -2087,6 +2713,19 @@
 "r": "",
 "a": "Lars Veldmeijer",
 "kn": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-28T14:00Z",
+"t": "Yusif Eyvazov encarna a Calaf en la exigente 'Turandot' de Robert Wilson en París",
+"u": "https://es.euronews.com/2026/12/28/yusif-eyvazov-encarna-a-calaf-en-la-exigente-turandot-de-robert-wilson-en-paris",
+"i": "19616afbe5",
+"im": 0.6,
+"ev": "5d6b0d4af3"
 },
 {
 "k": [
@@ -2455,7 +3094,7 @@
 "r": "Tras días de constantes rumores sobre una intervención armada y en medio de la asfixia económica impuesta por la Casa Blanca, el ejército estadounidense ha atacado Cuba, donde se han oído explosiones y se ha registrado al menos un herido Estados Unidos ataca Cuba",
 "a": "Icíar Gutiérrez, Diego Larrouy",
 "im": 0.55,
-"ev": "4c66c29d24",
+"ev": "161dffee26",
 "c": 1
 },
 {
@@ -2706,7 +3345,7 @@
 "u": "https://es.euronews.com/video/2026/12/28/ultimas-noticias-28-diciembre-2026-mediodia",
 "i": "c9b0a407e3",
 "im": -0.3,
-"ev": "c3c8833dff"
+"ev": "9a1d617d8e"
 },
 {
 "k": [
@@ -2814,7 +3453,7 @@
 "r": "Es cierto que China aún no está a la altura de SpaceX y mucho menos de todo Estados Unidos, pero su cadencia de lanzamientos demuestra que tiene claro que quiere hacerles la competencia. Así lo han asegurado varios medios de comunicación de Pakistán, un país aliado de China en temas espaciales. Según APP, hasta el 27…",
 "a": "Azucena Martín",
 "im": 0.8,
-"ev": "4c66c29d24"
+"ev": "161dffee26"
 },
 {
 "k": [
@@ -3197,7 +3836,7 @@
 "r": "Donad Trump amenazó en la noche del domingo a Cuba asegurando que contaba con un plan de fabricación de drones y misiles Trump amenaza con una ofensiva “devastadora” si Cuba responde al bombardeo ilegal y abre la puerta a más ataques “si no cambia”",
 "a": "elDiario.es",
 "im": 0.55,
-"ev": "4c66c29d24",
+"ev": "161dffee26",
 "c": 1
 },
 {
@@ -3213,7 +3852,8 @@
 "t": "Ataque de EE.UU. a Cuba: Trump confirma contactos con La Habana y Díaz-Canel dice que responderá \"con fuerza\"",
 "u": "https://es.euronews.com/2026/12/28/estados-unidos-ataca-instalaciones-militares-en-cuba-para-destruir-su-programa-de-drones-s",
 "i": "8cc1eb1870",
-"im": 1.05
+"im": 1.05,
+"ev": "887d197ffe"
 },
 {
 "k": [
@@ -3229,7 +3869,7 @@
 "u": "https://es.euronews.com/2026/12/28/trump-anuncia-el-bloqueo-de-los-envios-de-dinero-a-somalia-por-presuntos-vinculos-con-el-t",
 "i": "008d755006",
 "im": 0.6,
-"ev": "4c66c29d24"
+"ev": "161dffee26"
 },
 {
 "k": [
@@ -3495,7 +4135,7 @@
 "u": "https://es.euronews.com/video/2026/12/28/ultimas-noticias-28-diciembre-2026-manana",
 "i": "cddc3a04a4",
 "im": -0.3,
-"ev": "c3c8833dff"
+"ev": "9a1d617d8e"
 },
 {
 "k": [
@@ -3811,7 +4451,7 @@
 "u": "https://es.euronews.com/2026/12/27/un-caricom-dividido-pide-a-estados-unidos-abstenerse-de-invadir-cuba",
 "i": "2984e14bb3",
 "im": 0.6,
-"ev": "4c66c29d24"
+"ev": "161dffee26"
 },
 {
 "k": [
@@ -4310,7 +4950,7 @@
 "u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-tarde",
 "i": "251db0e21a",
 "im": -0.3,
-"ev": "c3c8833dff"
+"ev": "9a1d617d8e"
 },
 {
 "k": [
@@ -4808,7 +5448,7 @@
 "u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-mediodia",
 "i": "f3051dafbf",
 "im": -0.3,
-"ev": "c3c8833dff"
+"ev": "9a1d617d8e"
 },
 {
 "k": [
@@ -4931,7 +5571,7 @@
 "u": "https://es.euronews.com/2026/12/27/diaz-canel-asegura-que-cuba-no-se-rendira-ante-una-posible-agresion-militar-de-estados-uni",
 "i": "ff658226ee",
 "im": 0.6,
-"ev": "4c66c29d24"
+"ev": "161dffee26"
 },
 {
 "k": [
@@ -5151,7 +5791,7 @@
 "u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-manana",
 "i": "cc582fbf1d",
 "im": -0.3,
-"ev": "c3c8833dff"
+"ev": "9a1d617d8e"
 },
 {
 "k": [
@@ -5778,7 +6418,7 @@
 "u": "https://es.euronews.com/video/2026/12/26/ultimas-noticias-26-diciembre-2026-tarde",
 "i": "4ddfce332e",
 "im": -0.3,
-"ev": "c3c8833dff"
+"ev": "9a1d617d8e"
 },
 {
 "k": [
@@ -6231,7 +6871,7 @@
 "u": "https://es.euronews.com/video/2026/12/26/ultimas-noticias-26-diciembre-2026-mediodia",
 "i": "f685e7f116",
 "im": -0.3,
-"ev": "c3c8833dff"
+"ev": "9a1d617d8e"
 },
 {
 "k": [
@@ -6580,7 +7220,7 @@
 "u": "https://es.euronews.com/video/2026/12/26/ultimas-noticias-26-diciembre-2026-manana",
 "i": "6786130730",
 "im": -0.3,
-"ev": "c3c8833dff"
+"ev": "9a1d617d8e"
 },
 {
 "k": [
@@ -7200,7 +7840,7 @@
 "u": "https://es.euronews.com/video/2026/12/25/ultimas-noticias-25-diciembre-2026-tarde",
 "i": "56c475e902",
 "im": -0.3,
-"ev": "c3c8833dff"
+"ev": "9a1d617d8e"
 },
 {
 "k": [
@@ -7467,8 +8107,7 @@
 "t": "El Papa León XIV reza por Gaza, Sudán y Ucrania en su bendición navideña",
 "u": "https://es.euronews.com/2026/12/25/el-papa-leon-xiv-reza-por-gaza-sudan-y-ucrania-en-su-bendicion-navidena",
 "i": "e4c16d2013",
-"im": 0.15,
-"ev": "e4c16d2013"
+"im": 0.15
 },
 {
 "k": [
@@ -7589,8 +8228,7 @@
 "u": "https://www.3djuegos.com/juegos/nier-automata/noticias/yoko-taro-56-anos-creativo-desarrollo-nier-automata-solo-hice-que-queria-hacer-e-intente-esconderme-square-enix-todo-posible",
 "i": "0b3abcd643",
 "r": "La industria de los videojuegos tiene creativos de lo más extravagantes y podemos afirmar sin ninguna duda que Yoko Taro es uno de ellos. Además de presentarse públicamente con una máscara, el diseñador nipón ha dejado huella en el sector con historias impredecibles, duras y que no dudan en mezclar temáticas como la…",
-"a": "Brenda Giacconi",
-"im": 0.3
+"a": "Brenda Giacconi"
 },
 {
 "k": [
@@ -7603,8 +8241,7 @@
 "u": "https://www.xataka.com/magnet/alguien-ha-calculado-cuanto-se-esta-invirtiendo-este-ano-ladrillo-espana-se-ha-encontrado-record-16-300-millones",
 "i": "76ebbb15ba",
 "r": "Al repasar las inversiones inmobiliarias registradas en España entre enero y septiembre, la consultora CBRE se ha encontrado con una sorpresa: ese enorme flujo de activos supera ya los 16.300 millones de euros. No solo supone un 25% más que durante el mismo período de 2025, según los cálculos de la firma, también…",
-"a": "Carlos Prego",
-"im": 0.8
+"a": "Carlos Prego"
 },
 {
 "k": [
@@ -7630,8 +8267,7 @@
 "u": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
 "en": 1,
 "i": "9344e36eb5",
-"r": "On Christmas Day, we receive worrying confirmation of yet another violation of European airspace. This time, by a missile charged with explosives, very likely from Russia, flying over Finnish territory.",
-"im": 0.25
+"r": "On Christmas Day, we receive worrying confirmation of yet another violation of European airspace. This time, by a missile charged with explosives, very likely from Russia, flying over Finnish territory."
 },
 {
 "k": [
@@ -7644,8 +8280,7 @@
 "d": "2026-12-25T11:24Z",
 "t": "Una Navidad en las ruinas de doble terremoto en Venezuela: el silencio se corta con el llanto de las familias",
 "u": "https://es.euronews.com/2026/12/25/una-navidad-en-las-ruinas-de-doble-terremoto-en-venezuela-el-silencio-se-corta-con-el-llan",
-"i": "12bc89bd1a",
-"im": 0.15
+"i": "12bc89bd1a"
 },
 {
 "k": [
@@ -7662,8 +8297,6 @@
 "i": "949477eb6b",
 "r": "León XIV llama, durante su bendición Urbi et Orbi, a un \"despertar de las conciencias\" para trabajar “incansablemente por la paz” y construir un mundo desde “el poder del derecho, y no el derecho de la fuerza”",
 "a": "Jesús Bastante",
-"im": 0.1,
-"ev": "e4c16d2013",
 "c": 1
 },
 {
@@ -7680,8 +8313,7 @@
 "d": "2026-12-25T11:09Z",
 "t": "'Avengers: Doomsday' arrasa en taquilla y desata la furia por ser 'película para niños'",
 "u": "https://es.euronews.com/2026/12/25/avengers-doomsday-arrasa-en-taquilla-y-desata-furia-por-ser-pelicula-para-ninos",
-"i": "62b25a6fce",
-"im": 0.25
+"i": "62b25a6fce"
 },
 {
 "k": [
@@ -7694,8 +8326,7 @@
 "u": "https://www.3djuegos.com/juegos/roblox/noticias/mayores-agencias-estados-unidos-lleva-a-roblox-a-juicio-vez-juego-acusado-exponer-a-ninos-a-depredadores-sexuales",
 "i": "2e692c5759",
 "r": "La montaña de denuncias a Roblox no para de crecer y ahora se suma una más al montón. La Comisión Federal de Comercio (FTC por sus siglas en inglés) se ha aliado con los estados de Pensilvania y Utah para demandar a Roblox Corporation y a su director ejecutivo, David Brent Baszucki, por fracasar a la hora de…",
-"a": "Brenda Giacconi",
-"im": 0.3
+"a": "Brenda Giacconi"
 },
 {
 "k": [
@@ -7709,8 +8340,7 @@
 "u": "https://www.xataka.com/medicina-y-salud/oftalmologos-coinciden-lesiones-oculares-corcho-champan-poco-comunes-pueden-ser-devastadores-cuando-ocurren",
 "i": "f0e62ab379",
 "r": "La Navidad es una de las fechas del año en las que más botellas de champán abrimos. Esto implica el temido momento de quitar el corcho. Hay quien lo hace con miedo y muchísimo cuidado, pero también quien casi se lo toma a broma y deja que el tapón salga volando a toda velocidad. Generalmente no pasa nada. Sin embargo…",
-"a": "Azucena Martín",
-"im": 0.0
+"a": "Azucena Martín"
 },
 {
 "k": [
@@ -7721,9 +8351,7 @@
 "d": "2026-12-25T11:00Z",
 "t": "Últimas noticias | 25 diciembre 2026 - Mediodía",
 "u": "https://es.euronews.com/video/2026/12/25/ultimas-noticias-25-diciembre-2026-mediodia",
-"i": "58b479ff01",
-"im": -0.3,
-"ev": "c3c8833dff"
+"i": "58b479ff01"
 },
 {
 "k": [
@@ -7738,8 +8366,7 @@
 "d": "2026-12-25T11:00Z",
 "t": "Las viviendas de lujo subirán en 2027 en general en toda Europa salvo en lugares como Londres",
 "u": "https://es.euronews.com/2026/12/25/viviendas-de-lujo-en-europa-subiran-en-2027-salvo-en-londres",
-"i": "e74eee2a20",
-"im": 1.05
+"i": "e74eee2a20"
 },
 {
 "k": [
@@ -7755,7 +8382,6 @@
 "i": "865fc65848",
 "r": "El niño vestía un pijama, llevaba únicamente unos calcetines y no disponía de calzado. Tampoco conseguía comunicarse verbalmente, lo que hacía aún más difícil conocer su identidad y las circunstancias que le habían llevado a encontrarse solo",
 "a": "elDiarioand",
-"im": 0.1,
 "c": 1
 },
 {
@@ -7772,8 +8398,7 @@
 "u": "https://www.espinof.com/anime/llega-a-streaming-pelicula-mamarracha-one-piece-aventura-que-piratas-luffy-se-convierte-ladrones-buena-causa",
 "i": "c1aaf4689f",
 "r": "Después de casi 30 años en emisión, 'One Piece' no se ha quedado tan solo en la tele, también ha saltado a la gran pantalla en quince ocasiones. En 2027 el anime de piratas estrenará una nueva película con 'One Piece Film: God Valley', pero hasta que llegue a los cines el próximo verano tenemos tiempo para ir…",
-"a": "Mariló Delgado",
-"im": 0.3
+"a": "Mariló Delgado"
 },
 {
 "k": [
@@ -7788,8 +8413,7 @@
 "u": "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas",
 "i": "aea996dd62",
 "r": "Desde hace tiempo, los juristas que habitan el proceloso mundo de la IA lo venían avisando: el derecho es un área ideal para esta tecnología. Lo es la programación, lo son las matemáticas, que son disciplinas acotadas por reglas fijas. ¿Pero el derecho?",
-"a": "Pablo G. Bejerano",
-"im": 0.35
+"a": "Pablo G. Bejerano"
 },
 {
 "k": [
@@ -7806,7 +8430,6 @@
 "i": "b426fd48ac",
 "r": "La izquierda critica el uso que hace el rey del cuadro 'El abrazo' de Juan Genovés y lamenta que sea \"equidistante\" sobre quién genera la polarización El rey reclama “proteger los derechos básicos de los inmigrantes” en plena ofensiva de las derechas",
 "a": "elDiario.es",
-"im": -0.35,
 "c": 1
 },
 {
@@ -7820,8 +8443,7 @@
 "d": "2026-12-25T09:37Z",
 "t": "Leonardo DiCaprio publica una inusual declaración en redes en homenaje a Clint Eastwood",
 "u": "https://es.euronews.com/2026/12/25/leonardo-dicaprio-publica-rara-declaracion-en-redes-en-homenaje-a-clint-eastwood",
-"i": "7fcd576246",
-"im": 0.6
+"i": "7fcd576246"
 },
 {
 "k": [
@@ -7837,8 +8459,7 @@
 "u": "https://www.3djuegos.com/pc/noticias/ellos-tu-suscripcion-no-vale-mierda-game-pass-factura-5-000-millones-dolares-creadores-se-llevan-migajas",
 "i": "56241d135f",
 "r": "Imaginad que tenéis un videojuego entre manos y que mañana, antes de su estreno, Microsoft os ofreciese la posibilidad de recuperar todo el dinero invertido en su desarrollo antes siquiera de vender una sola copia. Seguramente muchos aceptaríais sin pensároslo dos veces. Sin embargo, ¿qué pasaría si ese mismo juego…",
-"a": "Alberto Lloria",
-"im": -0.05
+"a": "Alberto Lloria"
 },
 {
 "k": [
@@ -7849,8 +8470,7 @@
 "d": "2026-12-25T09:29Z",
 "t": "Una gran tormenta invernal complica los viajes navideños en EE.UU. y cancela cientos de vuelos",
 "u": "https://es.euronews.com/2026/12/25/una-gran-tormenta-invernal-complica-los-viajes-navidenos-en-eeuu-y-cancela-cientos-de-vuel",
-"i": "de874b0640",
-"im": -0.3
+"i": "de874b0640"
 },
 {
 "k": [
@@ -12623,23 +13243,6 @@
 },
 {
 "k": [
-"actualidad",
-"economia"
-],
-"g": [
-"Euro"
-],
-"s": "eld",
-"d": "2026-12-23T11:13Z",
-"t": "Tres euros de ahorro al mes para un extremeño y 28 millones para las eléctricas: PP y Vox aprueban los presupuestos para 2027",
-"u": "https://www.eldiario.es/extremadura/politica/tres-euros-ahorro-mes-extremeno-28-millones-electricas-pp-vox-aprueban-presupuestos-2027_1_13755151.html",
-"i": "df8ded90e4",
-"r": "Las segundas cuentas de María Guardiola en menos de un año destinan casi 6 de cada 10 euros de la rebaja fiscal (48,3 millones) a la ecotasa de Almaraz, e incluyen un recorte en el IRPF y deducciones para el alquiler y afectados por la polio y la talidomida Más estructura para desregular: Vox crea en Extremadura una Dirección General para 'adelgazar' la Junta",
-"a": "Santiago Manchado",
-"c": 1
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -12708,38 +13311,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [
-"España"
-],
-"s": "eld",
-"d": "2026-12-23T11:00Z",
-"t": "La Audiencia confirma que el caso Montoro se queda en Tarragona",
-"u": "https://www.eldiario.es/catalunya/audiencia-confirma-caso-montoro-queda-tarragona-rechaza-investigue-madrid_1_13735473.html",
-"i": "00d9edac6c",
-"r": "El tribunal rechaza los recursos del exministro y sus colaboradores en Hacienda y su despacho privado, que querían que el caso se investigara en Madrid",
-"a": "Oriol Solé Altimira",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-23T10:59Z",
-"t": "La corbata de Labordeta vuelve al Congreso con Marina Rodríguez, la primera diputada de Chunta",
-"u": "https://www.eldiario.es/aragon/politica/corbata-labordeta-vuelve-congreso-marina-rodriguez-primera-diputada-chunta_1_13755705.html",
-"i": "e20df8b552",
-"r": "La prenda, diseñada por Agustín Ibarrola, ya la llevaron Chesús Yuste en 2011 y Jorge Pueyo en 2023. El aragonesismo recupera la representación que perdió en enero “La política necesita más Labordetas”: 25 años del estreno del político aragonés en el Congreso",
-"a": "ElDiarioAragón",
-"c": 1
-},
-{
-"k": [
 "verificacion"
 ],
 "g": [
@@ -12751,22 +13322,6 @@
 "u": "https://maldita.es/malditobulo/20261223/mercados-navidenos-europa-desinformaciones/",
 "i": "c282747690",
 "r": "El incendio del árbol de Navidad que aparece en el vídeo difundido ni se grabó en Europa ni fue provocado por “inmigrantes ilegales musulmanes”. El incidente se produjo el 17 de diciembre de 2026 en la Facultad de Artes Visuales de la Universidad Autónoma de Nuevo León (UANL), en México, como reportaron diversas webs…"
-},
-{
-"k": [
-"economia"
-],
-"g": [
-"Vivienda"
-],
-"s": "eld",
-"d": "2026-12-23T10:42Z",
-"t": "La huelga del 11N por la vivienda alcanzó la mitad de seguimiento que los grandes paros de 2012",
-"u": "https://www.eldiario.es/economia/huelga-11n-vivienda-alcanzo-mitad-seguimiento-grandes-paros-2012_1_13755206.html",
-"i": "6a113b568a",
-"r": "Los sindicatos destacan que las cifras oficiales, aún provisionales, se acercan al paro del 14N de 2012 en términos absolutos, pese a ser un paro \"atípico\" España vive una huelga general inédita por el derecho a la vivienda y los sueldos dignos",
-"a": "Laura Olías",
-"c": 1
 },
 {
 "k": [
@@ -12881,22 +13436,6 @@
 "k": [
 "actualidad"
 ],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-23T10:24Z",
-"t": "La Audiencia Nacional absuelve a Ignacio González por las mordidas en el caso del campo de golf del Canal de Isabel II",
-"u": "https://www.eldiario.es/politica/audiencia-nacional-absuelve-ignacio-gonzalez-mordidas-caso-canal-isabel-ii_1_13755561.html",
-"i": "d864435d43",
-"r": "El tribunal afea a la Fiscalía Anticorrupción que no haya dirigido su investigación a demostrar que el ex presidente de la Comunidad de Madrid y el gerente de la empresa pública de aguas, absuelto también al igual que el hermano y el cuñado de González, cobraran mordidas por la adjudicación de las obras",
-"a": "Elena Herrera, Pedro Águeda",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
 "g": [],
 "s": "xat",
 "d": "2026-12-23T10:20Z",
@@ -12905,22 +13444,6 @@
 "i": "479007b427",
 "r": "En Navidad, las casas se llenan de ruido y reuniones familiares, un cambio de rutina ante el que no es raro que los gatos busquen alejarse. Si bien nuestra intención al sacarlos para que saluden suele ser buena, conviene que tengamos en cuenta también su bienestar y les demos un espacio tranquilo donde puedan…",
 "a": "Marcos Yasif"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-23T10:19Z",
-"t": "El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox",
-"u": "https://www.eldiario.es/politica/congreso-elige-cayetana-alvarez-toledo-presidenta_1_13755332.html",
-"i": "30dd3c424b",
-"r": "El PP cede a Vox la Vicepresidencia Primera, que ostentará Pepa Millán, y ambos partidos controlarán la Mesa de la Cámara Baja con cinco de los nueve sillones. El PSOE se queda con tres y ERC vuelve 90 años después al órgano de gobierno con un representante El PP presiona para un Gobierno de coalición que Vox ve “al 50%”",
-"a": "Aitor Riveiro, Daniel Ríos",
-"c": 1
 },
 {
 "k": [
@@ -13028,39 +13551,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [
-"España"
-],
-"s": "eld",
-"d": "2026-12-23T09:59Z",
-"t": "Rescatados los cuerpos de las tres víctimas del helicóptero accidentado en el Port de la Bonaigua (Lleida)",
-"u": "https://www.eldiario.es/catalunya/estrella-helicoptero-control-aludes-tres-personas-port-bonaigua-lleida_1_13755471.html",
-"i": "beb702b08f",
-"r": "El accidente, para el que se han activado tres medios aéreos y siete dotaciones de bomberos, ha provocado un pequeño desprendimiento en la ladera de la montaña",
-"a": "elDiario.es Catalunya",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política",
-"Europa"
-],
-"s": "eld",
-"d": "2026-12-23T09:56Z",
-"t": "La Fiscalía Europea pide que un juez del Supremo supervise la investigación contra un diputado de Vox en el caso Buxadé",
-"u": "https://www.eldiario.es/politica/fiscalia-europea-pide-supremo-designe-juez-garantias-investigar-diputado-vox-caso-buxade_1_13755365.html",
-"i": "dda1437778",
-"r": "Esta es la primera vez que la Fiscalía Europea se dirige al Alto Tribunal que tendrá que designar a un magistrado que supervise las decisiones del Ministerio Público relativas al volcado de información del diputado por Cádiz Alfonso Carreto La Fiscalía Europea busca documentación en la sede de Vox por el caso de los asistentes de Buxadé",
-"a": "Javier Lillo, Alberto Pozas",
-"c": 1
-},
-{
-"k": [
 "verificacion"
 ],
 "g": [],
@@ -13093,22 +13583,6 @@
 "u": "https://ec.europa.eu/commission/presscorner/detail/es/ip_26_2920",
 "i": "ef8faa0744",
 "r": "La Comisión Europea ha desembolsado hoy más de 38 000 millones de euros a Bulgaria, Croacia, Grecia, Hungría, los Países Bajos y Polonia para apoyar inversiones y reformas clave incluidas en sus planes nacionales de recuperación y resiliencia."
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-23T09:46Z",
-"t": "La Unión Progresista de Fiscales recauda donaciones para pagar las costas impuestas por el Supremo al ex fiscal general",
-"u": "https://www.eldiario.es/politica/union-progresista-fiscales-recauda-donaciones-pagar-costas-supremo-ex-fiscal-general_1_13755342.html",
-"i": "fdd89fe6fe",
-"r": "La asociación insiste en \"la injusticia\" de la condena a Álvaro García Ortiz y defiende el indulto del Gobierno, pero advierte \"de las preocupantes consecuencias\" del fallo del Supremo \"sobre el ejercicio de las responsabilidades públicas\" El Poder Judicial pide condecorar a dos jueces clave en la causa del ex fiscal general con el rechazo de los progresistas",
-"a": "Iñigo Aduriz",
-"c": 1
 },
 {
 "k": [
@@ -16344,17 +16818,6 @@
 },
 {
 "k": [
-"historia"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-21T11:28Z",
-"t": "Sigourney Weaver se convierte en ciudadana británica poco antes de Navidad",
-"u": "https://es.euronews.com/2026/12/21/sigourney-weaver-se-convierte-en-ciudadana-britanica-antes-de-navidad",
-"i": "2e23db7108"
-},
-{
-"k": [
 "salud",
 "ciencia"
 ],
@@ -16457,17 +16920,6 @@
 },
 {
 "k": [
-"historia"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-21T10:27Z",
-"t": "China cancela el estreno de 'Dune: Parte 3' por las alusiones al Dalái Lama",
-"u": "https://es.euronews.com/2026/12/21/china-cancela-el-estreno-de-dune-part-three-tras-alusiones-de-su-figurinista-al-dalai-lama",
-"i": "1b98673096"
-},
-{
-"k": [
 "salud",
 "ciencia"
 ],
@@ -16536,17 +16988,6 @@
 "t": "Advertencias de la CNMV de entidades no registradas",
 "u": "https://www.cnmv.es/Portal/AlDia/NotasPrensa.aspx?tipo=5#20261221103000",
 "i": "049f296bbc"
-},
-{
-"k": [
-"historia"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-21T09:26Z",
-"t": "Muere a los 86 años el actor Lance Henriksen, rostro de 'Aliens' y 'Millennium'",
-"u": "https://es.euronews.com/2026/12/21/muere-a-los-86-anos-el-actor-lance-henriksen-rostro-de-aliens-y-millennium",
-"i": "691a7a5cca"
 },
 {
 "k": [
@@ -18612,17 +19053,6 @@
 },
 {
 "k": [
-"sociedad"
-],
-"g": [],
-"s": "pj",
-"d": "2026-12-14T11:45Z",
-"t": "Condenada a prisión por estafar 8.000 euros a una amiga tras hacerse pasar por empleada de banca en Nules",
-"u": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/Condenada-a-prision-por-estafar-8-000-euros-a-una-amiga-tras-hacerse-pasar-por-empleada-de-banca-en-Nules",
-"i": "ef64ee1a62"
-},
-{
-"k": [
 "ciencia"
 ],
 "g": [
@@ -18686,28 +19116,6 @@
 "r": "Emplearon datos de 78 113 participantes del biobanco del Reino Unido con el fin de reconstruir una imagen animada del movimiento cardíaco. Después, lo analizaron con IA e identificaron 39 regiones genéticas asociadas a la forma de los latidos.",
 "a": "SINC",
 "c": 1
-},
-{
-"k": [
-"sociedad"
-],
-"g": [],
-"s": "pj",
-"d": "2026-12-14T11:00Z",
-"t": "La Audiencia de Zaragoza confirma la condena a una pareja por agresiones mutuas en su domicilio",
-"u": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Aragon/Oficina-de-Comunicacion/Notas-de-prensa/La-Audiencia-de-Zaragoza-confirma-la-condena-a-una-pareja-por-agresiones-mutuas-en-su-domicilio",
-"i": "1d8ef9b18c"
-},
-{
-"k": [
-"sociedad"
-],
-"g": [],
-"s": "pj",
-"d": "2026-12-14T10:00Z",
-"t": "La Audiencia de Madrid condena a una aseguradora a abonar los intereses de demora a un motorista por el retraso en la indemnización tras el accidente",
-"u": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Madrid/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-de-Madrid-condena-a-una-aseguradora-a-abonar-los-intereses-de-demora-a-un-motorista-por-el-retraso-en-la-indemnizacion-tras-el-accidente",
-"i": "f285cc9992"
 },
 {
 "k": [
