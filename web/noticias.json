@@ -1,6 +1,427 @@
 {
-"fecha": "2026-12-30T11:53Z",
+"fecha": "2026-12-30T15:03Z",
 "noticias": [
+{
+"k": [
+"tecnologia"
+],
+"g": [],
+"s": "iee",
+"d": "2026-12-30T15:00Z",
+"t": "11 Engineering Milestones to Expect in 2027",
+"u": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+"en": 1,
+"i": "1d9594aaa2",
+"a": "Gwendolyn Rak",
+"im": 0.2
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2026-12-30T14:44Z",
+"t": "Cómo opera Gaesa, el conglomerado que todo lo controla en Cuba y que está en el punto de mira de EE.UU.",
+"u": "https://es.euronews.com/2026/12/30/como-opera-gaesa-el-conglomerado-que-todo-lo-controla-en-cuba",
+"i": "1f8fc34de8",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-30T14:40Z",
+"t": "La Justicia confirma 65 días de suspensión para Samuel Vázquez, el policía portavoz de Vox que rozó un escaño el 29N",
+"u": "https://www.eldiario.es/politica/justicia-confirma-65-dias-suspension-samuel-vazquez-policia-portavoz-vox-rozo-escano-29n_1_13765582.html",
+"i": "660a225eaa",
+"r": "El Tribunal Superior de Madrid considera que incurrió en dos faltas disciplinarias cuando en 2022 compareció en la Asamblea de Madrid a petición de la extrema derecha: por sus expresiones \"ofensivas y humillantes\" hacia un comisario y por no pedir permiso a sus superiores para ir Archivo - Vox lleva a la Eurocámara a un policía nacional que ataca al feminismo y vincula inmigración y violencia",
+"a": "Alberto Pozas",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-30T14:39Z",
+"t": "Stellantis vende su 49% en empresa de baterías en EE.UU a Samsung SDI por 760 M€",
+"u": "https://es.euronews.com/2026/12/30/stellantis-vende-su-49-en-empresa-de-baterias-en-eeuu-a-samsung-sdi-por-760-m",
+"i": "cd2a663561",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-30T14:30Z",
+"t": "Ralph Fiennes nos regaló una de las mejores interpretaciones de su carrera en este dramón con Juliette Binoche. Arrasó en los Óscar y está en Netflix",
+"u": "https://www.espinof.com/actores-y-actrices/ralph-fiennes-nos-regalo-mejores-interpretaciones-su-carrera-este-dramon-juliette-binoche-arraso-oscar-esta-netflix",
+"i": "177e4d4521",
+"r": "'El paciente inglés' es una de esas películas que merece la pena recuperar, especialmente si queremos recordar por qué Ralph Fiennes es uno de los actores más extraordinarios de su generación. El drama romántico dirigido por Anthony Minghella en 1996 le permitió construir una interpretación llena de matices, contenida…",
+"a": "Belén Prieto",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2026-12-30T14:21Z",
+"t": "El Papa León XIV pide diálogo urgente entre EE.UU. y Cuba y respetar la soberanía cubana",
+"u": "https://es.euronews.com/2026/12/30/el-papa-leon-xiv-pide-dialogo-urgente-entre-eeuu-y-cuba-y-respetar-la-soberania-cubana",
+"i": "d8801482a3",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-30T14:18Z",
+"t": "La UE eleva a 1.850 millones de euros la financiación para atraer talento científico",
+"u": "https://es.euronews.com/2026/12/30/la-ue-eleva-a-1850-millones-de-euros-la-financiacion-para-atraer-talento-cientifico",
+"i": "985593e8f1",
+"im": 1.05
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-30T14:08Z",
+"t": "Odile Rodríguez de la Fuente difunde mensajes contra el \"revanchismo ideológico\" en el Centro del Lobo que lleva el nombre de su padre",
+"u": "https://www.eldiario.es/castilla-y-leon/politica/odile-rodriguez-fuente-difunde-mensajes-revanchismo-ideologico-centro-lobo-lleva-nombre-padre_1_13766684.html",
+"i": "1da3cc5588",
+"r": "La bióloga, hija de Félix Rodríguez de la Fuente, también ha compartido una convocatoria de concentración ante el centro el próximo 2 de enero PP y Vox usarán contratos de emergencia a dedo reservados para catástrofes en Castilla y León tras anular la gestión ambiental",
+"a": "Laura Cornejo",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-30T14:04Z",
+"t": "Moscú se vuelca en una fiesta millonaria de Año Nuevo en su quinto año de guerra contra Ucrania",
+"u": "https://es.euronews.com/2026/12/30/moscu-se-vuelca-en-una-fiesta-millonaria-de-ano-nuevo-en-su-quinto-ano-de-guerra-contra-uc",
+"i": "29d03f6cde",
+"im": 1.05
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Anime"
+],
+"s": "3dj",
+"d": "2026-12-30T14:00Z",
+"t": "El nuevo videojuego de Guardianes de la Noche con más de 100.000 jugadores a la espera. Nos permitirá elegir entre ser cazadores o demonios",
+"u": "https://www.3djuegos.com/manga-anime/noticias/nuevo-videojuego-guardianes-noche-100-000-jugadores-a-espera-nos-permitira-elegir-ser-cazadores-demonios",
+"i": "56defed701",
+"r": "Mientras esperamos novedades de Guardianes de la Noche: La Fortaleza Infinita 2, 2027 tiene un proyecto confirmado para la marca y ese no es otro que un nuevo videojuego que ya tiene 100.000 jugadores a la espera. Se trata de Demon Slayer Mobile: Kengeki, una propuesta para dispositivos móviles que nos permitirá…",
+"a": "Raquel Cervantes",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-30T14:00Z",
+"t": "Este país busca afianzarse como enclave estratégico del transporte entre Europa y China",
+"u": "https://es.euronews.com/2026/12/30/este-pais-busca-afianzarse-como-enclave-estrategico-del-transporte-entre-europa-y-china",
+"i": "4b6ea7497a",
+"im": 0.6
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [],
+"s": "iee",
+"d": "2026-12-30T13:51Z",
+"t": "Top Tech 2027",
+"u": "https://spectrum.ieee.org/top-tech-january-2027",
+"en": 1,
+"i": "a9e28ae8d6",
+"a": "IEEE Spectrum",
+"im": 0.2
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-30T13:46Z",
+"t": "Kit Harington (40 años), actor: \"Tardé unos cinco años en superar Juego de tronos\"",
+"u": "https://www.espinof.com/actores-y-actrices/kit-harington-40-anos-actor-tarde-unos-cinco-anos-superar-juego-tronos",
+"i": "8f32d7ff34",
+"r": "Kit Harington ha pasado buena parte de su vida adulta asociado a un único personaje: Jon Nieve, el héroe de 'Juego de tronos' ('Game of Thrones') que lo convirtió en una estrella internacional y lo situó entre los rostros más reconocibles de la televisión. Sin embargo, después de años intentando desprenderse de esa…",
+"a": "Belén Prieto",
+"im": -0.05
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-30T13:37Z",
+"t": "Varios países europeos preparan restricciones en redes para menores en 2027",
+"u": "https://es.euronews.com/2026/12/30/varios-paises-europeos-preparan-restricciones-en-redes-para-menores-en-2027",
+"i": "014071edaf",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "eurn",
+"d": "2026-12-30T13:31Z",
+"t": "El cardenal español López Romero dimite como arzobispo de Rabat tras las denuncias de agresiones sexuales",
+"u": "https://es.euronews.com/2026/12/30/dimite-el-cardenal-espanol-cristobal-lopez-romero-acusado-de-agresiones-sexuales",
+"i": "c5f78d6b8b",
+"im": 0.6
+},
+{
+"k": [
+"tecnologia",
+"actualidad"
+],
+"g": [
+"Energía",
+"España"
+],
+"s": "xat",
+"d": "2026-12-30T13:30Z",
+"t": "España ya compite con China y Alemania: es el cuarto mayor exportador de aerogeneradores del mundo",
+"u": "https://www.xataka.com/energia/espana-compite-china-alemania-cuarto-mayor-exportador-aerogeneradores-mundo",
+"i": "49b6a1393c",
+"r": "Nuestro país se ha convertido en una potencia industrial capaz de fabricar y exportar tecnología puntera al resto del mundo. Tanto es así que hemos acabado siendo el cuarto proveedor global de aerogeneradores, solo superados por China, Alemania y Dinamarca.",
+"a": "Alexandra Ramírez",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-30T13:26Z",
+"t": "Rueda asegura en su mensaje de fin de año que el futuro gobierno apoyado por PP y Vox abre un tiempo de ilusión",
+"u": "https://www.eldiario.es/galicia/rueda-asegura-mensaje-ano-futuro-gobierno-apoyado-pp-vox-abre-tiempo-ilusion_1_13766202.html",
+"i": "0751f8b64b",
+"r": "El presidente gallego anima a aumentar los visitantes que llegan a Santiago de Compostela con motivo del año santo: \"Estamos aún lejos de llegar a nuestro techo\" La Xunta no pondrá objeciones a la eliminación del gallego en el Congreso",
+"a": "Beatriz Muñoz",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-30T13:20Z",
+"t": "Condenado a prisión por humillar al portero de su edificio de Benicàssim (Castellón) por su condición de extranjero",
+"u": "https://www.eldiario.es/comunitat-valenciana/condenado-prision-humillar-portero-edificio-benicassim-castellon-condicion-extranjero_1_13766702.html",
+"i": "46c4908661",
+"r": "La sentencia dictada por la Audiencia Provincial de Castellón obliga al penado a indemnizar a la víctima con 3.000 euros por los daños morales ocasionados",
+"a": "elDiariocv",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-30T13:08Z",
+"t": "Sindicatos denuncian siete despidos de Sargadelos en Cervo y urgen a administraciones a actuar: \"No se puede permitir\"",
+"u": "https://www.eldiario.es/galicia/sindicatos-denuncian-siete-despidos-sargadelos-cervo-urgen-administraciones-actuar-no-permitir_1_13766633.html",
+"i": "6869b7cf1f",
+"r": "La CIG explica que estos siete despidos se produjeron en Nochebuena y reclama una reunión a las administraciones ante lo que tilda de \"incomprensible y aberrante situación\" Sargadelos, la cerámica con la que Díaz Pardo y Seoane contribuyeron a rescatar la historia negada de Galicia",
+"a": "elDiario.es Galicia",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2026-12-30T13:03Z",
+"t": "Más de 60 cuentas de Polymarket apostaron por el ataque a Cuba horas antes de la ofensiva",
+"u": "https://es.euronews.com/2026/12/30/mas-de-60-cuentas-de-polymarket-apostaron-por-el-ataque-a-cuba-horas-antes-de-la-ofensiva",
+"i": "e4c710c284",
+"im": 1.05
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-30T13:03Z",
+"t": "El presidente de Murcia califica de \"oportunidad histórica\" la futura legislatura del PP en el Gobierno central",
+"u": "https://www.eldiario.es/murcia/politica/presidente-murcia-califica-oportunidad-historica-futura-legislatura-pp-gobierno-central_1_13766433.html",
+"i": "9f5b03693d",
+"r": "Engalanado con una corbata azul y con las banderas de España y de la Región de Murcia de fondo, López Miras ha prometido que su defensa de \"los intereses de la Región de Murcia no va a cambiar, gobierne quien gobierne\" PP y Vox rebajan las sanciones por contaminar el Mar Menor",
+"a": "Elisa M. Almagro",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-30T13:00Z",
+"t": "La película de ciencia ficción que enfrentó a Brad Pitt con su director. Fue un fracaso de taquilla y Quentin Tarantino le hizo una crítica tan demoledora como certera",
+"u": "https://www.espinof.com/actores-y-actrices/pelicula-ciencia-ficcion-que-enfrento-a-brad-pitt-su-director-fue-fracaso-taquilla-quentin-tarantino-le-hizo-critica-demoledora-como-certera",
+"i": "d1b06ab971",
+"r": "El proceso de hacer una película no es precisamente sencillo, ya sea por las dificultades para sacar el proyecto adelante o por las intromisiones que se hacen a lo largo de su producción, pudiendo afectar de forma esencial a la visión que tenían inicialmente sus responsables creativos. Un buen ejemplo de esto lo…",
+"a": "Mikel Zorrilla",
+"im": 0.3,
+"ev": "d1b06ab971"
+},
+{
+"k": [
+"espacio",
+"tecnologia"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-30T13:00Z",
+"t": "La NASA ha tenido que salir al espacio tres veces en plena Navidad para arreglar la refrigeración de la EEI. Por suerte, todo se ha solucionado por completo",
+"u": "https://www.xataka.com/espacio/nasa-ha-tenido-que-salir-al-espacio-tres-veces-plena-navidad-para-arreglar-refrigeracion-eei-suerte-todo-se-ha-solucionado-completo",
+"i": "536d0b016e",
+"r": "Ya lo avisábamos. La NASA necesitaría poner a dos astronautas de la Estación Espacial Internacional (EEI) a trabajar en el exterior en plena Navidad si querían arreglar el problema en el sistema de refrigeración que les había obligado a apagar varios de sus aparatos. Necesitarían al menos dos caminatas espaciales para…",
+"a": "Azucena Martín",
+"im": -0.55
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-30T12:19Z",
+"t": "El Supremo archiva la querella de un abogado contra los jueces que descartaron imputar a Mazón por la dana",
+"u": "https://www.eldiario.es/comunitat-valenciana/supremo-archiva-querella-abogado-jueces-descartaron-imputar-mazon-dana_1_13766381.html",
+"i": "2ce0e38acc",
+"r": "El auto recuerda que la resolución de los magistrados del Tribunal Superior de Justicia de la Comunitat Valenciana estaba \"fundada con arreglo a derecho\" y avala la actuación del fiscal Hemeroteca - El TSJ valenciano confirma su decisión de no investigar a Mazón por la dana",
+"a": "Lucas Marco",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad",
+"historia"
+],
+"g": [
+"Política"
+],
+"s": "eurn",
+"d": "2026-12-30T12:16Z",
+"t": "Getty Images selecciona las fotos de famosos que han definido 2026",
+"u": "https://es.euronews.com/2026/12/30/getty-images-selecciona-las-fotos-de-famosos-que-han-definido-2026",
+"i": "9246ce608f",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-30T12:00Z",
+"t": "Meses después de su éxito en taquilla, ‘Primetime’ se ha estrenado por sorpresa en Prime Video. Y es un thriller tan impresionante como prometía",
+"u": "https://www.espinof.com/criticas/meses-despues-su-exito-taquilla-primetime-se-ha-estrenado-sorpresa-prime-video-thriller-impresionante-como-prometia",
+"i": "ab71dd852e",
+"r": "Las redes sociales han desatado un afán por colocarse como protagonista de todo lo que le sucede a una persona, y también ha incentivado reacciones furibundas en aquello que se ha denominado (falsamente) como “cultura de la cancelación” para sacar beneficio del tiempo invertido. Pero no nos engañemos, la sensación de…",
+"a": "Pedro Gallego",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-30T12:00Z",
+"t": "Unos científicos querían entender el ronroneo de los gatos, así que lo han convertido en matemáticas",
+"u": "https://www.xataka.com/magnet/unos-cientificos-querian-entender-ronroneo-gatos-asi-que-han-convertido-matematicas",
+"i": "fcb7ed95eb",
+"r": "El ronroneo de los gatos es un sonido tan relajante como enigmático. Normalmente, los felinos lo emiten como respuesta a un estímulo agradable, como una caricia, o incómodo, como algo que les genera dolor, pero cuando este termina tarda un poco en desaparecer. A veces esto es bueno para todos. Los humanos que lo…",
+"a": "Azucena Martín",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2026-12-30T11:53Z",
+"t": "Detenciones y amenazas en Cuba: varias ONG denuncian una escalada de la represión tras el ataque de EE.UU.",
+"u": "https://es.euronews.com/2026/12/30/cuba-intensifica-la-vigilancia-y-las-detenciones-de-opositores-tras-el-ataque-de-eeuu",
+"i": "3b1b4b9ec7",
+"im": 1.05,
+"ev": "3b1b4b9ec7"
+},
 {
 "k": [
 "videojuegos"
@@ -72,7 +493,7 @@
 "g": [],
 "s": "eurn",
 "d": "2026-12-30T11:33Z",
-"t": "Gucci en la tormenta: Bellettini se disculpa, De Meo llama \"vacas para ordeñar\" a clientes",
+"t": "Escándalo en Gucci: un vídeo filtrado muestra a su consejera delegada admitiendo haber \"engañado\" a clientes",
 "u": "https://es.euronews.com/2026/12/30/gucci-en-la-tormenta-bellettini-se-disculpa-de-meo-llama-vacas-para-ordenar-a-clientes",
 "i": "3159fdf3df",
 "im": 0.6
@@ -86,10 +507,10 @@
 ],
 "s": "eurn",
 "d": "2026-12-30T11:32Z",
-"t": "Presentan el Microverdi, SUV eléctrico suizo para jóvenes de 14 años en algunos países europeos",
+"t": "Así es el mini SUV eléctrico que los adolescentes podrán conducir desde los 14 años en algunos países europeos",
 "u": "https://es.euronews.com/2026/12/30/presentan-el-microverdi-suv-electrico-suizo-para-jovenes-de-14-anos-en-algunos-paises-euro",
 "i": "5e4dc4f965",
-"im": 0.6
+"im": -0.3
 },
 {
 "k": [
@@ -216,7 +637,7 @@
 "t": "La Fiscalía pide cuatro años de prisión para el empresario José Elías por construir su casa en un espacio protegido",
 "u": "https://www.eldiario.es/catalunya/fiscalia-pide-cuatro-anos-prision-empresario-jose-elias-construir-casa-espacio-protegido_1_13766004.html",
 "i": "f7329680b3",
-"r": "El propietario de Audax Renovables y La Sirena edificó su mansión de 2.782 metros cuadrados sin disponer de licencia municipal. El ministerio público pide demoler la residencia y restituir los terrenos en caso de condena José Elías, el influencer de la lista Forbes que va al límite y reparte eslóganes para emprendedores",
+"r": "Según la Fiscalía, el propietario de Audax Renovables y La Sirena edificó su mansión de 2.782 metros cuadrados sin disponer de licencia municipal. El ministerio público pide demoler la residencia y restituir los terrenos en caso de condena José Elías, el influencer de la lista Forbes que va al límite y reparte eslóganes para emprendedores",
 "a": "elDiario.es Catalunya",
 "im": 0.1,
 "c": 1
@@ -394,8 +815,8 @@
 ],
 "g": [],
 "s": "xat",
-"d": "2026-12-30T10:06Z",
-"t": "Si la pregunta es si los trabajadores que fuman en horario laboral deben devolver ese tiempo, la ley es clara: “Tienes que recuperarlo”",
+"d": "2026-12-30T10:05Z",
+"t": "La justicia lo confirma: las pausas para fumar o tomar café hay que descontarlas de la jornada laboral",
 "u": "https://www.xataka.com/magnet/pregunta-trabajadores-que-fuman-horario-laboral-deben-devolver-ese-tiempo-ley-clara-tienes-que-recuperarlo",
 "i": "0a79231f13",
 "r": "En España fumamos cada vez menos. Los últimos cálculos oficiales muestran que su consumo diario ha descendido al 15,4% de la población mayor de 15 años, casi la mitad que a comienzos de los años 90 y el valor más bajo desde que se estudia el fenómeno. Con todo, en las fábricas, oficinas y tiendas de España sigue…",
@@ -445,7 +866,7 @@
 "t": "Sánchez visita la tumba de Azaña en Francia a pocos días de abandonar la Moncloa",
 "u": "https://www.eldiario.es/politica/sanchez-visita-tumba-azana-francia-dias-abandonar-moncloa_1_13765876.html",
 "i": "d93159bbd5",
-"r": "Según ha adelatando el diario francés La Dèpeche y ha confirmado este periódico, se trata de una \"visita privada\" dentro de un acto organizado por el ministerio de Memoria Democrática al que Sánchez ha decidido incorporarse Los grupos minoritarios estallan contra el hachazo económico de PP y Vox: “La motosierra nunca es para ellos”",
+"r": "Según ha adelantado el diario francés La Dèpeche y ha confirmado este periódico, se trata de una \"visita privada\" dentro de un acto organizado por el ministerio de Memoria Democrática al que Sánchez ha decidido incorporarse Los grupos minoritarios estallan contra el hachazo económico de PP y Vox: “La motosierra nunca es para ellos”",
 "a": "José Enrique Monrosi",
 "im": 0.55,
 "c": 1
@@ -638,7 +1059,7 @@
 ],
 "s": "xat",
 "d": "2026-12-30T09:00Z",
-"t": "La DGT lleva más de una semana en jaque. El presunto responsable es un joven de 21 años con una herramienta de IA",
+"t": "Alguien entró sin permiso en la DGT y hubo coches que se quedaron salir del concesionario. El rastro ha llevado hasta Barcelona",
 "u": "https://www.xataka.com/seguridad/dgt-lleva-semana-jaque-presunto-responsable-joven-21-anos-herramienta-ia",
 "i": "82a0ed217b",
 "r": "Matricular un coche nuevo está siendo una pesadilla en España: tras el ciberataque sufrido por la DGT, las matriculaciones han estado paralizadas. Por lo tanto, los coches que se vendían no podían circular porque el trámite que los hace aptos no estaba disponible. Y sin que aún sepamos qué se llevaron concretamente…",
@@ -934,7 +1355,7 @@
 "g": [],
 "s": "xat",
 "d": "2026-12-30T07:58Z",
-"t": "Hacienda vuelve a sufrir una brecha de seguridad. Esta vez también han tenido acceso a domicilios y fechas de nacimiento",
+"t": "Los atacantes se hicieron pasar por gestores para entrar en Hacienda. Ahora podrían hacerse pasar por Hacienda para llegar a ti",
 "u": "https://www.xataka.com/seguridad/hacienda-vuelve-a-sufrir-brecha-seguridad-esta-vez-tambien-han-tenido-acceso-a-domicilios-fechas-nacimiento",
 "i": "9ff053ce3c",
 "r": "Con el fin de año tan movido que estamos teniendo, la Administración está más intranquila que nunca. Porque, si hace poco la Agencia Tributaria confirmaba un ciberataque, ahora ha comunicado otro todavía peor. Los atacantes lograron acceder a datos más sensibles. Entre ellos, la fecha de nacimiento de los…",
@@ -1663,7 +2084,7 @@
 "r": "El ataque estadounidense golpea a un régimen de partido único con cada vez menos recursos. Su debilidad no garantiza una transición democrática y las autoridades tienen un nuevo pretexto para acentuar la represión.",
 "a": "David Alvarado, Associate professor, Universidade de Vigo",
 "im": 0.6,
-"ev": "d8877c5961"
+"ev": "3b1b4b9ec7"
 },
 {
 "k": [
@@ -1790,7 +2211,7 @@
 "r": "El presidente de EEUU, que mintió sobre la amenaza inminente de Irán y el supuesto cártel de los Soles en Venezuela, y que miente cada día sobre los peligros de la migración y los supuestos fraudes electorales, ha lanzado un ataque contra Cuba sin fundamentos Trump lanza contra Cuba un nuevo ataque ilegal en su huida hacia adelante",
 "a": "Andrés Gil",
 "im": 0.55,
-"ev": "d8877c5961",
+"ev": "3b1b4b9ec7",
 "c": 1
 },
 {
@@ -1999,7 +2420,7 @@
 "u": "https://es.euronews.com/2026/12/29/cuba-detiene-al-menos-a-7-opositores-tras-el-bombardeo-estadounidense",
 "i": "36a7ed95f0",
 "im": 0.6,
-"ev": "d8877c5961"
+"ev": "3b1b4b9ec7"
 },
 {
 "k": [
@@ -2092,7 +2513,7 @@
 ],
 "s": "esp",
 "d": "2026-12-29T20:00Z",
-"t": "Elegimos los 25 mejores planos del año. Las imágenes más memorables de las películas que han marcado 2026",
+"t": "Los 25 mejores planos del cine de 2026. Las imágenes más memorables de las películas que han marcado este año",
 "u": "https://www.espinof.com/listas/mejores-planos-2026",
 "i": "7e6dd2a36a",
 "r": "Un año más, 2026 nos ha dejado momentos de cine de lo más memorables. Y conforme se incrementa la fetichización del “One Perfect Shot” desde las redes sociales, más se intenta dejar el plano singular que impacte y no el acto de intentar condensar ideas profundas desde la combinación de imagen en movimiento y sonido.",
@@ -2291,7 +2712,7 @@
 ],
 "s": "esp",
 "d": "2026-12-29T18:30Z",
-"t": "El último thriller de acción de Jason Statham, la nueva película de un maestro de la ciencia ficción y más. 7 estrenos imprescindibles de cine en casa de diciembre de 2026",
+"t": "Los 7 estrenos imprescindibles de cine en casa de diciembre de 2026. De una de las secuelas más entretenidas de todos los tiempos a la nueva película de acción de Jason Statham",
 "u": "https://www.espinof.com/listas/ultimo-thriller-accion-jason-statham-nueva-pelicula-maestro-ciencia-ficcion-7-estrenos-imprescindibles-cine-casa-diciembre-2026",
 "i": "65f763c94f",
 "r": "En Espinof no podíamos permitir que el año llegase a su final sin mantener una de nuestra grandes tradiciones, por lo que aquí os traemos un repaso a los 7 estrenos imprescindibles de cine en casa de diciembre de 2026, aportando además alguna que otra mención especial.",
@@ -2478,7 +2899,7 @@
 "u": "https://es.euronews.com/2026/12/29/euronews-hoy-las-noticias-del-martes-29-de-diciembre-de-2026-trump-amenaza-con-ir-hasta-el",
 "i": "6ed8e73493",
 "im": 0.6,
-"ev": "d8877c5961"
+"ev": "3b1b4b9ec7"
 },
 {
 "k": [
@@ -2903,7 +3324,7 @@
 ],
 "s": "xat",
 "d": "2026-12-29T14:30Z",
-"t": "Facebook pasó de ser la red social más querida a una de las empresas más odiadas. Anthropic está siguiendo sus pasos",
+"t": "Facebook me devolvió a mis amigos del instituto y acabé intentando usarla lo menos posible. Con Claude me está pasando lo mismo",
 "u": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos",
 "i": "20922f16f9",
 "r": "Hay empresas que se ganan una reputación en sus comienzos y, con el paso de los años, terminan despertando opiniones contrarias a las del inicio. Porque no cumplieron las expectativas, terminaron abandonando a los usuarios o explotando en exceso su información personal. Meta, la antigua Facebook, es un buen ejemplo de…",
@@ -3745,7 +4166,7 @@
 "u": "https://es.euronews.com/2026/12/29/trump-amenaza-nuevos-ataques-cuba-condena-internacional",
 "i": "887d197ffe",
 "im": 0.6,
-"ev": "d8877c5961"
+"ev": "3b1b4b9ec7"
 },
 {
 "k": [
@@ -4394,7 +4815,7 @@
 "u": "https://es.euronews.com/2026/12/29/los-democratas-prometen-frenar-la-ofensiva-de-trump-contra-cuba",
 "i": "643cce4640",
 "im": 1.05,
-"ev": "d8877c5961"
+"ev": "3b1b4b9ec7"
 },
 {
 "k": [
@@ -5459,7 +5880,7 @@
 "u": "https://es.euronews.com/video/2026/12/28/protestas-en-roma-y-berlin-contra-los-bombardeos-de-eeuu-sobre-cuba",
 "i": "71d7309245",
 "im": 0.6,
-"ev": "d8877c5961"
+"ev": "3b1b4b9ec7"
 },
 {
 "k": [
@@ -5685,7 +6106,8 @@
 "i": "5611bcbd10",
 "r": "El cine de ciencia ficción ha hecho multitud de predicciones sobre cómo será el futuro, con algunos títulos optando por no situar la historia en una año concreto, mientras que otros no tienen el más mínimo problema en hacerlo. A este último grupo pertenece 'Hijos de los hombres', la obra maestra dirigida por Alfonso…",
 "a": "Mikel Zorrilla",
-"im": 0.3
+"im": 0.3,
+"ev": "d1b06ab971"
 },
 {
 "k": [
@@ -6090,7 +6512,7 @@
 "r": "El presidente de EEUU comparece públicamente tras el ataque militar contra Cuba lanzado en la madrugada de este lunes: \"Ya veremos qué pasa. Aún no hemos terminado. La primera fase la empezamos ahora, pero la primera fase no es el final\" Estados Unidos ataca Cuba",
 "a": "Andrés Gil",
 "im": 1.0,
-"ev": "d8877c5961",
+"ev": "3b1b4b9ec7",
 "c": 1
 },
 {
@@ -6330,7 +6752,7 @@
 "r": "La Administración de Donald Trump ha incrementado la presión sobre Cuba desde principios de 2026: en primer lugar, con un bloqueo energético que ha estrangulado la economía; en segundo lugar, no ha cesado las amenazas, las sanciones y otras acciones hostiles contra los dirigentes cubanos Trump quiere quedarse con Cuba y no va a parar hasta acabar con el último símbolo comunista de América Latina",
 "a": "elDiario.es",
 "im": 1.0,
-"ev": "d8877c5961",
+"ev": "3b1b4b9ec7",
 "c": 1
 },
 {
@@ -6515,7 +6937,7 @@
 "u": "https://es.euronews.com/2026/12/28/por-que-ha-atacado-eeuu-a-cuba-las-claves-de-la-ofensiva-de-trump",
 "i": "2f2a5336a2",
 "im": 0.6,
-"ev": "d8877c5961"
+"ev": "3b1b4b9ec7"
 },
 {
 "k": [
@@ -7444,7 +7866,7 @@
 "u": "https://es.euronews.com/2026/12/28/estados-unidos-ataca-instalaciones-militares-en-cuba-para-destruir-su-programa-de-drones-s",
 "i": "8cc1eb1870",
 "im": 1.05,
-"ev": "d8877c5961"
+"ev": "3b1b4b9ec7"
 },
 {
 "k": [
@@ -10122,8 +10544,7 @@
 "u": "https://www.espinof.com/divulgacion/creo-que-no-hay-nada-igual-al-cine-accion-uganda-nigeria-efectos-especiales-paint-espectaculo-encima-todo",
 "i": "3f04ca828a",
 "r": "Nollywood es el nombre que se le da a la producción cinematográfica nigeriana. Aunque nosotros no hayamos oído hablar mucho de ello, es una de las industrias más prolíficas de cine en el mundo, da empleo a más de un millón de personas, justo detrás de la agricultura en cuanto al número de empleados en el país. Pero…",
-"a": "Jorge Loser",
-"im": 0.3
+"a": "Jorge Loser"
 },
 {
 "k": [
@@ -10138,8 +10559,7 @@
 "u": "https://www.xataka.com/analisis/motorola-edge-70-plus-analisis-caracteristicas-precio-especificaciones",
 "i": "b57a0904fd",
 "r": "La gama media es un caramelo envenenado: es la franja de precios favorita de quienes se compran un móvil en España, pero hay tantos modelos que se corre el riesgo de ser uno más. No diferenciarse. A veces, ni siquiera del catálogo de tu propia marca. No obstante, también hay premio para el ganador, que puede…",
-"a": "Eva R. de Luis",
-"im": -0.55
+"a": "Eva R. de Luis"
 },
 {
 "k": [
@@ -10155,8 +10575,7 @@
 "u": "https://spectrum.ieee.org/analog-ai-chips",
 "en": 1,
 "i": "618dd4f1eb",
-"a": "Rahul Rao",
-"im": 0.2
+"a": "Rahul Rao"
 },
 {
 "k": [
@@ -10167,8 +10586,7 @@
 "d": "2026-12-26T14:47Z",
 "t": "Japón acuerda aumentar un 57% los pagos por albergar tropas de EE.UU.",
 "u": "https://es.euronews.com/2026/12/26/japon-acuerda-aumentar-un-57-los-pagos-por-albergar-tropas-de-eeuu",
-"i": "29ab4f6f1e",
-"im": 0.6
+"i": "29ab4f6f1e"
 },
 {
 "k": [
@@ -10183,8 +10601,7 @@
 "u": "https://www.xataka.com/movilidad/china-va-a-grande-transforma-estacion-tren-nanjing-siete-horas-4-000-obreros",
 "i": "2d12ad7215",
 "r": "Lo de China con la construcción de infraestructuras a veces no son meros trabajos de albañilería sino algo parecido a la natación sincronizada, pero aplicado a la obra. Y para muestra, una que acaba de terminar hace apenas un par de días. Bueno, acaba de terminar y también acaba de empezarla, porque todo el proceso…",
-"a": "Eva R. de Luis",
-"im": 0.35
+"a": "Eva R. de Luis"
 },
 {
 "k": [
@@ -10195,8 +10612,7 @@
 "d": "2026-12-26T14:27Z",
 "t": "\"Infierno en el día de Navidad\": Un incendio en un geriátrico se cobra la vida de 14 personas en Brasil",
 "u": "https://es.euronews.com/2026/12/26/incendio-en-un-geriatrico-de-brasil-en-navidad-mata-al-menos-a-14-personas",
-"i": "3572531ea2",
-"im": -0.65
+"i": "3572531ea2"
 },
 {
 "k": [
@@ -10210,8 +10626,6 @@
 "i": "5f83d06444",
 "r": "El sospechoso había huido del lugar tras el ataque, pero ha sido poco después arrestado por una patrulla de la Ertzaintza Musikene asegura estar en la “fase final” de la investigación interna por las denuncias de vejaciones en el aula de arpa",
 "a": "elDiario.es Euskadi",
-"im": 0.1,
-"ev": "79e4f33935",
 "c": 1
 },
 {
@@ -10228,8 +10642,7 @@
 "u": "https://www.xataka.com/espacio/nasa-puso-pausa-su-estacion-lunar-europa-se-ha-cansado-esperar-esa-han-cancelado-uno-sus-modulos-reubicara-que-se-habia-construido",
 "i": "5e7a611920",
 "r": "Cuando se desarrolló una primera estrategia para llevar a los astronautas del programa Artemis a la Luna, esta incluía una especie de estación de servicio. Igual que cuando realizamos un viaje largo en coche paramos para estirar las piernas, los astronautas iban a hacer escala en una estación lunar, llamada Gateway, a…",
-"a": "Azucena Martín",
-"im": 0.35
+"a": "Azucena Martín"
 },
 {
 "k": [
@@ -10242,8 +10655,7 @@
 "u": "https://spectrum.ieee.org/top-space-news-2026",
 "en": 1,
 "i": "93675cd77f",
-"a": "Stephen Cass",
-"im": -0.7
+"a": "Stephen Cass"
 },
 {
 "k": [
@@ -10259,8 +10671,7 @@
 "u": "https://www.xataka.com/robotica-e-ia/aragon-se-llena-centros-datos-barcelona-frena-seco-ano-para-pensar-donde-le-caben",
 "i": "e3c84b2055",
 "r": "Son una de las construcciones más polémicas y, a la vez, más prolíficas y en el estado español hay unos cuantos y otros tantos que están por llegar en los próximos meses. Pero ni están distribuidos de forma uniforme ni todas las comunidades autónomas tienen tan claro como Aragón que les interesan. Y quien dice…",
-"a": "Eva R. de Luis",
-"im": 0.35
+"a": "Eva R. de Luis"
 },
 {
 "k": [
@@ -10275,8 +10686,7 @@
 "u": "https://www.espinof.com/criticas/he-visto-vengadores-doomsday-realidad-me-he-pasado-pipa-cine-solo-te-hace-falta-ir-cero-expectativas-bolsa-chucherias",
 "i": "10aa61e817",
 "r": "Lo de 'Vengadores: Doomsday' es un pifostio. Lo cierto es que tengo una relación complicada con Marvel y en los últimos años me he desconectado tremendamente del cine de superhéroes. Ha sido gracias a los visionados recientes de 'Loki' y 'VisionQuest' que me fue picando el gusanillo para volver al redil y emocionarme…",
-"a": "Mariló Delgado",
-"im": 0.3
+"a": "Mariló Delgado"
 },
 {
 "k": [
@@ -10291,8 +10701,7 @@
 "u": "https://www.xataka.com/magnet/europa-ha-encontrado-motivo-para-reconciliarse-reino-unido-que-hijos-sus-ricos-estudien-oxford-barato",
 "i": "4558f1c242",
 "r": "El acercamiento entre Reino Unido y la Unión Europea tras años de desencuentros por el Brexit se ha encontrado con un obstáculo un tanto inesperado: el coste de cursar estudios universitarios en el país. Y es que, mientras ambos bloques han logrado avances en reuniones recientes en temas como la energía, las normas…",
-"a": "Marcos Yasif",
-"im": 0.35
+"a": "Marcos Yasif"
 },
 {
 "k": [
@@ -10305,8 +10714,7 @@
 "d": "2026-12-26T12:54Z",
 "t": "La Guardia Civil desmantela 2 redes de producción industrial de marihuana en España con 37 implicados",
 "u": "https://es.euronews.com/2026/12/26/la-guardia-civil-desmantela-2-redes-de-produccion-industrial-de-marihuana-en-espana-con-37",
-"i": "c15e81c1b1",
-"im": 0.6
+"i": "c15e81c1b1"
 },
 {
 "k": [
@@ -10317,8 +10725,7 @@
 "d": "2026-12-26T12:32Z",
 "t": "Pánico en el lago de St. Moritz: el hielo cedió bajo los pies de un grupo de turistas",
 "u": "https://es.euronews.com/2026/12/26/panico-en-el-lago-de-st-moritz-el-hielo-cedio-bajo-los-pies-de-un-grupo-de-turistas",
-"i": "53b96a65ff",
-"im": 0.6
+"i": "53b96a65ff"
 },
 {
 "k": [
@@ -10332,7 +10739,6 @@
 "i": "f8da20b0a3",
 "r": "El TSJCV avala los fallos del Tribunal de instancia de València al considerar ilegales los ceses de Josep Lluís Marín y de Gil Manuel Hernández y obligar al Ayuntamiento a \"asignarles un puesto de trabajo conforme a los sistemas de carrera y provisión vigentes\" Una sentencia obliga a Catalá a readmitir a un funcionario despedido ilegalmente que 'fichó' Compromís en 2017",
 "a": "Carlos Navarro Castelló",
-"im": 0.1,
 "c": 1
 },
 {
@@ -10344,8 +10750,7 @@
 "d": "2026-12-26T12:19Z",
 "t": "Disparos en un balneario de lujo en Alemania: un joven de 25 años gravemente herido",
 "u": "https://es.euronews.com/2026/12/26/disparos-en-un-balneario-de-lujo-en-alemania-un-joven-de-25-anos-gravemente-herido",
-"i": "9d8b7f298a",
-"im": 0.6
+"i": "9d8b7f298a"
 },
 {
 "k": [
@@ -10360,8 +10765,7 @@
 "u": "https://www.xataka.com/movilidad/lepas-l6-super-hibrido-opiniones-primera-toma-contacto-fotos",
 "i": "52ecc4e29c",
 "r": "2026 será recordado como un año clave en la expansión de Chery. El grupo chino ha puesto en la calle tantos Omoda y Jaecoo que, junto a BYD y MG, es uno de los principales causantes de que la Unión Europea haya puesto pie en pared y levantara cupos a los híbridos llegados desde el país asiático.",
-"a": "Alberto de la Torre",
-"im": 0.35
+"a": "Alberto de la Torre"
 },
 {
 "k": [
@@ -13396,22 +13800,6 @@
 "u": "https://maldita.es/desinfo/20261224/la-dgt-informa-de-un-ciberataque-y-suspende-temporalmente-sus-servicios-telematicos/",
 "i": "e569c3ea2f",
 "r": "La Dirección General de Tráfico (DGT) avisó el 21 de diciembre de “un incidente de ciberseguridad” que podía “provocar limitaciones temporales” en “determinados servicios del organismo”. Fuentes relacionadas con la investigación del incidente comunicaron a EFE que los ciberdelincuentes habían aprovechado una…"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"España"
-],
-"s": "eld",
-"d": "2026-12-24T13:01Z",
-"t": "Buruaga (PP) en su mensaje de Navidad: \"Cantabria y España volverán a unir sus caminos para avanzar juntas\"",
-"u": "https://www.eldiario.es/cantabria/buruaga-pp-mensaje-navidad-cantabria-espana-volveran-unir-caminos-avanzar-juntas_1_13757743.html",
-"i": "8fb2818156",
-"r": "La presidenta autonómica reivindica en su último discurso navideño de la legislatura diversas infraestructuras privadas y proyectos públicos inacabados como grandes avances de su mandato",
-"a": "Laro García",
-"c": 1
 },
 {
 "k": [
@@ -18231,17 +18619,6 @@
 },
 {
 "k": [
-"historia"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-22T14:08Z",
-"t": "Disney suma la escena postcréditos de 'Avengers: Doomsday' a todos los pases tras la polémica",
-"u": "https://es.euronews.com/2026/12/22/disney-suma-la-escena-postcreditos-de-avengers-doomsday-a-todos-los-pases-tras-la-polemica",
-"i": "dd94874661"
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -18283,19 +18660,6 @@
 "t": "Los mayores anuncios de la Jump Festa 2027. El Big Three vuelve a por el trono mientras…",
 "u": "https://www.espinof.com/listas/nueva-pelicula-one-piece-regreso-naruto-espias-demonios-jump-festa-2027-ha-venido-cargada-grandes-bombazos-anime",
 "i": "990feddbfd"
-},
-{
-"k": [
-"historia"
-],
-"g": [
-"Arte"
-],
-"s": "eurn",
-"d": "2026-12-22T13:17Z",
-"t": "Nan Goldin lleva su arte a vallas publicitarias en 9 ciudades del Reino Unido",
-"u": "https://es.euronews.com/2026/12/22/nan-goldin-lleva-su-arte-a-vallas-publicitarias-en-9-ciudades-del-reino-unido",
-"i": "234fe5ccae"
 },
 {
 "k": [
