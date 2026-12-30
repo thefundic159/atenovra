@@ -1,5 +1,5 @@
 {
-"fecha": "2026-12-30T06:40Z",
+"fecha": "2026-12-30T09:02Z",
 "noticias": [
 {
 "k": [
@@ -9,8 +9,428 @@
 "Europa"
 ],
 "s": "eurn",
+"d": "2026-12-30T08:56Z",
+"t": "Zelenski alerta de que Rusia prepara un gran ataque antes de la tregua de Año Nuevo",
+"u": "https://es.euronews.com/2026/12/30/zelenski-alerta-de-que-rusia-prepara-un-gran-ataque-antes-de-la-tregua-de-ano-nuevo",
+"i": "3cf9021ddc",
+"im": 1.05
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2026-12-30T08:53Z",
+"t": "¿Qué diferencia hay entre el pescado blanco y el pescado azul?",
+"u": "https://maldita.es/malditaciencia/20261230/que-diferencia-hay-entre-el-pescado-blanco-y-el-pescado-azul/",
+"i": "d27f107937",
+"r": "En Maldita Ciencia no es la primera vez que os hablamos sobre pescado de toda clase y tamaño, así como algunos mitos y bulos que circulan sobre él. Aquí, por ejemplo, os explicábamos su famosa y polémica relación con el mercurio y aquí que no hay evidencias de que estemos tomando antidepresivos, antibióticos o crema…",
+"kn": 1
+},
+{
+"k": [
+"verificacion"
+],
+"g": [
+"Salud"
+],
+"s": "maldita",
+"d": "2026-12-30T08:50Z",
+"t": "Llena tu estómago, no el contenedor: cómo reducir el desperdicio alimentario en las comidas y cenas de Navidad",
+"u": "https://maldita.es/malditaciencia/20261230/reducir-desperdicio-alimentario-comidas-cenas-navidad/",
+"i": "3bfa807529",
+"r": "Ya fuesen alimentos olvidados en el fondo de la despensa o en el rincón más inaccesible de la nevera, productos caducados, frutas y verduras estropeadas y un largo etcétera, la realidad es que no consumimos gran parte de los suministros que compramos. ¿Y dónde acaban? En la basura. Según el Ministerio de Agricultura…",
+"im": -0.3
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2026-12-30T08:48Z",
+"t": "Bulos sobre el ataque de Estados Unidos a Cuba en diciembre de 2026",
+"u": "https://maldita.es/desinfo/20261230/bulos-desinformaciones-ataque-eeuu-cuba-2026/",
+"i": "1fe8b2cbe3",
+"r": "Este vídeo de una multitud se difunde como si fuera una “marcha de antorchas en Cuba” contra el ataque de Estados Unidos del 28 de diciembre de 2026. Pero es falso, las imágenes no son actuales. Pertenecen a la Marcha de las Antorchas del 27 de enero de 2026 y proceden de una retransmisión de Canal Caribe publicada en…",
+"im": 1.05,
+"ev": "1fe8b2cbe3"
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PlayStation",
+"Xbox",
+"Cine y series"
+],
+"s": "3dj",
+"d": "2026-12-30T08:46Z",
+"t": "Un actor de GTA 6 demanda a Rockstar. Lo contrataron para ser un extra, pero asegura haber visto su cara donde no debía",
+"u": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/actor-gta-6-demanda-a-rockstar-contrataron-para-ser-extra-asegura-haber-visto-su-cara-donde-no-debia",
+"i": "890e3a711b",
+"r": "Apenas ha pasado un mes desde que GTA 6 llegó al mercado y Rockstar Games ha tenido que hacer frente a varios problemas. No hablamos solo de las quejas de los jugadores con respecto a bugs o a problemas como la aparente ausencia del sistema meteorológico para muchos jugadores, sino también de exigencias como las del…",
+"a": "Alberto Lloria",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-30T08:42Z",
+"t": "Miles de personas desfilan con antorchas en Edimburgo para celebrar el Año Nuevo",
+"u": "https://es.euronews.com/video/2026/12/30/miles-de-personas-desfilan-con-antorchas-en-edimburgo-para-iniciar-el-hogmanay",
+"i": "c263851c9d",
+"im": -0.3
+},
+{
+"k": [
+"verificacion",
+"actualidad",
+"economia",
+"tecnologia"
+],
+"g": [
+"Estafas",
+"Imágenes falsas",
+"Inversión"
+],
+"s": "maldita",
+"d": "2026-12-30T08:37Z",
+"t": "Más de 500 anuncios fraudulentos en TikTok prometen adelgazar con supuestas pastillas e inyecciones milagrosas: cómo pueden afectar a la imagen corporal",
+"u": "https://maldita.es/investigaciones/20261230/anuncios-tiktok-adelgazamiento-inyecciones-pastillas/",
+"i": "1286d447fa",
+"r": "Algunos de estos anuncios de TikTok muestran a personas generadas con inteligencia artificial que, solo con tomar el producto promocionado, como pastillas adelgazantes, experimentan una supuesta transformación física instantánea. En otros aparecen escenas en las que una persona corre hasta un supermercado para…",
+"im": 1.05
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-30T08:34Z",
+"t": "Los aeropuertos europeos se convierten en refugios para las mascotas que temen los fuegos artificiales",
+"u": "https://es.euronews.com/2026/12/30/aeropuertos-y-hoteles-europeos-ofrecen-refugio-a-mascotas-en-nochevieja-sin-fuegos-artific",
+"i": "c89ae9408d",
+"im": -0.3
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-30T08:30Z",
+"t": "Scott, hijo de Clint Eastwood, agradece las muestras de cariño tras la muerte de su padre: \"Nuestra familia lo siente\"",
+"u": "https://www.espinof.com/actores-y-actrices/scott-hijo-clint-eastwood-agradece-muestras-carino-muerte-su-padre-nuestra-familia-siente",
+"i": "986cc1a765",
+"r": "El fallecimiento de Clint Eastwood ha dejado numerosas muestras de cariño hacia el actor y director, una de las figuras más reconocibles de la historia de Hollywood. Sus hijos también han querido despedirse públicamente de él y compartir algunos recuerdos familiares en las redes sociales. Scott Eastwood ha sido uno de…",
+"a": "Belén Prieto",
+"im": 0.3
+},
+{
+"k": [
+"espacio",
+"tecnologia"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-30T08:30Z",
+"t": "Europa acaba de dar un salto para vigilar la Tierra: la constelación IRIDE ya puede ver de noche y a través de las nubes",
+"u": "https://www.xataka.com/espacio/europa-acaba-dar-salto-para-vigilar-tierra-constelacion-iride-puede-ver-noche-a-traves-nubes",
+"i": "32e83e6c15",
+"r": "IRIDE, una de las mayores constelaciones de observación de la Tierra de Europa, acaba de pasar al siguiente nivel, tras el lanzamiento que tuvo lugar ayer a bordo de un cohete Vega C desde el Puerto Espacial Europeo de Kourou. En él viajaban seis satélites Nimbus que introducen por primera vez el radar en IRIDE…",
+"a": "Azucena Martín",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Migración"
+],
+"s": "eurn",
+"d": "2026-12-30T08:28Z",
+"t": "Flamencos en tierra de desiertos: el sorprendente refugio de las aves migratorias en Uzbekistán",
+"u": "https://es.euronews.com/2026/12/30/una-inusual-bandada-de-mas-de-120-flamencos-aparece-en-lagos-de-uzbekistan-occidental",
+"i": "eff8ddc5e2",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-30T08:25Z",
+"t": "La huelga de tripulantes de easyJet en Portugal obliga a cancelar 280 vuelos hasta enero",
+"u": "https://es.euronews.com/2026/12/30/huelga-de-tripulantes-de-easyjet-en-portugal-hasta-el-3-de-enero-cancelan-280-vuelos",
+"i": "5c16dcc2ff",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"América"
+],
+"s": "eurn",
+"d": "2026-12-30T08:22Z",
+"t": "Trump celebra unas \"conversaciones extremadamente buenas\" con Cuba tras los ataques de EE.UU.",
+"u": "https://es.euronews.com/2026/12/30/trump-celebra-unas-muy-buenas-conversaciones-con-cuba-y-sugiere-que-las-armas-proceden-de-",
+"i": "ed7ed54d34",
+"im": 0.15
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-30T08:06Z",
+"t": "Escándalo en Polonia: un tranvía navideño cambia los villancicos por una marcha nazi",
+"u": "https://es.euronews.com/2026/12/30/polemica-en-polonia-por-una-marcha-nazi-en-un-tranvia-navideno",
+"i": "81305a539b",
+"im": -0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-30T08:04Z",
+"t": "El Supremo tumbó en julio un recurso de la promotora del Clúster del Maestrazgo para poder iniciar las obras",
+"u": "https://www.eldiario.es/aragon/politica/supremo-tumbo-julio-recurso-promotora-cluster-maestrazgo-iniciar-obras_1_13765606.html",
+"i": "483ec3dbc5",
+"r": "En un auto, el Alto Tribunal inadmitió el recurso de Energías Renovables de Ormuz contra la suspensión de la autorización de construcción del parque El Cid I El Ministerio ordena parar las obras del Clúster del Maestrazgo a cinco días de que caduque su evaluación ambiental",
+"a": "Luis Faci",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-30T08:00Z",
+"t": "Me ventilé está serie española en dos tardes y me arregló la semana. Una auténtica joya de Netflix que está a puntito de estrenar su temporada 2",
+"u": "https://www.espinof.com/netflix/me-ventile-esta-serie-espanola-dos-tardes-me-arreglo-semana-autentica-joya-netflix-que-esta-a-puntito-estrenar-su-temporada-2",
+"i": "ed4244b59d",
+"r": "Con las series de Netflix a veces te puedes sentir como jugar a las tómbola, a que qué toca. Porque o puede ser uno de los mayores bodrios de tu vida o una absoluta genialidad que se puede ver una y otra vez sin que pierda nada de encanto.",
+"a": "Mariló Delgado",
+"im": -0.6
+},
+{
+"k": [
+"economia"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-30T08:00Z",
+"t": "La inflación cierra 2026 en el 3,5%, frenada por la caída de los precios de gasolina y diésel",
+"u": "https://www.eldiario.es/economia/inflacion-cierra-2027-3-5-frenada-caida-precios-gasolina-diesel_1_13765590.html",
+"i": "52d84798f9",
+"r": "El IPC adelantado de diciembre se ralentiza en cinco décimas hasta su tasa más baja desde junio, cuando las hostilidades en Oriente Medio se agravaron y dispararon el coste tanto del petróleo como del gas El Banco de España prevé un freno en la inflación tras la caída del petróleo pero el IPC seguirá por encima del 3% en 2027",
+"a": "Álvaro Celorio",
+"im": 1.0,
+"ev": "52d84798f9",
+"c": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-30T07:58Z",
+"t": "Hacienda vuelve a sufrir una brecha de seguridad. Esta vez también han tenido acceso a domicilios y fechas de nacimiento",
+"u": "https://www.xataka.com/seguridad/hacienda-vuelve-a-sufrir-brecha-seguridad-esta-vez-tambien-han-tenido-acceso-a-domicilios-fechas-nacimiento",
+"i": "9ff053ce3c",
+"r": "Con el fin de año tan movido que estamos teniendo, la Administración está más intranquila que nunca. Porque, si hace poco la Agencia Tributaria confirmaba un ciberataque, ahora ha comunicado otro todavía peor. Los atacantes lograron acceder a datos más sensibles. Entre ellos, la fecha de nacimiento de los…",
+"a": "Iván Linares",
+"im": 0.35
+},
+{
+"k": [
+"actualidad",
+"tecnologia"
+],
+"g": [
+"Política"
+],
+"s": "eurn",
+"d": "2026-12-30T07:45Z",
+"t": "Un ciberataque golpea las webs de la Asamblea Nacional francesa y de las elecciones legislativas",
+"u": "https://es.euronews.com/2026/12/30/ciberatacan-los-sitios-de-la-asamblea-nacional-y-de-las-legislativas-segun-frenchbreaches",
+"i": "4fb072837d",
+"im": 1.5
+},
+{
+"k": [
+"actualidad",
+"tecnologia"
+],
+"g": [
+"Inteligencia artificial",
+"Internet"
+],
+"s": "eurn",
+"d": "2026-12-30T07:39Z",
+"t": "Un hacker roba el código de 2 modelos de IA de Google y desata la preocupación por los riesgos de seguridad",
+"u": "https://es.euronews.com/2026/12/30/google-asegura-que-un-hacker-ha-robado-codigo-de-dos-modelos-gemini-de-ia",
+"i": "81e477e067",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-30T07:17Z",
+"t": "Fuertes explosiones sacuden Kiev tras un ataque ruso con misiles en vísperas de la tregua de Año Nuevo",
+"u": "https://es.euronews.com/2026/12/30/rusia-lanza-misiles-contra-kiev-antes-de-la-tregua-de-ano-nuevo",
+"i": "7e492e7c0c",
+"im": 1.05,
+"ev": "7e492e7c0c"
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PC"
+],
+"s": "3dj",
+"d": "2026-12-30T07:16Z",
+"t": "Steam revela 'Lo Mejor del 2026', y la mitad de los 12 juegos que más dinero han generado son gratis",
+"u": "https://www.3djuegos.com/pc/noticias/steam-revela-mejor-2026-mitad-12-juegos-que-dinero-han-generado-gratis",
+"i": "9a9270fb41",
+"r": "Hace unos días salió a la luz que solo el 10% del tiempo de juego registrado en Steam durante 2026 pertenecía a títulos estrenados este año. Ahora que estamos a punto de comenzar 2027, Valve ha publicado su tradicional recopilatorio con los videojuegos que más éxito han tenido en su tienda durante los últimos doce…",
+"a": "Adrián Mira",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-30T07:05Z",
+"t": "El derrumbe de un edificio en Leverkusen deja ya 8 muertos y la Policía sospecha de una explosión provocada",
+"u": "https://es.euronews.com/2026/12/30/el-derrumbe-de-leverkusen-deja-ya-8-victimas-mortales",
+"i": "5ae4a275cc",
+"im": 1.05,
+"ev": "5ae4a275cc"
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-30T07:00Z",
+"t": "Estrenos (30 de diciembre). 67 series, películas y documentales en Netflix, HBO Max, Disney+, Movistar Plus, Filmin y SkyShowtime",
+"u": "https://www.espinof.com/estrenos/estrenos-30-diciembre-series-peliculas-documentales-netflix-hbo-max-disney-plus-movistar-plus-filmin-skyshowtime",
+"i": "440b31eea1",
+"r": "Últimos estrenos del año y primeros de 2027, según como veáis. Y es que ya estamos abrazando las últimas horas de un 2026 que termina pero que en sus últimos suspiros (y los primeros del siguiente) nos trae una buena colección de novedades.",
+"a": "Albertini",
+"im": 0.3
+},
+{
+"k": [
+"salud",
+"ciencia"
+],
+"g": [
+"Medicamentos"
+],
+"s": "sinc",
+"d": "2026-12-30T07:00Z",
+"t": "Aumentan las notificaciones de efectos adversos de medicamentos en Navidad",
+"u": "https://www.agenciasinc.es/Noticias/aumentan-las-notificaciones-de-efectos-adversos-de-medicamentos-en-navidad",
+"i": "a536a6d24c",
+"r": "Un estudio advierte sobre el impacto de la Navidad en la seguridad de los medicamentos y en la notificación de sus efectos adversos. Entre los acontecimientos más destacados se encuentran los trastornos psiquiátricos, las infecciones y trastornos de la piel.",
+"a": "Alicia Sánchez Romero",
+"im": -0.1,
+"c": 1
+},
+{
+"k": [
+"salud",
+"ciencia"
+],
+"g": [
+"Infecciones"
+],
+"s": "sinc",
+"d": "2026-12-30T07:00Z",
+"t": "Esta proteína aporta a los linfocitos la fuerza que necesitan para responder a infecciones",
+"u": "https://www.agenciasinc.es/Noticias/esta-proteina-aporta-a-los-linfocitos-la-fuerza-que-necesitan-para-responder-a-infecciones",
+"i": "4277ff8e9a",
+"r": "Un estudio español expone que una proteína bastante escasa es crucial para que el sistema inmunitario pueda hacer frente a las infecciones. Los autores concluyen que la molécula hace a los linfocitos T más sensibles a las fuerzas mecánicas.",
+"a": "SINC",
+"im": 0.8,
+"c": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Móviles"
+],
+"s": "xat",
+"d": "2026-12-30T06:54Z",
+"t": "\"Hacer eso sería un caos\": el Gobierno cambió las normas y ya prohíbe circular por el centro del carril en un atasco",
+"u": "https://www.xataka.com/movilidad/hacer-eso-seria-caos-gobierno-cambio-normas-prohibe-circular-centro-carril-atasco",
+"i": "e16652a6d9",
+"r": "Es habitual en países como Alemania y debería serlo desde el pasado 1 de octubre. Desde entonces es cuando se vienen aplicando los últimos cambios en el Reglamento General de Circulación. Con ellos ha llegado, entre otros cambios, la prohibición de circular por el centro del carril cuando nos encontramos en un atasco…",
+"a": "Alberto de la Torre",
+"im": 0.0
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2026-12-30T06:49Z",
+"t": "Kim Jong-un promete ampliar su arsenal nuclear y tacha a EE.UU. de \"Estado canalla\" tras el ataque a Cuba",
+"u": "https://es.euronews.com/2026/12/30/kim-jong-un-condena-el-ataque-de-eeuu-a-cuba-y-defiende-ampliar-su-arsenal-nuclear",
+"i": "56dd65e360",
+"im": 1.05
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
 "d": "2026-12-30T06:31Z",
-"t": "Entra en vigor la ley de la UE contra la deforestación tras años de resistencia",
+"t": "La UE pone en marcha su ley contra la deforestación: qué productos afecta y quién asumirá el coste",
 "u": "https://es.euronews.com/2026/12/30/la-ley-de-la-ue-contra-la-deforestacion-entra-en-vigor-tras-anos-de-resistencia",
 "i": "6d97b3b726",
 "im": 1.05
@@ -105,7 +525,8 @@
 "t": "Inflación en Europa en 2027: ¿En qué países subirán más los precios y por qué?",
 "u": "https://es.euronews.com/2026/12/30/inflacion-en-europa-en-2027-polonia-y-rumania-lideran-la-subida-prevista-por-la-energia",
 "i": "76d8cac170",
-"im": 0.15
+"im": 0.15,
+"ev": "52d84798f9"
 },
 {
 "k": [
@@ -1212,7 +1633,7 @@
 "i": "4c42fc8ca9",
 "r": "En este enlace puedes encontrar más verificaciones de Maldita.es sobre contenidos que están circulando tras el ataque de Estados Unidos a Cuba en diciembre de 2026.",
 "im": 0.6,
-"ev": "4c42fc8ca9"
+"ev": "1fe8b2cbe3"
 },
 {
 "k": [
@@ -1698,7 +2119,7 @@
 "r": "Arabia Saudí quiere tener sus propios ojos en el espacio para detectar misiles, y Estados Unidos ha dado un primer paso para vendérselos. Hay quien lo considera justo y quien señala que este no debería ser el primer país en recibir satélites de detección de misiles de parte del país más poderoso del mundo. El debate…",
 "a": "Azucena Martín",
 "im": 0.35,
-"ev": "4c42fc8ca9"
+"ev": "1fe8b2cbe3"
 },
 {
 "k": [
@@ -1998,6 +2419,18 @@
 "i": "a85bb3a8f7",
 "im": 0.6,
 "ev": "a85bb3a8f7"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T13:16Z",
+"t": "China convierte el salto de cuerda en acrobacia en el Nacional de Shaoxing",
+"u": "https://es.euronews.com/video/2026/12/29/china-convierte-el-salto-de-cuerda-en-acrobacia-en-el-nacional-de-shaoxing",
+"i": "4a91e725cd",
+"im": 0.6
 },
 {
 "k": [
@@ -2466,7 +2899,7 @@
 "i": "161dffee26",
 "r": "Este vídeo de una multitud se difunde como si fuera una “marcha de antorchas en Cuba” contra el ataque de Estados Unidos del 28 de diciembre de 2026. Pero es falso, las imágenes no son actuales. Pertenecen a la Marcha de las Antorchas del 27 de enero de 2026 y proceden de una retransmisión de Canal Caribe publicada en…",
 "im": 1.05,
-"ev": "4c42fc8ca9"
+"ev": "1fe8b2cbe3"
 },
 {
 "k": [
@@ -2530,7 +2963,7 @@
 "i": "40d143908e",
 "r": "No es la primera vez que esta cuenta de TikTok (@redmiasey), ubicada en Panamá según una herramienta de My OSINT tools, y creada en junio de 2026 publica una desinformación. En agosto, los fact-checkers venezolanos Cotejo.info verificaron otro vídeo, también con etiqueta de IA, compartido por este usuario donde…",
 "im": 0.6,
-"ev": "4c42fc8ca9"
+"ev": "1fe8b2cbe3"
 },
 {
 "k": [
@@ -2980,7 +3413,7 @@
 "t": "Combinan dos técnicas para comprender cómo vibran los átomos en los materiales",
 "u": "https://www.agenciasinc.es/Noticias/combinan-dos-tecnicas-para-comprender-como-vibran-los-atomos-en-los-materiales",
 "i": "3e3b881ffa",
-"r": "Una investigación con colaboración española ha unido la microscopía de efecto túnel con la espectroscopía Raman, y ha conseguido estudiar las interacciones molécula-superficie gracias a la luz. Los resultados permitirán ajustar las interacciones superficiales y controlar reacciones químicas a escala atómica.",
+"r": "Una investigación con colaboración española ha unido la microscopía de efecto túnel con la espectroscopía Raman, y ha conseguido estudiar las interacciones molécula-superficie gracias a la luz. Los resultados abren el camino para ajustar las interacciones superficiales y controlar reacciones químicas a escala atómica.",
 "a": "SINC",
 "im": 0.8,
 "c": 1
@@ -2997,7 +3430,8 @@
 "t": "Un ataque ruso mata a 3 personas en Sumy a las puertas de la tregua de Año Nuevo en Ucrania",
 "u": "https://es.euronews.com/2026/12/29/un-ataque-ruso-deja-3-muertos-en-sumy-mientras-se-prepara-un-intercambio-de-prisioneros",
 "i": "dd6bd545f2",
-"im": 1.05
+"im": 1.05,
+"ev": "7e492e7c0c"
 },
 {
 "k": [
@@ -3568,7 +4002,8 @@
 "i": "649bc8e765",
 "r": "El 30 de julio de 2004, hace ya 20 años, el director M. Night Shyamalan sorprendía al mundo con El bosque, la historia de una comunidad del siglo XIX en medio de la nada que vivía aislada y atemorizada por los monstruos que acechaban a la aldea y les impedía aventurarse más allá del bosque. Cuando uno de sus…",
 "a": "Rubén Márquez",
-"im": 0.75
+"im": 0.75,
+"ev": "649bc8e765"
 },
 {
 "k": [
@@ -3840,7 +4275,7 @@
 "r": "La administración de Trump inauguró el año con la captura de Maduro en Venezuela y lo cierra con el bombardeo a instalaciones militares y un astillero en La Habana, duplicando los ataques respecto a 2025 Estados Unidos ataca Cuba",
 "a": "Yuly Jara, Ainhoa Díez",
 "im": 1.0,
-"ev": "4c42fc8ca9",
+"ev": "1fe8b2cbe3",
 "c": 1
 },
 {
@@ -4241,7 +4676,7 @@
 "r": "La protesta, convocada frente al Ministerio de Asuntos Exteriores por la Asamblea Antiimperialista de Madrid, ha mostrado su solidaridad con el pueblo cubano y ha exigido el levantamiento del embargo comercial contra Cuba y sanciones internacionales a Trump y EEUU Trump amenaza con una ofensiva “devastadora” si Cuba responde y abre la puerta a más ataques “si no cambia”",
 "a": "Guillermo Martínez",
 "im": 0.55,
-"ev": "4c42fc8ca9",
+"ev": "1fe8b2cbe3",
 "c": 1
 },
 {
@@ -4448,7 +4883,7 @@
 "i": "ac2a9ce80d",
 "r": "Este vídeo de un bombardeo grabado desde una terraza no es del ataque de Estados Unidos a Cuba en diciembre de 2026, es de octubre de 2024. La búsqueda inversa de algunos fotogramas da como resultado publicaciones de ese momento en Maariv o TRT World y en redes sociales, donde identificaban el suceso como un ataque…",
 "im": 1.05,
-"ev": "4c42fc8ca9"
+"ev": "1fe8b2cbe3"
 },
 {
 "k": [
@@ -4480,7 +4915,7 @@
 "u": "https://es.euronews.com/2026/12/28/ataque-eeuu-cuba-estrategia-trump-sin-invasion-analisis-rogelio-nunez-elcano",
 "i": "72514eef7b",
 "im": 0.25,
-"ev": "4c42fc8ca9"
+"ev": "1fe8b2cbe3"
 },
 {
 "k": [
@@ -5520,7 +5955,7 @@
 "r": "Tras días de constantes rumores sobre una intervención armada y en medio de la asfixia económica impuesta por la Casa Blanca, el ejército estadounidense ha atacado Cuba, donde se han oído explosiones y se ha registrado al menos un herido Estados Unidos ataca Cuba",
 "a": "Icíar Gutiérrez, Diego Larrouy",
 "im": 0.55,
-"ev": "4c42fc8ca9",
+"ev": "1fe8b2cbe3",
 "c": 1
 },
 {
@@ -5879,7 +6314,7 @@
 "r": "Es cierto que China aún no está a la altura de SpaceX y mucho menos de todo Estados Unidos, pero su cadencia de lanzamientos demuestra que tiene claro que quiere hacerles la competencia. Así lo han asegurado varios medios de comunicación de Pakistán, un país aliado de China en temas espaciales. Según APP, hasta el 27…",
 "a": "Azucena Martín",
 "im": 0.8,
-"ev": "4c42fc8ca9"
+"ev": "1fe8b2cbe3"
 },
 {
 "k": [
@@ -5987,7 +6422,8 @@
 "t": "Al menos un muerto y 11 desaparecidos tras el derrumbe de un edificio de viviendas en Leverkusen (Alemania)",
 "u": "https://es.euronews.com/2026/12/28/un-muerto-y-11-desaparecidos-tras-el-derrumbe-de-un-edificio-en-leverkusen",
 "i": "30bb0afcc1",
-"im": 1.5
+"im": 1.5,
+"ev": "5ae4a275cc"
 },
 {
 "k": [
@@ -6263,7 +6699,7 @@
 "r": "Donad Trump amenazó en la noche del domingo a Cuba asegurando que contaba con un plan de fabricación de drones y misiles Trump amenaza con una ofensiva “devastadora” si Cuba responde al bombardeo ilegal y abre la puerta a más ataques “si no cambia”",
 "a": "elDiario.es",
 "im": 0.55,
-"ev": "4c42fc8ca9",
+"ev": "1fe8b2cbe3",
 "c": 1
 },
 {
@@ -6296,7 +6732,7 @@
 "u": "https://es.euronews.com/2026/12/28/trump-anuncia-el-bloqueo-de-los-envios-de-dinero-a-somalia-por-presuntos-vinculos-con-el-t",
 "i": "008d755006",
 "im": 0.6,
-"ev": "4c42fc8ca9"
+"ev": "1fe8b2cbe3"
 },
 {
 "k": [
@@ -6322,7 +6758,8 @@
 "t": "Hallan un arsenal de munición de la Segunda Guerra Mundial en Polonia tras la muerte de un hombre",
 "u": "https://es.euronews.com/2026/12/28/evacuan-a-decenas-de-vecinos-en-polonia-tras-hallar-cerca-de-una-tonelada-de-explosivos",
 "i": "e37a986a5b",
-"im": 1.5
+"im": 1.5,
+"ev": "649bc8e765"
 },
 {
 "k": [
@@ -6879,7 +7316,7 @@
 "u": "https://es.euronews.com/2026/12/27/un-caricom-dividido-pide-a-estados-unidos-abstenerse-de-invadir-cuba",
 "i": "2984e14bb3",
 "im": 0.6,
-"ev": "4c42fc8ca9"
+"ev": "1fe8b2cbe3"
 },
 {
 "k": [
@@ -7999,7 +8436,7 @@
 "u": "https://es.euronews.com/2026/12/27/diaz-canel-asegura-que-cuba-no-se-rendira-ante-una-posible-agresion-militar-de-estados-uni",
 "i": "ff658226ee",
 "im": 0.6,
-"ev": "4c42fc8ca9"
+"ev": "1fe8b2cbe3"
 },
 {
 "k": [
@@ -9372,8 +9809,7 @@
 "u": "https://www.espinof.com/directores-y-guionistas/preguntaron-a-peter-jackson-cual-su-escena-favorita-trilogia-senor-anillos-eligio-que-no-dirigio-no-teniamos-tiempo-para-rodarla",
 "i": "5320a388f0",
 "r": "Convertida en un fenómeno de público ganadora de 17 Oscars, la trilogía de 'El señor de los anillos' es un espectáculo épico repleto de grandes escenas, por lo que elegir cuál es la mejor de todas depende sobremanera del criterio de cada uno. Evidentemente, la opinión de Peter Jackson tiene especial importancia ya que…",
-"a": "Mikel Zorrilla",
-"im": -0.6
+"a": "Mikel Zorrilla"
 },
 {
 "k": [
@@ -9387,8 +9823,7 @@
 "u": "https://www.xataka.com/empresas-y-economia/paradoja-innovacion-europea-mapa-tiene-ciencia-faltan-empresas",
 "i": "144c8daca8",
 "r": "Europa tiene universidades prestigiosas y grandes hallazgos (pasados y presentes) que demuestran el buen hacer de su investigación. Ahora bien, la I+D+i es una cosa y otra muy distinta que esas innovaciones se acaben convirtiendo en empresas punteras. El informe Draghi de 2024 es una losa: casi el 30% de los…",
-"a": "Eva R. de Luis",
-"im": 0.35
+"a": "Eva R. de Luis"
 },
 {
 "k": [
@@ -9399,8 +9834,7 @@
 "d": "2026-12-26T08:57Z",
 "t": "Alerta de aludes en los Alpes: cierres de carretera y el segundo nivel más alto de aviso",
 "u": "https://es.euronews.com/2026/12/26/alerta-de-aludes-en-los-alpes-cierres-de-carretera-y-el-segundo-nivel-mas-alto-de-aviso",
-"i": "82e813d209",
-"im": 0.6
+"i": "82e813d209"
 },
 {
 "k": [
@@ -9413,8 +9847,7 @@
 "d": "2026-12-26T08:47Z",
 "t": "Rusia lanza misiles balísticos contra Kiev tras el fin de la tregua de Navidad",
 "u": "https://es.euronews.com/2026/12/26/rusia-lanza-misiles-balisticos-contra-kiev-tras-el-fin-de-la-tregua-de-navidad",
-"i": "3585d01bb0",
-"im": 0.15
+"i": "3585d01bb0"
 },
 {
 "k": [
@@ -9430,8 +9863,7 @@
 "u": "https://www.3djuegos.com/tv-series/noticias/nivel-detalle-serie-harry-potter-loco-que-solo-escena-recuerdas-mejor-videojuego-ps1-camara-secreta",
 "i": "2dca8fbbf4",
 "r": "No es la primera vez que tengo sospechas de que la serie de Harry Potter de HBO ha decidido beber también de los famosos videojuegos de la franquicia. Hace unos meses, me di cuenta que el diseño de los Cangrejos de Fuego, que nunca habían sido mostrados en las películas, estaban más cercanos a lo visto en La Piedra…",
-"a": "Raquel Cervantes",
-"im": 0.3
+"a": "Raquel Cervantes"
 },
 {
 "k": [
@@ -9444,8 +9876,7 @@
 "u": "https://www.xataka.com/aplicaciones/microsoft-lleva-15-anos-frenando-ssd-windows-11-prepara-su-driver-nvme-nativo-65-velocidad",
 "i": "545548dbc6",
 "r": "Hace más o menos un año, Windows Server añadió la compatibilidad nativa con las operaciones de entrada y salida NVME. Eso es exactamente 14 años después de esta tecnología se lanzara. ¿El resultado? Se redujo el uso de CPU hasta un 47% y mejoró el rendimiento de lectura aleatoria hasta un 78%. De hecho, en ese momento…",
-"a": "Eva R. de Luis",
-"im": 0.35
+"a": "Eva R. de Luis"
 },
 {
 "k": [
@@ -9456,8 +9887,7 @@
 "d": "2026-12-26T08:35Z",
 "t": "Finlandia detecta una nueva presunta incursión aérea rusa tras el derribo de un misil",
 "u": "https://es.euronews.com/2026/12/26/finlandia-detecta-una-nueva-presunta-incursion-aerea-rusa-tras-el-derribo-de-un-misil",
-"i": "3ad682e685",
-"im": 0.6
+"i": "3ad682e685"
 },
 {
 "k": [
@@ -9470,8 +9900,7 @@
 "d": "2026-12-26T08:04Z",
 "t": "EE.UU. aumenta la presión sobre Cuba situando un buque de guerra a pocos kilómetros",
 "u": "https://es.euronews.com/2026/12/26/eeuu-aumenta-la-presion-sobre-cuba-situando-un-buque-de-guerra-a-pocos-kilometros",
-"i": "e83f5305d6",
-"im": 1.05
+"i": "e83f5305d6"
 },
 {
 "k": [
@@ -9487,8 +9916,7 @@
 "u": "https://www.3djuegos.com/juegos/red-dead-redemption-2/noticias/exdesarrollador-gta-5-cree-que-rockstar-lleva-tiempo-trabajando-red-dead-redemption-3-advierte-gran-cambio",
 "i": "ff08742d55",
 "r": "Han pasado 8 años desde que Rockstar nos enamoró con la historia de Arthur Morgan en Red Dead Redemption 2. Desde entonces, la compañía se ha centrado únicamente en sacar adelante GTA 6 y, ahora que se ha lanzado, una parte de la comunidad está debatiendo sobre cuál será su próximo gran proyecto. Rockstar ya confirmó…",
-"a": "Adrián Mira",
-"im": 0.3
+"a": "Adrián Mira"
 },
 {
 "k": [
@@ -9501,8 +9929,7 @@
 "u": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
 "i": "6fe94347cb",
 "r": "Lo advirtió el CERT-EU y se está confirmando: los ciberataques no van a cesar en Navidad, más bien al contrario. En las últimas horas hemos conocido que Ikea ha sufrido un incidente de seguridad (aquí la novedad es el aviso a clientes en España, la brecha está confirmada desde el 17) relativo al sistema de reseñas de…",
-"a": "Eva R. de Luis",
-"im": -0.1
+"a": "Eva R. de Luis"
 },
 {
 "k": [
@@ -9514,8 +9941,7 @@
 "d": "2026-12-26T07:24Z",
 "t": "Desde el 'six seven' hasta 'farmear aura': las expresiones de la jerga juvenil más usadas en 2026",
 "u": "https://es.euronews.com/2026/12/26/desde-el-six-seven-hasta-farmear-aura-las-expresiones-de-la-jerga-juvenil-mas-usadas-en-20",
-"i": "ca0c125f24",
-"im": 0.6
+"i": "ca0c125f24"
 },
 {
 "k": [
@@ -9528,8 +9954,7 @@
 "u": "https://www.xataka.com/historia-tecnologica/casi-todos-pc-90-tenian-boton-turbo-su-funcion-original-era-hacerlos-lentos",
 "i": "0b9d129ce5",
 "r": "Si tienes más de 35 años, posiblemente recuerdes que la mayoría de los PC antiguos tenían un botón llamado 'Turbo'. Este adicional, situado generalmente en la parte frontal de la torre del ordenador, no era un detalle simplemente estético o un recurso de marketing, aunque sí tenía cierta porción de esto último.",
-"a": "Javier Marquez",
-"im": 0.35
+"a": "Javier Marquez"
 },
 {
 "k": [
@@ -9545,7 +9970,6 @@
 "i": "c4be98f8fe",
 "r": "Extraer musgo está prohibido en muchas zonas: crece despacio y es clave en el bosque para formar suelo y retener agua. Además, puede guardar ADN de los animales, plantas y microbios de su entorno. Basta con frotarlo con un bastoncillo para leer esa huella sin dañarlo.",
 "a": "Alejandro Muñoz",
-"im": 0.8,
 "c": 1
 },
 {
@@ -9557,8 +9981,7 @@
 "d": "2026-12-26T07:00Z",
 "t": "El aeropuerto de Filadelfia permite dejar la 'carga emocional' en Navidad",
 "u": "https://es.euronews.com/2026/12/26/el-aeropuerto-de-filadelfia-permite-dejar-el-equipaje-emocional-en-navidad",
-"i": "4badb83d7a",
-"im": -0.3
+"i": "4badb83d7a"
 },
 {
 "k": [
@@ -9573,8 +9996,7 @@
 "d": "2026-12-26T06:45Z",
 "t": "Europa queda rezagada en IA y apuesta por la computación cuántica para recuperar terreno",
 "u": "https://es.euronews.com/2026/12/26/europa-queda-rezagada-en-ia-y-apuesta-por-la-cuantica-para-recuperar-terreno",
-"i": "088d7163eb",
-"im": 0.6
+"i": "088d7163eb"
 },
 {
 "k": [
@@ -12798,23 +13220,6 @@
 "i": "06d002b9e0",
 "r": "La sombra de ‘Jungla de Cristal’ (’Die Hard’) es tan alargada que casi todos los intentos de cine de acción o fabricar estrellas del género quieren pasar por ahí. En ocasiones deberían tener aspiraciones más modestas, más en la línea de ‘Alerta Máxima’ (’Under Siege’), como acaba accidentalmente una película como ‘El…",
 "a": "Pedro Gallego"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política",
-"España"
-],
-"s": "eld",
-"d": "2026-12-24T09:00Z",
-"t": "El Gobierno de Ayuso aprueba otros 426 millones de euros para Quirón y Ribera Salud",
-"u": "https://www.eldiario.es/madrid/gobierno-ayuso-aprueba-426-millones-euros-quiron-ribera-salud_1_13757614.html",
-"i": "bc978a4fa5",
-"r": "El Ejecutivo de Ayuso da luz verde a nuevos pagos millonarios para los gigantes sanitarios y aumenta en casi 46 millones la financiación para la Jiménez Díaz en el último Consejo de Gobierno del año, sin informar sobre ello en la rueda de prensa posterior El Gobierno de Ayuso desiste en 27 litigios con Quirón y acepta pagarle otros 175 millones",
-"a": "África Gelardo Arrebola",
-"c": 1
 },
 {
 "k": [
@@ -17726,17 +18131,6 @@
 },
 {
 "k": [
-"historia"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-22T07:08Z",
-"t": "La princesa saudí Lamia pone el foco en una filantropía que cambia vidas",
-"u": "https://es.euronews.com/2026/12/22/la-princesa-saudi-lamia-pone-el-foco-en-una-filantropia-que-cambia-vidas",
-"i": "835ae5d3a6"
-},
-{
-"k": [
 "tecnologia",
 "ciencia"
 ],
@@ -20513,17 +20907,6 @@
 "r": "Un estudio del Hospital 12 de Octubre comprueba que los tratamientos de anticuerpos contra el virus del Ébola original siguen frenando al nuevo virus asociado al brote activo en República Democrática del Congo y Uganda, que acumula casi 13 000 casos. El hallazgo abre una vía rápida para evaluar tratamientos almacenados para su uso en la emergencia.",
 "a": "SINC",
 "c": 1
-},
-{
-"k": [
-"sociedad"
-],
-"g": [],
-"s": "pj",
-"d": "2026-12-15T09:00Z",
-"t": "El TSJ condena a la Junta a pagar 6.000 euros a una paciente por tardar 257 días en operarla para quitarle la muela del juicio",
-"u": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Castilla-y-Leon/Noticias-Judiciales-TSJ-Castilla-y-Leon/El-TSJ-condena-a-la-Junta-a-pagar-6-000-euros-a-una-paciente-por-tardar-257-dias-en-operarla-para-quitarle-la-muela-del-juicio-",
-"i": "867cd559e6"
 },
 {
 "k": [
