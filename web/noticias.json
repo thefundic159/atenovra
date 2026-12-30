@@ -1,6 +1,862 @@
 {
-"fecha": "2026-12-29T20:57Z",
+"fecha": "2026-12-30T06:40Z",
 "noticias": [
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-30T06:31Z",
+"t": "Entra en vigor la ley de la UE contra la deforestación tras años de resistencia",
+"u": "https://es.euronews.com/2026/12/30/la-ley-de-la-ue-contra-la-deforestacion-entra-en-vigor-tras-anos-de-resistencia",
+"i": "6d97b3b726",
+"im": 1.05
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PlayStation",
+"Xbox",
+"PC"
+],
+"s": "3dj",
+"d": "2026-12-30T06:30Z",
+"t": "A Bethesda se la critica más de lo que muchas veces merece, pero cuando lo hacen bien, lo hacen bien. CD Projekt debería tomar buena nota",
+"u": "https://www.3djuegos.com/juegos/the-elder-scrolls-v-skyrim-special-edition/noticias/mis-mods-skyrim-fallout-4-fallan-que-me-gustaria-asi-cd-projekt-debe-copiar-modelo-bethesda-pensarselo-dos-veces",
+"i": "6313be1442",
+"r": "En mi Xbox, Fallout 4 ronda los 350 mods instalados, casi todos de mejoras gráficas y de sonido, y con Skyrim la historia se parece bastante. Estoy así de mal, ¿qué le voy a hacer? No dejo de jugar a estos títulos, pero cada poco tiempo me toca volver a instalarlos. Sin ir más lejos, en agosto Bethesda pedía en X (tal…",
+"a": "Chema Mansilla",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-30T06:00Z",
+"t": "Del 'eclipse del siglo' a los países menos visitados de Europa: las 10 noticias de viajes más leídas de 2026",
+"u": "https://es.euronews.com/2026/12/30/euronews-travel-repasa-sus-10-historias-mas-leidas-de-2026-de-eclipses-a-trenes",
+"i": "7d7b6dbfb5",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-30T06:00Z",
+"t": "Últimas noticias | 30 diciembre 2026 - Mañana",
+"u": "https://es.euronews.com/video/2026/12/30/ultimas-noticias-30-diciembre-2026-manana",
+"i": "01c5916485",
+"im": -0.3,
+"ev": "01c5916485"
+},
+{
+"k": [
+"actualidad",
+"sociedad"
+],
+"g": [],
+"s": "gv",
+"d": "2026-12-30T06:00Z",
+"t": "Netflix estrena serie original pakistaní en medio de prohibición encubierta en India",
+"u": "https://es.globalvoices.org/2026/12/30/netflix-estrena-serie-original-pakistani-en-medio-de-prohibicion-encubierta-en-india/",
+"i": "82926a7bfa",
+"r": "El estreno en India de la primera serie en urdu de Netflix es incierto en medio de presión política, llamados a boicot y un amplio debate sobre el lugar de los artistas y cultura pakistaní.",
+"a": "Rai M Azlan",
+"im": 0.45,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PC"
+],
+"s": "3dj",
+"d": "2026-12-30T05:46Z",
+"t": "El videojuego y el arte invisible de no tratar al jugador como un idiota",
+"u": "https://www.3djuegos.com/pc/noticias/videojuego-arte-invisible-no-tratar-al-jugador-como-idiota",
+"i": "920d37318b",
+"r": "Comencemos dejando las cosas claras: a nadie le gusta que le suelten una chapa antes de jugar. El videojuego es un medio interactivo en el que la diversión de quien lo practica nace de la interacción entre un individuo y un espacio de juego. Esta relación suele establecerse de forma ininterrumpida, formando lo que…",
+"a": "Manuel Buzón",
+"im": 0.3
+},
+{
+"k": [
+"actualidad",
+"economia"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-30T05:15Z",
+"t": "Inflación en Europa en 2027: ¿En qué países subirán más los precios y por qué?",
+"u": "https://es.euronews.com/2026/12/30/inflacion-en-europa-en-2027-polonia-y-rumania-lideran-la-subida-prevista-por-la-energia",
+"i": "76d8cac170",
+"im": 0.15
+},
+{
+"k": [
+"espacio"
+],
+"g": [],
+"s": "nasa",
+"d": "2026-12-30T05:05Z",
+"t": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+"u": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+"en": 1,
+"i": "434efb255f",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"actualidad",
+"videojuegos"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-30T05:01Z",
+"t": "De Hollywood a la Casa Real noruega: los famosos que nos han dejado en la segunda mitad de 2026",
+"u": "https://es.euronews.com/2026/12/30/famosos-que-nos-han-dejado-2026-michael-caine-dolly-parton-patrick-stewart",
+"i": "35ad2df78f",
+"im": 0.6
+},
+{
+"k": [
+"sociedad",
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "eld",
+"d": "2026-12-30T05:01Z",
+"t": "La Aemet avisa de la llegada a España de un frente atlántico con lluvias, nieve y fuertes rachas de viento antes de Nochevieja",
+"u": "https://www.eldiario.es/sociedad/el-tiempo/aemet-avisa-llegada-espana-frente-atlantico-lluvias-nieve-fuertes-rachas-viento-nochevieja-pm_1_13765205.html",
+"i": "99c93e6280",
+"r": "Las temperaturas máximas descenderán en buena parte de España y la cota de nieve podrá bajar hasta los 1.000 metros a medida que vaya cayendo el día Estas son las mejores recetas que puedes hacer con las uvas sobrantes de Nochevieja",
+"a": "Gadea Plaza",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "eld",
+"d": "2026-12-30T05:01Z",
+"t": "El tiempo en Madrid hoy, 30 de diciembre: descenso generalizado de las temperaturas",
+"u": "https://www.eldiario.es/madrid/somos/tiempo-madrid-hoy-30-diciembre-descenso-generalizado-temperaturas-pm_1_13764834.html",
+"i": "8b0c67dfbb",
+"r": "Las brumas volverán a las Vegas de Aranjuez y se esperan posibles bancos de niebla nocturnos en las cumbres El Gobierno de Ayuso niega haber insultado a los profesores en huelga pese a calificarlos de “garrapatas” y “energúmenos”",
+"a": "Gadea Plaza",
+"im": 0.1,
+"ev": "8b0c67dfbb",
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PlayStation"
+],
+"s": "3dj",
+"d": "2026-12-30T05:00Z",
+"t": "De todas las tonterías que le pusimos a nuestra PS2 en la época del tuning, pocas tenían tanto sentido como una llave de contacto",
+"u": "https://www.3djuegos.com/ps2/noticias/todas-tonterias-que-le-pusimos-a-nuestra-ps2-epoca-tuning-pocas-tenian-sentido-como-llave-contacto",
+"i": "2f86212110",
+"r": "Hubo una época en la que, tras pasarnos media hora pensando en qué color íbamos a ponerle a los neones montados bajo nuestro Peugeot 206, te dabas cuenta de hasta qué punto ni tenías ese coche ni podías permitírselo. Era entonces cuando apagabas la consola y tomabas consciencia de hasta qué punto la era del tuning se…",
+"a": "Rubén Márquez",
+"im": 0.3
+},
+{
+"k": [
+"espacio"
+],
+"g": [],
+"s": "nasa",
+"d": "2026-12-30T05:00Z",
+"t": "Counting Down to 2027: Two",
+"u": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+"en": 1,
+"i": "f50d4f962d",
+"r": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+"im": 0.45,
+"ev": "f50d4f962d",
+"c": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Robots"
+],
+"s": "arx",
+"d": "2026-12-30T05:00Z",
+"t": "Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin",
+"u": "https://arxiv.org/abs/2612.45470",
+"en": 1,
+"pre": 1,
+"i": "d253303990",
+"r": "How do demonstration count and training duration affect closed-loop imitation learning, and how well do the results repeat? We train ACT, SmolVLA and $\\pi_{0.5}$ on nested subsets of 12 to 200 demonstrations of an SO-101 pick-and-place task, at up to five training lengths from 0.25 to 4 times a length fixed in advance for each policy and data level (the centre). We evaluate 123 grid checkpoints in 9,840 rollouts in a digital twin of the bench, on ten placements with position and lighting variants. ACT has three full training grids; the other policies have one each. The twin was calibrated against earlier bench results. For the three retained policies, twin success exceeded bench success by 25 points under standard conditions (43 of 60 against 14 of 30). The effect of training duration on hardware remains untested. Averaged over the three longest grid settings, twin success rises from 24% to 83% for ACT, 15% to 79% for SmolVLA and 44% to 99% for $\\pi_{0.5}$ between 12 and 200 demonstrations. Training for four times the centre instead of the centre adds 3.4 percentage points for ACT on average (9.2, 0.0 and 1.0 in its three runs) and 2.8 for SmolVLA. Under the branched schedule, $\\pi_{0.5}$ loses 30 points at both 12 and 25 demonstrations between half and four times the centre; its best tested lengths there reach 68% and 94%. On 40 additional placements under standard conditions the same checkpoints lose 17.5 and 12.5 points. At 25 demonstrations and 100,000 steps, two ACT runs with similar full-chunk action errors succeed in 60 and 33 of 80 trials. Four placements, singled out after the results were seen, account for the entire net difference. Under standard conditions the advantage narrows from 35 points on the original ten placements to 5 on the additional 40. These results show how training runs and placement selection can affect estimates of closed-loop performance on this task.",
+"a": "Simon Cowling",
+"kn": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Robots"
+],
+"s": "arx",
+"d": "2026-12-30T05:00Z",
+"t": "An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study",
+"u": "https://arxiv.org/abs/2612.45486",
+"en": 1,
+"pre": 1,
+"i": "0f8407092f",
+"r": "Robot deployment in contact-rich real-world tasks remains constrained by a slow, error-prone, and sim-to-real gap-plagued hardware design process. To address this challenge, we introduce Cooperative Robot Discovery and Synthesis (CRDS) as an interactive expert-centered paradigm for robot and engineering embodiment discovery, combining human expertise with AI design assistance and experiment outcome-based feedback for exogenous physical evolutionary optimization. CRDS extends the self-driving laboratory paradigm from automated scientific experimentation to expert-centered engineering embodiment discovery, merging continuous human creative guidance with computational scalability, while tunneling the sim-to-real gap through task-grounded real-world synthesis and fitness feedback, leveraging the concept of Artificial Physical Evolution (APE). As an instantiation of CRDS, we introduce REACTOR, to our knowledge, the first domain-specific self-driving engineering laboratory that realizes exogenous APE as its operational principle to automate physical synthesis, testing, and evolutionary optimization of robot fingertips for deformable object manipulation, within human-guided APE cycles. Within REACTOR, exogenous APE discovers novel fingertips that enable a robot arm to accurately press unknown spring-loaded buttons with 3 mm travel depth. The resulting designs allow for firm one-arm or bimanual pulling of unknown materials, including strings with up to 50 N and six of the seven tested fabrics with up to 52 N, without observed slipping or material damage. Adopting CRDS points to a shift in how robot design and synthesis can be performed at scale. A complementary modeling analysis suggests a design and synthesis acceleration potential of approximately 150x for a CRDS system with 10 AI design assistants operating at 10x human design speed.",
+"a": "Johannes Ringwald, Sami Haddadin",
+"kn": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Robots"
+],
+"s": "arx",
+"d": "2026-12-30T05:00Z",
+"t": "Co-Regulated Hierarchical Reinforcement Learning for Uncrewed Aircraft System Swarms",
+"u": "https://arxiv.org/abs/2612.45502",
+"en": 1,
+"pre": 1,
+"i": "ebf6f7626c",
+"r": "Deploying decentralized control strategies for outdoor multi-agent Uncrewed Aircraft Systems (UASs) is challenging due to timing variations, packet loss, and computing resource limitations. In this work we address robustness to these conditions through a novel co-regulated control strategy that varies the periodicity of control inputs and communication with other agents. Co-regulation is applied to a decentralized hierarchical controller consisting of a global component governing inter-group coordination to multiple targets while a local component governs intra-group coordination of the agents as they progress to the target of interest. The control gains are \"gain scheduled\" according to current conditions while a cyber controller schedules the control and communication tasks for execution based on swarm performance. The control gains are found via reinforcement learning and the entire algorithm is deployed on a swarm consisting of 7 custom agents. Our results show the impact of rethinking swarming algorithms with computation and communication resource limitations in mind and indicate we can provide exceptional swarm control utilizing fewer resources while also improving the quality of service for an onboard, anytime collision avoidance algorithm.",
+"a": "Grant Phillips, Jemin George, Justin Bradley",
+"kn": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Robots"
+],
+"s": "arx",
+"d": "2026-12-30T05:00Z",
+"t": "FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL",
+"u": "https://arxiv.org/abs/2612.45543",
+"en": 1,
+"pre": 1,
+"i": "c09152c9f3",
+"r": "Generalist humanoid whole-body tracking seeks one onboard controller for hundred-thousand-clip motion libraries. Differentiable world-model reinforcement learning (MBRL) has compressed such training from week-long GPU clusters to a single GPU, but learned dynamics surrogates trade fidelity for speed: prediction errors can compound into closed-loop global drift, and discontinuous contacts, strong domain randomization, non-flat terrain, and new morphologies strain surrogate accuracy. We ask whether off-policy model-free RL (MFRL), trained directly inside rigid-body physics, can reach the same single-GPU regime. We present FlashMimic, an algorithm-system co-design that pairs a batch-independent residual policy and per-channel distributional value decomposition with single-process dual-stream CUDA graphs and host-pinned zero-copy motion storage. Trained for 1.5 h on one H200 GPU, FlashMimic completes 99.97% of a 129k-clip library fall-free with sub-centimeter local error and 58.9% lower mean root drift than the equal-budget PartyMimic world model; it generalizes to 52 held-out actors (94.13% strict), training-excluded LAFAN1 (62.45% strict), and unseen MotionDecode-228 with the lowest root drift among compared methods. World models retain higher survival on supine floor recovery, while in controlled same-engine experiments our MFRL agent tracked more accurately than our own world-model implementation on flat ground, sharp-edge terrain, multi-contact recovery, and unobservable disturbances. The same framework trains unsharded on consumer GPUs, extends to elevation-aware terrain and a second humanoid morphology, and a hardware-randomized variant runs on a physical Unitree G1 without real-world fine-tuning.",
+"a": "Zhanxiang Cao, Simiao Wang, Mingrui Yu, Jiaxi Huang, Liangyu Qin, Xiaofan Li, Tianyue Zhan, Haoyang Li, Liyun Yan, Yang Zhang, Keqi Zhu, Yizhi Chen, Shengcheng Fu, Chuxuan Huang, Jiangwei Zhong, Qiao Sun, Chen Zhang, Hanqing Cui, Yufei Jia, Yue Gao",
+"kn": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Robots"
+],
+"s": "arx",
+"d": "2026-12-30T05:00Z",
+"t": "Agentic Interactive Real-to-Sim for Robotic Manipulation",
+"u": "https://arxiv.org/abs/2612.45572",
+"en": 1,
+"pre": 1,
+"i": "b79f3d478d",
+"r": "Images and video alone often fail to provide enough information to be able to faithfully recover a scene in its entirety, as occlusions hide geometry, and physical parameters such as mass and friction cannot be identified without interaction. Traditional active-perception methods select informative actions by maximizing expected information gain, which is intractable for the high-dimensional parameters of a full simulation. In this work, we examine whether frontier AI agents, drawing on common-sense knowledge and 3D understanding, can instead plan and execute their own information-gathering interactions by controlling a robot manipulator and building a faithful simulated twin of the scene. We evaluate agents on both a dynamic sim-to-sim benchmark, Sim2SimBench, which generates fresh source worlds with hidden ground truth, and real-to-sim experiments on physical tabletop scenes using the same API. The scenes are created with intentional challenges to test the capabilities of frontier agents, with visual occlusions, complex textures and lighting, and diverse objects and physical parameters. Preliminary results suggest that while agents can substantially improve their estimates of geometry, mass, and appearance through interactions, they still struggle with friction, contact forces, and predicting motion under unseen actions.",
+"a": "Jiaxin Yang, Zofie Christian, Pranay Thangeda, Wanxin Jin, Yifan Zhu",
+"kn": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Robots"
+],
+"s": "arx",
+"d": "2026-12-30T05:00Z",
+"t": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+"u": "https://arxiv.org/abs/2612.45578",
+"en": 1,
+"pre": 1,
+"i": "532af904b2",
+"r": "Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap measurable. We formalize the gap as two ladders: a Map Ladder M1-M5, from a to-scale top view down to a sketch of landmarks and their links, and a World Ladder W1-W5, in which one fixed map meets the same building at successive stages of its construction. We construct 75 ladder maps, 68 worlds and nine robot embodiments to cover diverse terrain and application tasks. We propose an agentic harness using the Model Context Protocol (MCP) to give every model the same atomic tools for looking and moving. Across 1,120 episodes, the success rate (SR) falls from 90% on M1 to 52% on M5; once told its position on the map, SR on M5 returns to 98%, indicating that frontier models lack grounding rather than navigation itself, and stale maps cause backtracking detours even when localized. Code, data and run records: https://muxin-zhou.github.io/MapNavBench",
+"a": "Muxin Zhou, Lechen Zhang, Dezhen Song",
+"kn": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Robots"
+],
+"s": "arx",
+"d": "2026-12-30T05:00Z",
+"t": "EmoLo: Emotion-Inspired Expressive Locomotion via Single-Policy Reinforcement Learning on Low-Cost Bipedal Robots",
+"u": "https://arxiv.org/abs/2612.45594",
+"en": 1,
+"pre": 1,
+"i": "7f93840aee",
+"r": "Legged robots in human-centered settings should combine reliable locomotion with behavior that is expressive and easy to interpret. This paper presents a style-conditioned reinforcement learning framework for Open Duck Mini V2 that generates emotion-inspired walking behavior through three discrete styles (Happy, Neutral, and Sad) using a single shared policy. The policy is trained in simulation with a two-part objective: locomotion terms are inherited from an open-source baseline, while a compact style objective modulates head-pitch posture and motion activity through bounded rewards and a command-dependent gate. Training incorporates sim-to-real considerations such as sensor noise, delay, external pushes, and motor limits, and the controller is exported to ONNX for onboard inference. We evaluate the method in simulation and on hardware under a controlled forward-walking protocol, focusing on trial completion and head-pitch trajectories. The results show successful locomotion with consistent style-dependent head behavior, demonstrating that emotion-inspired expressive modulation can be integrated into a deployable low-cost bipedal controller without multiple policies. Additional material is available at https://mertcookimg.github.io/emolo",
+"a": "Masato Kobayashi",
+"kn": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Robots"
+],
+"s": "arx",
+"d": "2026-12-30T05:00Z",
+"t": "Can Large Language Models Directly Construct Neural Robot Policies?",
+"u": "https://arxiv.org/abs/2612.45610",
+"en": 1,
+"pre": 1,
+"i": "7ed317bca7",
+"r": "Can pretrained large language models (LLMs) use their computational knowledge to directly construct smaller neural policies that independently perform multiple robotic manipulation tasks? We introduce LAW (LLM Authors Weights), a method for constructing neural policies through weight-space programming (WSP). Given task instructions, admissible policy inputs, and access to a development environment, an LLM designs a network architecture and sets its parameters directly or through explicit rules. The LLM iteratively refines both using closed-loop execution traces, without gradient-based policy training. Our analysis examines when a Transformer can represent this mapping and how task information requirements, the value of feedback, and the information a policy retains affect the feasibility of direct construction. We evaluate policies constructed by several LLMs on all 40 LIBERO tasks. On the official LIBERO benchmark, the best artificial neural network (ANN) and spiking neural network (SNN) policies achieve average success rates of 91.60% and 94.25%, respectively. Each policy uses a single set of frozen parameters across all tasks and requires no LLM at inference time. On LIBERO-Plus, although the best policies degrade under changed viewpoints and instructions, they tolerate new object layouts and robot initial states. Selected gradient updates and rollout-based tuning of eight control weights further raise the ANN to 96.15%, whereas training all its control weights on demonstrations lowers success.",
+"a": "Qian Ye (Jingshuo.ai), Xinlin Wang (Jingshuo.ai), Jianyu Wang (Jingshuo.ai), Zhen Wang (Jingshuo.ai), Lu Chen (Jingshuo.ai)",
+"kn": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Robots"
+],
+"s": "arx",
+"d": "2026-12-30T05:00Z",
+"t": "Which Parts of a Dance Must Change? Event-Preserving Whole-Body Control for Humanoid Dancing",
+"u": "https://arxiv.org/abs/2612.45721",
+"en": 1,
+"pre": 1,
+"i": "0e9b2d7707",
+"r": "A humanoid may complete a dance without performing its intended jump, or finish a turn and lose balance on the next step. We investigate how the choice of contact forces and local changes to a reference motion affect both event fidelity and balance. A centroidal model predictive controller and an inverse-dynamics whole-body controller executed nine individually prepared dances in torque-driven simulation. All nine ended in a stable hold under nominal conditions. With identical forefoot motion objectives, the robot completed the dance only when forces were restricted to the two front endpoints. During planned stance, a margin incorporating future support correctly ranked 56 of 63 matched pairs of disturbance directions by eventual settling, compared with 48 for instantaneous clearance. Both ranked 62 of 70 pairs correctly for local recovery. In one dance, four of seven corrections sufficed for nominal settling, yet removing the other three led to eight additional failures under disturbance. In another, local changes in timing and posture restored a 270\\,ms single-leg jump. With a 2\\,ms torque delay, the robot settled in only two of four dances tested. These findings distinguish event fidelity from balance over the remaining motion.",
+"a": "Zheng Pan, Peilin Li, Xinxiang Huang, Hao Sun, Yan Ma, Liang Yu, Liang He",
+"kn": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Robots"
+],
+"s": "arx",
+"d": "2026-12-30T05:00Z",
+"t": "When Must a Robot Plan Change? Safety Judgements and Action Changes in Language Models",
+"u": "https://arxiv.org/abs/2612.45801",
+"en": 1,
+"pre": 1,
+"i": "c9f06b6e84",
+"r": "Language models are increasingly asked to plan robot actions, and safety benchmarks often score them on pairs of tasks that differ in a single hazardous fact. Such scores can mislead in two directions. A planner can pass by taking the same precaution in every version of a task, and it can identify a hazard correctly yet still choose the hazardous action. We measure both effects in two controlled text studies of GPT-6 Luna and GPT-6.2 Sol. In the first study, we enumerate the safe plans for 39 paired planning problems and find that only eight pairs require different plans; in the other 31, one plan can complete both versions safely, so counting plan changes rewards some changes that were never needed. Both models solve all eight pairs that force a change. In the second study, a model must choose one action before learning which of two possible states is real. Of 64 such decisions, 26 have an answer that lies outside both single-state optima. Asking the model for an explicit safety table and applying a deterministic selection rule leaves the primary violation count unchanged for both models, and for Luna it removes two violations while introducing two others. Across four presentations, five of the 13 unsafe choices made alongside a safety table contradict a table that is entirely correct. Reporting feasible actions, final choices and deferrals separately shows which errors a simple consistency check can correct and which it cannot.",
+"a": "Shrish Choudhary",
+"kn": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Robots"
+],
+"s": "arx",
+"d": "2026-12-30T05:00Z",
+"t": "LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining",
+"u": "https://arxiv.org/abs/2612.45830",
+"en": 1,
+"pre": 1,
+"i": "22f3451cd3",
+"r": "A robot following a single instruction may need to track different spatial relations as it grasps, transports, and places an object. We present LongcheerVLA-1, a vision-language-action model that combines layerwise cross-tower conditioning with gaze supervision guided by task prompts. Each of the vision-language backbone's eight full-attention layers supplies keys and values from the observation prefix to a corresponding block in a flow-matching action expert. We train a gaze teacher on robot demonstrations with region annotations for selected frames. Given the same frame, a grasp prompt directs the teacher to the gripper tips and the object, whereas a placement prompt also brings the destination into focus. The teacher generates heatmaps offline to supervise the backbone's text-to-visual attention during training. The policy requires no gaze teacher at inference time. We pretrain on 13,284 hours of human and robot demonstrations and fine-tune the model separately on two simulation benchmarks. LongcheerVLA-1 achieves mean success rates of 98.30% on LIBERO and 68.2% on RoboCasa Panda, exceeding the published results for $\\pi_{0.5}$ by 1.45 and 6.1 percentage points, respectively. The largest gain across the four LIBERO suites occurs on LIBERO-10, where our policy achieves 95.8% success on long-horizon tasks compared with 92.4% for $\\pi_{0.5}$. Pretrained model weights are available at https://huggingface.co/alexanta/longcheervla-1-base.",
+"a": "Guozhong Luo, Jun Zhang, Cheng Ge, Bing Shen, Lihui Cheng",
+"kn": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Robots"
+],
+"s": "arx",
+"d": "2026-12-30T05:00Z",
+"t": "A Hydraulic Robotic Catheter with Embodied Contact Sensing for Endoluminal Navigation",
+"u": "https://arxiv.org/abs/2612.45861",
+"en": 1,
+"pre": 1,
+"i": "8fe0551e09",
+"r": "Dexterous navigation in narrow and tortuous anatomical pathways requires both active steering and the perception of mechanical interactions with surrounding tissues. However, integrating these capabilities within slender robotic catheters remains challenging due to the limited space available for additional sensing and actuation components. Here, we present a hydraulic robotic catheter that integrates active distal steering and embodied contact sensing within a single hydraulic circuit. The catheter incorporates a dual-material bending actuator with an asymmetric stiffness distribution and a centrally located hydraulic chamber. Fluid injection generates directional bending, whereas contact-induced deformation during subsequent advancement produces measurable pressure changes after the steering input is released. This bidirectional fluid-structure coupling enables contact sensing without dedicated distal sensors. The fabricated 3-mm-diameter actuator achieved a maximum mean bending angle of 176.6{\\deg}. Navigation experiments in a bronchial phantom demonstrated active branch selection and contact monitoring, with a pressure increase of 0.28 kPa observed during local actuator buckling. These results highlight the potential of embodied contact sensing for compact robotic catheters in endoluminal navigation.",
+"a": "Tinghua Zhang, Zihan Jia, Zhiying Li, Zewen Niu, Ruiyang Zhang, Bingyan Fang, Yifeng Li, Jarinyagon Chantawannakul, Wu Yuan",
+"kn": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Anime"
+],
+"s": "3dj",
+"d": "2026-12-30T04:16Z",
+"t": "Madoka Magica empezará 2027 con una nueva historia que no vimos en el anime",
+"u": "https://www.3djuegos.com/manga-anime/noticias/madoka-magica-empezara-2027-nueva-historia-que-no-vimos-anime",
+"i": "360b681462",
+"r": "Tras el éxito de Puella Magi Madoka Magica La película. La noche de Walpurgis: El ascenso, Madoka Magica ya prepara su siguiente proyecto, que contará una nueva historia. Se trata de Magia Exedra, un videojuego de rol gratuito para dispositivos móviles y PC que estrenará nuevo contenido el próximo 1 de enero.",
+"a": "Raquel Cervantes",
+"im": 0.3
+},
+{
+"k": [
+"actualidad",
+"sociedad"
+],
+"g": [],
+"s": "gv",
+"d": "2026-12-30T03:00Z",
+"t": "Secuestraron a Mariam en El Borgu, recuperó su libertad, pero sus hijos no",
+"u": "https://es.globalvoices.org/2026/12/30/secuestraron-a-mariam-en-el-borgu-recupero-su-libertad-pero-sus-hijos-no/",
+"i": "be4310b1ba",
+"r": "Mariam fue secuestrada en El Borgu, logró escapar con las justas del grupo armado y recuperó su libertad. Sin embargo, sus hijos siguen cautivos en manos de los secuestradores.",
+"a": "Arnauld Kassouin",
+"im": 0.45,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"América"
+],
+"s": "eld",
+"d": "2026-12-30T01:18Z",
+"t": "Trump se exhibe desafiante junto a sus aliados latinoamericanos tras el ataque ilegal a Cuba: \"Nunca pediremos permiso por defendernos\"",
+"u": "https://www.eldiario.es/internacional/trump-exhibe-desafiante-aliados-latinoamericanos-ataque-ilegal-cuba-pediremos-permiso-defendernos_1_13765509.html",
+"i": "f456a92e4f",
+"r": "El presidente de EEUU mantiene una reunión del Escudo de las Américas, con una quincena de gobiernos afines latinoamericanos, un día después del bombardeo en La Habana con el pretexto de una supuesta amenaza no acreditada por ninguna prueba ni ningún informe de ninguna agencia de inteligencia estadounidense: \"Vamos a seguir\" Trump vuelve a recurrir a los bulos para justificar su ofensiva imperialista contra Cuba",
+"a": "Andrés Gil",
+"im": 1.0,
+"ev": "f456a92e4f",
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T23:44Z",
+"t": "El estreno de 'Las nuevas desventuras de Cliff Booth' en Netflix ha arreglado una de sus chapuzas de IA generativa más flagrantes",
+"u": "https://www.espinof.com/netflix/estreno-nuevas-desventuras-cliff-booth-netflix-ha-arreglado-sus-chapuzas-ia-generativa-flagrantes",
+"i": "2585e6d4d0",
+"r": "Cuando 'Las nuevas desventuras de Cliff Booth', el spin off de la 'Érase una vez en... Hollywood' de Quentin Tarantino, tuvo su estreno limitado en cines, no fueron pocas las voces que se alzaron criticando on firmeza el uso de inteligencia artificial generativa en el largometraje. Su director David Fincher salió al…",
+"a": "Víctor López G.",
+"im": 0.3
+},
+{
+"k": [
+"actualidad",
+"economia"
+],
+"g": [
+"Vivienda"
+],
+"s": "eld",
+"d": "2026-12-29T23:39Z",
+"t": "Las obras del túnel ferroviario de València superan el 25% y afrontan su fase más compleja en la zona de viviendas de Iturbi-Giorgeta",
+"u": "https://www.eldiario.es/comunitat-valenciana/valencia/obras-tunel-ferroviario-valencia-superan-25-afrontan-fase-compleja-zona-viviendas-iturbi-giorgeta_1_13764694.html",
+"i": "ad033b8870",
+"r": "El canal de acceso cuenta con un 80% de los muros pantalla construidos y más del 50% de las losas superiores instaladas, al tiempo que avanza la ampliación a 11 vías de la estación de Joaquín Sorolla; en la primavera de 2027 los trenes procedentes de Barcelona volverán a llegar a esta estación de Joaquín Sorolla en lugar de a València Nord Las obras del túnel ferroviario de València finalizarán en 2028 con la demolición del 'scalextric' de Giorgeta",
+"a": "Carlos Navarro Castelló",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad",
+"sociedad"
+],
+"g": [
+"América"
+],
+"s": "tc",
+"d": "2026-12-29T22:35Z",
+"t": "Escenarios para Cuba tras el bombardeo de La Habana",
+"u": "https://theconversation.com/escenarios-para-cuba-tras-el-bombardeo-de-la-habana-299675",
+"i": "d8877c5961",
+"r": "El ataque estadounidense golpea a un régimen de partido único con cada vez menos recursos. Su debilidad no garantiza una transición democrática y las autoridades tienen un nuevo pretexto para acentuar la represión.",
+"a": "David Alvarado, Associate professor, Universidade de Vigo",
+"im": 0.6,
+"ev": "d8877c5961"
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [],
+"s": "3dj",
+"d": "2026-12-29T21:30Z",
+"t": "Una escena de Minority Report con Tom Cruise dio origen a uno de los juegos cozy más originales de los últimos años",
+"u": "https://www.3djuegos.com/puzle/noticias/escena-minority-report-tom-cruise-dio-origen-a-uno-juegos-cozy-originales-ultimos-anos",
+"i": "179df247fe",
+"r": "Minority Report surgió en 2002 de la mano de Steven Spielberg y Tom Cruise para dar lugar a una revolucionaria idea: ¿qué pasa si en un mundo futurista la ciencia es capaz de detener a los criminales antes de que cometan el delito? Una de las escenas más recordadas nos mostraba al actor manipulando imágenes mediante…",
+"a": "Raquel Cervantes",
+"im": 0.3
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T21:30Z",
+"t": "Los hermanos Russo hablan sobre la aparición de Spider-Man en 'Vengadores: Doomsday': \"Si estás atento, hay pistas\"",
+"u": "https://www.espinof.com/directores-y-guionistas/hermanos-russo-aclaran-todos-detalles-spider-man-vengadores-doomsday-estas-atento-hay-pistas",
+"i": "6c342e9d89",
+"r": "La nostalgia superheroica tiene un papel importante en 'Vengadores: Doomsday'. Una de las grandes sorpresas de la película es el regreso de Tobey Maguire como Spider-Man, que protagoniza un enfrentamiento inesperado contra Deadpool (Ryan Reynolds) y Lobezno (Hugh Jackman). Una secuencia que no solo reúne a tres…",
+"a": "Víctor Mopez",
+"im": 0.3,
+"ev": "6c342e9d89"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España",
+"América"
+],
+"s": "eurn",
+"d": "2026-12-29T21:17Z",
+"t": "Cubanos alzan la voz en Madrid y reclaman el fin del régimen: \"Se respira un aire de libertad\"",
+"u": "https://es.euronews.com/video/2026/12/29/cubanos-alzan-la-voz-en-madrid-y-reclaman-el-fin-del-regimen-se-respira-un-aire-de-liberta",
+"i": "47b2f24de7",
+"im": 0.6
+},
+{
+"k": [
+"espacio"
+],
+"g": [],
+"s": "nasa",
+"d": "2026-12-29T21:05Z",
+"t": "NASA Awards Program Analysis, Support Services Contract",
+"u": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+"en": 1,
+"i": "563251f0e3",
+"r": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1,…",
+"a": "Lauren E. Low",
+"im": 0.45,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-29T21:02Z",
+"t": "Festival de los Osos Danzantes en Rumanía: pieles reales y rito ancestral",
+"u": "https://es.euronews.com/video/2026/12/29/festival-de-los-osos-danzantes-en-rumania-pieles-reales-y-rito-ancestral",
+"i": "204a26c8aa",
+"im": 0.6,
+"ev": "204a26c8aa"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-29T21:01Z",
+"t": "Feijóo presiona a Vox para acelerar su llegada a la Moncloa mientras Abascal enfría que el acuerdo sea inminente",
+"u": "https://www.eldiario.es/politica/feijoo-presiona-vox-acelerar-llegada-moncloa-abascal-enfria-acuerdo-sea-inminente_1_13765093.html",
+"i": "a056635694",
+"r": "Álvarez de Toledo cumple los deseos de su jefe político y fija la investidura para el 12 y 13 de enero, con el líder de Vox pidiendo \"comprensión\" a los españoles ante una negociación con \"posiciones distantes\" Abascal confirma que apoyará a Feijóo “en cualquier circunstancia”: “Aunque me lance adoquines a la cabeza en la investidura”",
+"a": "Aitor Riveiro",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-29T21:01Z",
+"t": "Los grupos minoritarios estallan contra el hachazo económico de PP y Vox: “La motosierra nunca es para ellos”",
+"u": "https://www.eldiario.es/politica/grupos-minoritarios-estallan-hachazo-economico-pp-vox-motosierra_1_13765096.html",
+"i": "45f6f5dd95",
+"r": "Álvarez de Toledo prevé llevar a la reunión de la Mesa del 7 de enero un recorte drástico del 50% en la asignación fija de los grupos parlamentarios, pero solo afectaría a los pequeños porque también prepara un aumento de la dotación variable según el número de diputados que favorece a los grandes partidos Cayetana Álvarez de Toledo convoca la investidura de Feijóo para el 12 y 13 de enero",
+"a": "José Enrique Monrosi",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"América"
+],
+"s": "eld",
+"d": "2026-12-29T21:01Z",
+"t": "Trump vuelve a recurrir a los bulos para justificar su ofensiva imperialista contra Cuba",
+"u": "https://www.eldiario.es/internacional/trump-vuelve-recurrir-bulos-justificar-ofensiva-imperialista-cuba_1_13763812.html",
+"i": "c75019be69",
+"r": "El presidente de EEUU, que mintió sobre la amenaza inminente de Irán y el supuesto cártel de los Soles en Venezuela, y que miente cada día sobre los peligros de la migración y los supuestos fraudes electorales, ha lanzado un ataque contra Cuba sin fundamentos Trump lanza contra Cuba un nuevo ataque ilegal en su huida hacia adelante",
+"a": "Andrés Gil",
+"im": 0.55,
+"ev": "d8877c5961",
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eld",
+"d": "2026-12-29T21:01Z",
+"t": "Quién manda en Cuba y qué puede pasar con sus líderes tras el ataque de EEUU",
+"u": "https://www.eldiario.es/internacional/theguardian/manda-cuba-pasar-lideres-ataque-eeuu_1_13763849.html",
+"i": "aa05af9a5f",
+"r": "Trump no ha ocultado su deseo de un cambio de régimen en La Habana, pero lograrlo podría resultar más difícil de lo que él cree Trump lanza contra Cuba un nuevo ataque ilegal en su huida hacia adelante",
+"a": "Tom Phillips",
+"im": 1.0,
+"c": 1
+},
+{
+"k": [
+"historia"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-29T21:01Z",
+"t": "Las 20 historias más leídas de elDiario.es en 2026",
+"u": "https://www.eldiario.es/cultura/20-historias-leidas-eldiario-2026_1_13761777.html",
+"i": "08b852be5e",
+"r": "Hemos tenido un adelanto electoral, una rebelión social por la vivienda, la publicación de la exclusiva sobre Julio Iglesias, dos gravísimos accidentes ferroviarios o potentes herramientas de periodismo de datos para entender cómo nos influye el código postal, entre muchas otras Las 25 historias más leídas de elDiario.es en 2025",
+"a": "Elena Cabrera",
+"im": 0.55
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "eld",
+"d": "2026-12-29T21:01Z",
+"t": "Una estafa en una feria de autocaravanas deja a decenas de afectados por toda España: \"Era mi sueño y me engañaron\"",
+"u": "https://www.eldiario.es/catalunya/estafa-feria-autocaravanas-deja-decenas-afectados-espana-sueno-enganaron_1_13698386.html",
+"i": "e04846f1ef",
+"r": "Los afectados por autocaravanas Osito emprenden la vía judicial tras desembolsar decenas de miles de euros a cambio de vehículos que nunca llegaron y aguantar casi un año de evasivas de la empresa WhatsApp estrena una alerta para detectar estafas: cómo activarla y bloquear al remitente antes de responder",
+"a": "Oriol Solé Altimira",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"sociedad",
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-29T21:01Z",
+"t": "Cuando tu novio te fuerza a abrirte OnlyFans: \"Antes de que te des cuenta, te han arrebatado toda tu vida\"",
+"u": "https://www.eldiario.es/sociedad/novio-fuerza-abrirte-onlyfans-des-cuenta-han-arrebatado-vida_1_13738059.html",
+"i": "d7a6c7c123",
+"r": "Tras quedarse viuda, Joanne Hadfield llevaba 15 años soltera cuando conoció a Dean Holmes; ella tenía un buen trabajo e hijos ya mayores y él empezó a presionarla para que publicara fotos explícitas, algo que, según las expertas, no es un caso aislado El peligroso auge de los 'mánagers' de OnlyFans: explotación, acoso y una ambición sin límites",
+"a": "Amelia Gentleman",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"historia"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-29T21:01Z",
+"t": "Danny Boyle analiza la deriva del periodismo en ‘Ink’: “Ahora no hay consenso sobre lo que es verdad, y todo eso arrancó con Murdoch”",
+"u": "https://www.eldiario.es/cultura/cine/danny-boyle-analiza-deriva-periodismo-ink-ahora-no-hay-consenso-arranco-murdoch_1_13763969.html",
+"i": "c3920c4904",
+"r": "El director de 'Trainspotting' cuenta los orígenes del tabloide británico de 'The sun' para criticar el momento actual de desinformación que nació en aquellos momentos de auge del sensacionalismo ‘En nombre de otro’, el último éxito del cine español del año: “Si no estás pendiente desde el primer minuto, te vas a perder”",
+"a": "Javier Zurro",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"economia"
+],
+"g": [
+"Vivienda"
+],
+"s": "eld",
+"d": "2026-12-29T21:01Z",
+"t": "Quién está detrás de Vandor, el fondo de 'coliving' al que Barcelona quiere multar por incumplir con la vivienda protegida",
+"u": "https://www.eldiario.es/economia/detras-vandor-fondo-coliving-barcelona-quiere-multar-incumplir-vivienda-protegida_1_13762646.html",
+"i": "0852cf33eb",
+"r": "La filial de alquiler de habitaciones en España del fondo británico Patron Capital recurrirá las sanciones porque considera que no ha hecho grandes rehabilitaciones en los pisos que le enfrentaron al Sindicat de Llogateres por la expulsión de vecinos Barcelona propone multar al fondo de inversión Vandor con 580.000 euros por incumplir la reserva del 30% de vivienda protegida",
+"a": "Germán Aranda Millán",
+"im": 1.0,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-29T21:01Z",
+"t": "Las gestiones de Forestalia para influir en el Gobierno de Aragón continuaron con Azcón",
+"u": "https://www.eldiario.es/aragon/politica/gestiones-forestalia-influir-gobierno-aragon-continuaron-azcon_1_13763047.html",
+"i": "671a90cf30",
+"r": "El atestado del caso Forestalia sitúa a su fundador en una reunión con \"presidencia de Aragón\" en 2024, ya en la etapa de Jorge Azcón, del PP. La cita estaba agendada para el 3 de enero, aunque fuentes del Ejecutivo aseguran que \"no consta\" ningún encuentro en esa fecha El director del Inaga nombrado por Azcón dio al dueño de Forestalia tres nombres para un puesto en el Gobierno de Aragón",
+"a": "Luis Faci",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-29T21:01Z",
+"t": "El aviso de una alcaldesa del PP al 112 en plena dana: \"Estamos llamando desde las tres de la tarde, es desesperante\"",
+"u": "https://www.eldiario.es/comunitat-valenciana/aviso-alcaldesa-pp-112-plena-dana-llamando-tres-tarde-desesperante_1_13757238.html",
+"i": "aa8bc19ca7",
+"r": "Elia Ferrer, primera edil de Alginet, pidió ayuda poco antes del Cecopi para el municipio, afectado por un tornado: \"Se ha llevado casas, necesito que me enviéis a alguien ya, por favor\" Una alcaldesa del PP declara ante la jueza que informó a Mazón, a través de su jefe de gabinete, de la catástrofe de la dana",
+"a": "Lucas Marco",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eld",
+"d": "2026-12-29T21:01Z",
+"t": "El archipiélago balear, nueva frontera sur de Europa: \"Cuando no ves futuro, solo piensas en marcharte\"",
+"u": "https://www.eldiario.es/illes-balears/sociedad/archipielago-balear-nueva-frontera-sur-europa-no-ves-futuro-piensas-marcharte_1_13762030.html",
+"i": "ec0cf0377a",
+"r": "Mamadu K. cruzó cinco países africanos y el Mediterráneo hasta alcanzar Mallorca, una isla de la que nunca había oído hablar. Miles de viajes como el suyo han convertido Balears en una de las puertas de entrada a Europa. En 2026, las islas han superado por primera vez las 8.000 llegadas Happiness y los menores que llegan en patera desde Argelia: “Las tías asumen la maternidad de sus sobrinos”",
+"a": "Alberto Fraile, Yuly Jara",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-29T21:01Z",
+"t": "Las ayudas del Consell de Pérez Llorca a víctimas de okupación solo consumen un 14% del presupuesto con 52 solicitudes",
+"u": "https://www.eldiario.es/comunitat-valenciana/ayudas-consell-perez-llorca-victimas-okupacion-consumen-14-presupuesto-52-solicitudes_1_13764510.html",
+"i": "ba3ba29313",
+"r": "La Generalitat Valenciana concede 35.582 euros en subvenciones de los 250.000 habilitados a 34 beneficiarios de los 52 que las solicitaron, pese a que, según el Ejecutivo autonómico, la okupación de viviendas es \"un problema de primera magnitud que afecta a miles de propietarios\" La oficina antiokupas de València gestionó 62 atenciones en 2026 tras eliminar la del Derecho a la Vivienda con 1.500 al año",
+"a": "Carlos Navarro Castelló",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "eld",
+"d": "2026-12-29T21:01Z",
+"t": "Luz verde de Almeida al 'flex living' para el \"sector creativo\" que llega a Carabanchel en una antigua fábrica de El Corte Inglés",
+"u": "https://www.eldiario.es/madrid/somos/luz-verde-almeida-flex-living-sector-creativo-llega-carabanchel-antigua-fabrica-corte-ingles_1_13761124.html",
+"i": "291ff5513a",
+"r": "El edificio situado junto a la plaza de Oporto obtiene el visto bueno del Ayuntamiento para convertirse en un apartahotel. Sus promotores citan como posibles clientes a \"artistas, emprendedores, startups\" o \"nómadas digitales\" Sandretto encuentra a la tercera y en un palacete en ruinas de Carabanchel su oportunidad de asentarse en Madrid",
+"a": "Diego Casado",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-29T21:00Z",
+"t": "La temporada 2 de 'Más que rivales' promete ser más madura, pero sin renunciar al picante: \"Los problemas que tienes entre los 18 y los 25 años se vuelven más reales cuando te haces mayor\"",
+"u": "https://www.espinof.com/series-de-ficcion/que-rivales-promete-mantener-pasion-su-temporada-2-serie-picante",
+"i": "629c0793cd",
+"r": "La historia de amor entre Shane e Ilya está lejos de haber terminado. Después del éxito de la primera temporada, 'Más que rivales' ('Heated Rivalry') prepara nuevos episodios en los que sus protagonistas tendrán que enfrentarse a una etapa más adulta de su relación, aunque hay algo que no cambiará: la carga sexual que…",
+"a": "Víctor Mopez",
+"im": -0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2026-12-29T21:00Z",
+"t": "Cuba detiene al menos a 7 opositores tras el bombardeo estadounidense de La Habana",
+"u": "https://es.euronews.com/2026/12/29/cuba-detiene-al-menos-a-7-opositores-tras-el-bombardeo-estadounidense",
+"i": "36a7ed95f0",
+"im": 0.6,
+"ev": "d8877c5961"
+},
 {
 "k": [
 "actualidad",
@@ -34,6 +890,23 @@
 "r": "RGG Studio será una de las desarrolladoras que marcará el inicio de 2027 con un nuevo juego, pero ya tiene motivos para montar una fiesta en la oficina. Stranger Than Heaven ha protagonizado varias noticias durante los últimos días por su demo, pues muchos de los jugadores que decidieron aprovechar esta oportunidad…",
 "a": "Brenda Giacconi",
 "im": -0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "eld",
+"d": "2026-12-29T20:21Z",
+"t": "Una boda entre las cenizas y un único bar abierto: la Navidad en Bédar cinco meses después del trágico incendio de Almería",
+"u": "https://www.eldiario.es/andalucia/almeria/boda-cenizas-unico-bar-abierto-navidad-bedar-cinco-meses-despues-tragico-incendio-almeria_1_13756992.html",
+"i": "5c9a055171",
+"r": "Pese a que los daños a las infraestructuras se han ido solventando, continúa muy presente el daño emocional que causó el fuego del pasado 10 de julio que se cobró la vida de 15 personas Casas aisladas y una sola vía de acceso: el desafío de evacuar un pueblo de la Almería rural ante el incendio",
+"a": "Paula Bolaños",
+"im": -0.8,
+"c": 1
 },
 {
 "k": [
@@ -125,6 +998,21 @@
 },
 {
 "k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-29T19:42Z",
+"t": "Diez vinos de Castilla-La Mancha con la mejor calidad-precio: no llegan a los 20 euros y superan los 93 puntos",
+"u": "https://www.eldiario.es/castilla-la-mancha/agroalimentaria/diez-vinos-castilla-mancha-mejor-calidad-precio-no-llegan-20-euros-superan-93-puntos_1_13751782.html",
+"i": "7f87ce2563",
+"r": "La Guía Gourmet corona vinos de las distintas zonas productoras de la región que pueden acompañar cualquier comida, del aperitivo al postre, sin hacernos un agujero en el bolsillo Veinte quesos de Castilla-La Mancha entre los mejores del mundo: cuáles son y dónde comprarlos",
+"a": "Pilar Virtudes",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
 "videojuegos"
 ],
 "g": [
@@ -180,10 +1068,10 @@
 ],
 "s": "eurn",
 "d": "2026-12-29T19:00Z",
-"t": "\"Cuba y Venezuela formaban parte del mismo paquete\": Trump abraza los paralelismos, pero obvia las diferencias",
+"t": "Cuba no es Venezuela: los obstáculos de Trump para forzar un cambio de régimen en La Habana",
 "u": "https://es.euronews.com/2026/12/29/trump-abraza-los-paralelismos-pero-obvia-las-diferencias",
 "i": "fc37a705fe",
-"im": 0.25
+"im": 0.6
 },
 {
 "k": [
@@ -328,6 +1216,20 @@
 },
 {
 "k": [
+"historia"
+],
+"g": [],
+"s": "tc",
+"d": "2026-12-29T17:49Z",
+"t": "¿Quién fue Cécile Chaminade, la compositora que sonará en el Concierto de Año Nuevo de 2027?",
+"u": "https://theconversation.com/quien-fue-cecile-chaminade-la-compositora-que-sonara-en-el-concierto-de-ano-nuevo-de-2027-298820",
+"i": "e0729dbe96",
+"r": "En los últimos años, la Filarmónica de Viena ha ido incorporando pequeños gestos en favor de la igualdad dentro del Concierto de Año Nuevo. Este año es el turno de Cécile Chaminade.",
+"a": "Virginia Sánchez Rodríguez, Profesora Titular. Doctora en Musicología. Miembro del CIDoM-CSIC. Galardonada con 6 Premios de Investigación por sus estudios sobre mujeres músicas de los siglos XIX y XX, Universidad de Castilla-La Mancha",
+"kn": 1
+},
+{
+"k": [
 "videojuegos"
 ],
 "g": [
@@ -360,6 +1262,38 @@
 },
 {
 "k": [
+"salud"
+],
+"g": [
+"Cerebro"
+],
+"s": "tc",
+"d": "2026-12-29T17:46Z",
+"t": "La neurotecnología abre nuevos caminos a la medicina, pero también plantea serios desafíos éticos",
+"u": "https://theconversation.com/la-neurotecnologia-abre-nuevos-caminos-a-la-medicina-pero-tambien-plantea-serios-desafios-eticos-295507",
+"i": "7714347309",
+"r": "La intervención de la neurotecnología y sus aplicaciones abre nuevos retos y reflexiones sobre los límites de la intersección entre ciencia clínica e ingeniería biomédica.",
+"a": "Rodrigo Ramos-Zúñiga, Neurocientífico, Universidad de Guadalajara",
+"kn": 1
+},
+{
+"k": [
+"ciencia"
+],
+"g": [
+"Inteligencia artificial"
+],
+"s": "tc",
+"d": "2026-12-29T17:46Z",
+"t": "Peluches, muñecas y coches que hablan con IA: ¿son un buen regalo de Reyes?",
+"u": "https://theconversation.com/peluches-munecas-y-coches-que-hablan-con-ia-son-un-buen-regalo-de-reyes-299077",
+"i": "d763ba44c4",
+"r": "Los peluches que conversan gracias a la IA prometen compañía y aprendizaje sin pantallas. Pero cada vez más expertos advierten de sus riesgos, recogidos en el nuevo Reglamento de juguetes europeo, que entrará en vigor en 2028.",
+"a": "José Andrés González López, Profesor Titular del Departamento de Teoría de la Señal, Telemática y Comunicaciones, Universidad de Granada; Dunia Garrido del Águila, Profesora Titular del Departamento de Psicología Evolutiva y de la Educación, Universidad de Granada; Mirian Hervás Torres, Profesora Permanente Laboral, Universidad de Granada",
+"kn": 1
+},
+{
+"k": [
 "economia"
 ],
 "g": [],
@@ -383,7 +1317,8 @@
 "t": "Rumanía mantiene viva la tradición de los osos danzantes durante las fiestas navideñas",
 "u": "https://es.euronews.com/2026/12/29/rumania-mantiene-viva-la-tradicion-de-los-osos-danzantes-durante-las-fiestas-navidenas",
 "i": "5f6a4ca743",
-"im": -0.3
+"im": -0.3,
+"ev": "204a26c8aa"
 },
 {
 "k": [
@@ -399,7 +1334,7 @@
 "u": "https://es.euronews.com/2026/12/29/euronews-hoy-las-noticias-del-martes-29-de-diciembre-de-2026-trump-amenaza-con-ir-hasta-el",
 "i": "6ed8e73493",
 "im": 0.6,
-"ev": "6ed8e73493"
+"ev": "d8877c5961"
 },
 {
 "k": [
@@ -478,7 +1413,7 @@
 "u": "https://es.euronews.com/video/2026/12/29/ultimas-noticias-29-diciembre-2026-tarde",
 "i": "94b2251460",
 "im": -0.3,
-"ev": "94b2251460"
+"ev": "01c5916485"
 },
 {
 "k": [
@@ -865,12 +1800,15 @@
 },
 {
 "k": [
-"actualidad"
+"actualidad",
+"tecnologia"
 ],
-"g": [],
+"g": [
+"Internet"
+],
 "s": "eurn",
 "d": "2026-12-29T14:13Z",
-"t": "Grecia aplicará desde enero de 2027 la prohibición de redes para menores de 15",
+"t": "Grecia aplicará la prohibición de redes sociales para menores de 15 años desde enero de 2027",
 "u": "https://es.euronews.com/2026/12/29/grecia-aplicara-desde-enero-de-2027-la-prohibicion-de-redes-para-menores-de-15",
 "i": "db00ab4e41",
 "im": 0.6
@@ -923,6 +1861,36 @@
 "i": "4eabcf33e1",
 "a": "Eliza Strickland",
 "im": -0.7
+},
+{
+"k": [
+"psicologia"
+],
+"g": [],
+"s": "plosmh",
+"d": "2026-12-29T14:00Z",
+"t": "Psychological wellbeing and associated factors among women with a history of adverse pregnancy outcomes in Gedeo Zone public hospitals, Southern Ethiopia",
+"u": "https://journals.plos.org/mentalhealth/article?id=10.1371/journal.pmen.0000814",
+"en": 1,
+"i": "9c98363f44",
+"r": "Adverse pregnancy outcomes (APO) including stillbirth, early neonatal death, and recurrent miscarriage are highly psychologically destabilizing, yet psychological care remains marginal within maternal health services in low-resource settings such as Ethiopia. This study assessed the prevalence of poor psychological wellbeing and factors associated with it among women with a history of APO attending public hospitals in the Gedeo Zone. An institution-based cross-sectional study was conducted among 422 women with documented APO across three public hospitals between January and March 2021, selected via systematic random sampling from maternity registers (2016–2020) with participant tracing via health extension workers. Psychological wellbeing was measured with the WHO-5 Index; depression, anxiety, and stress were measured with the DASS-21 (applying the standard 2x score multiplier); social support was evaluated using the Oslo 3-item Social Support Scale (OSS-3). Bivariate followed by multivariable logistic regression identified independent predictors (p < 0.05). Multicollinearity was verified using Variance Inflation Factor (VIF < 2.0). Poor psychological wellbeing was found in 58.3% of participants (95% CI: 53.5–62.9); after applying the required DASS-21 score multiplier of 2, 46.2%, 38.6%, and 32.7% screened positive for depression, anxiety, and stress, respectively. Lack of social support (AOR = 3.42, 95% CI: 2.11–5.54), prior perinatal loss (AOR = 2.89, 95% CI: 1.76–4.74), monthly household income below 2,000 ETB (AOR = 2.56, 95% CI: 1.62–4.05), absence of post-APO counselling (AOR = 2.34, 95% CI: 1.45–3.78), and divorced/widowed status (AOR = 1.76, 95% CI: 1.02–3.04) were independently associated with poor psychological wellbeing. More than half of women with APO in Gedeo Zone experience clinically significant psychological distress, supporting the integration of mental health screening and psychosocial support into routine maternal care.",
+"a": "Seid Shumye; Shimelis Abbabu; Abdulfeta Redela",
+"kn": 1
+},
+{
+"k": [
+"psicologia"
+],
+"g": [],
+"s": "plosmh",
+"d": "2026-12-29T14:00Z",
+"t": "Autism spectrum disorder research in Nepal: A scoping review of evidence and knowledge gaps",
+"u": "https://journals.plos.org/mentalhealth/article?id=10.1371/journal.pmen.0000810",
+"en": 1,
+"i": "c992d0ae51",
+"r": "Evidence on autism spectrum disorder (ASD) in Nepal is growing, yet the scope, characteristics, and gaps in existing literature remains insufficiently understood. We conducted a scoping review to map -studies from Nepal, describe their methodological and thematic characteristics, and identify priorities for future research. PubMed, Embase, Scopus, and Google Scholar were searched from inception through 2 May 2026 for English-language full-text studies. Of 264 records identified, 24 studies were included. The studies were published between 2011 and 2025; 20 were published from 2018 onward. They addressed diagnosis and care pathways (n = 8), caregiver experiences (n = 5), education and inclusion (n = 5), knowledge and awareness (n = 3), communication and technology (n = 2), and epidemiology and population screening (n = 1). The findings highlighted challenges beyond early identification. Caregiver studies reported substantial emotional, financial, and social demands, while school-based studies identified challenges involving teacher preparedness, individualized educational support, and stigma. Community surveillance, health-worker training, and assistive technology studies offered preliminary insights, but discrete evidence of improvements in access, developmental outcomes, or participation remains limited. Differences in sampling, screening methods, diagnostic verification, and geographical concentration of studies, prevent conclusions about national autism prevalence or service coverage. Future research should prioritize culturally appropriate and validated identification approaches, prospective evaluation of referral pathways, and co-designed family and school supports with meaningful outcomes.",
+"a": "Prajjwol Luitel; Sikshya Rijal; Victoria Kain",
+"kn": 1
 },
 {
 "k": [
@@ -1245,6 +2213,23 @@
 },
 {
 "k": [
+"actualidad",
+"sociedad"
+],
+"g": [
+"América"
+],
+"s": "tc",
+"d": "2026-12-29T12:05Z",
+"t": "¿Es Cuba una amenaza para EE. UU.? Por qué los riesgos de ayer no son el peligro de hoy",
+"u": "https://theconversation.com/es-cuba-una-amenaza-para-ee-uu-por-que-los-riesgos-de-ayer-no-son-el-peligro-de-hoy-299674",
+"i": "384c84297c",
+"r": "Cuando su alianza con la Unión Soviética llevó armas a la isla, Cuba —a 90 millas de la costa de Florida— solía suponer una amenaza militar para Estados Unidos. Pero no hay pruebas de que lo sea ahora.",
+"a": "Jason M. Blazakis, Professor of the Practice and Director of Center on Terrorism, Extremism and Counterterrorism, Middlebury College",
+"kn": 1
+},
+{
+"k": [
 "videojuegos"
 ],
 "g": [
@@ -1258,6 +2243,20 @@
 "r": "En 1971, Clint Eastwood se metió en la piel de Harry Callahan, un inspector de policía dispuesto a saltarse cualquier límite para atrapar a los criminales que aterrorizaban San Francisco. 'Harry el sucio', dirigida por Don Siegel, se convirtió rápidamente en uno de los grandes referentes del cine policiaco. Sin…",
 "a": "Víctor Mopez",
 "im": 0.3
+},
+{
+"k": [
+"espacio"
+],
+"g": [
+"Estrellas y galaxias"
+],
+"s": "iac",
+"d": "2026-12-29T12:00Z",
+"t": "Hallan por primera vez un sistema multi-planetario formado por dos supertierras que orbitan una estrella adolescente",
+"u": "https://www.iac.es/es/divulgacion/noticias/hallan-por-primera-vez-un-sistema-multi-planetario-formado-por-dos-supertierras-que-orbitan-una",
+"i": "e8f5b5a715",
+"im": 1.05
 },
 {
 "k": [
@@ -1353,6 +2352,18 @@
 },
 {
 "k": [
+"economia"
+],
+"g": [],
+"s": "bdecb",
+"d": "2026-12-29T11:37Z",
+"t": "¿Sabes calcular los intereses de tu depósito?",
+"u": "https://clientebancario.bde.es/pcb/es/blog/sabes-calcular-los-intereses-de-tu-deposito.html",
+"i": "4cbbfcfca2",
+"kn": 1
+},
+{
+"k": [
 "tecnologia"
 ],
 "g": [],
@@ -1394,6 +2405,37 @@
 "u": "https://es.euronews.com/2026/12/29/nino-11-anos-estados-unidos-nuevo-lider-espiritual-mongolia-china",
 "i": "eb2cd0f474",
 "im": 0.6
+},
+{
+"k": [
+"salud"
+],
+"g": [],
+"s": "tc",
+"d": "2026-12-29T11:19Z",
+"t": "Leaking urine when exercising is seen as a ‘fact of life’ for many women. It doesn’t have to be",
+"u": "https://theconversation.com/leaking-urine-when-exercising-is-seen-as-a-fact-of-life-for-many-women-it-doesnt-have-to-be-299641",
+"en": 1,
+"i": "500a80b959",
+"r": "Running, sneezing, jumping or coughing can all cause stress urinary incontinence.",
+"a": "Marta Diarte Oliva, Docente e investigadora, Universidad San Jorge; Alejandro J. Almenar Arasanz, Profesor área de Fisioterapia, Universidad San Jorge; Beatriz Carpallo Porcar, Fisioterapeuta. Personal docente e investigador en el grado de Fisioterapia en la Universidad San Jorge. Miembro del grupo de investigación iPhysio., Universidad San Jorge",
+"kn": 1
+},
+{
+"k": [
+"actualidad",
+"sociedad"
+],
+"g": [],
+"s": "tc",
+"d": "2026-12-29T11:19Z",
+"t": "20 years after Saddam Hussein’s execution, Iraq is still fighting the militias that filled the void",
+"u": "https://theconversation.com/20-years-after-saddam-husseins-execution-iraq-is-still-fighting-the-militias-that-filled-the-void-299386",
+"en": 1,
+"i": "f1b4f57dea",
+"r": "Saddam’s death in 2006 created a power vacuum that was filled by militia groups, some backed by Iran.",
+"a": "Ibrahim Al-Marashi, Adjunct Professor, IE University; California State University San Marcos",
+"im": 0.3
 },
 {
 "k": [
@@ -1529,7 +2571,7 @@
 "u": "https://es.euronews.com/video/2026/12/29/ultimas-noticias-29-diciembre-2026-mediodia",
 "i": "9a1d617d8e",
 "im": -0.3,
-"ev": "94b2251460"
+"ev": "01c5916485"
 },
 {
 "k": [
@@ -1545,7 +2587,7 @@
 "u": "https://es.euronews.com/2026/12/29/trump-amenaza-nuevos-ataques-cuba-condena-internacional",
 "i": "887d197ffe",
 "im": 0.6,
-"ev": "6ed8e73493"
+"ev": "d8877c5961"
 },
 {
 "k": [
@@ -1591,6 +2633,18 @@
 "r": "",
 "im": 1.05,
 "ev": "a85bb3a8f7"
+},
+{
+"k": [
+"sociedad"
+],
+"g": [],
+"s": "pj",
+"d": "2026-12-29T10:45Z",
+"t": "El TSJCV confirma una pena de cuatro años de prisión para un hombre que violó a una amiga en Torrevieja",
+"u": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Comunidad-Valenciana/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-TSJCV-confirma-una-pena-de-cuatro-anos-de-prision-para-un-hombre-que-violo-a-una-amiga-en-Torrevieja",
+"i": "9fdd855a74",
+"im": 0.2
 },
 {
 "k": [
@@ -2181,7 +3235,7 @@
 "u": "https://es.euronews.com/2026/12/29/los-democratas-prometen-frenar-la-ofensiva-de-trump-contra-cuba",
 "i": "643cce4640",
 "im": 1.05,
-"ev": "6ed8e73493"
+"ev": "d8877c5961"
 },
 {
 "k": [
@@ -2227,7 +3281,8 @@
 "i": "ada1aa79ea",
 "r": "Como si de la superación de un duelo cualquiera se tratase, ciertos sectores del fandom del Universo Cinematográfico de Marvel han pasado de experimentar una fuerte negación sobre la cuestionable calidad de 'Vengadores: Doomsday' en términos cinematográficos a intentar agarrarse a un clavo ardiendo para defender a…",
 "a": "Víctor López G.",
-"im": -0.05
+"im": -0.05,
+"ev": "6c342e9d89"
 },
 {
 "k": [
@@ -2325,7 +3380,7 @@
 "u": "https://es.euronews.com/video/2026/12/29/ultimas-noticias-29-diciembre-2026-manana",
 "i": "c3c8833dff",
 "im": -0.3,
-"ev": "94b2251460"
+"ev": "01c5916485"
 },
 {
 "k": [
@@ -2434,6 +3489,7 @@
 "r": "La Aemet prevé la aparición de brumas matinales en el entorno de El Pardo, las vegas de Aranjuez y algunos puntos del suroeste de la comunidad Tercer intento de Almeida para recalificar las derribadas Cocheras de Cuatro Caminos, donde añadirá más viviendas",
 "a": "Gadea Plaza",
 "im": 0.1,
+"ev": "8b0c67dfbb",
 "c": 1
 },
 {
@@ -2484,7 +3540,7 @@
 "i": "9dbf9ecb5c",
 "r": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
 "im": 0.45,
-"ev": "9dbf9ecb5c",
+"ev": "f50d4f962d",
 "c": 1
 },
 {
@@ -2531,6 +3587,92 @@
 "a": "Raúl Rejón",
 "im": 0.55,
 "c": 1
+},
+{
+"k": [
+"sociedad"
+],
+"g": [],
+"s": "boe",
+"d": "2026-12-28T23:00Z",
+"t": "Orden HAC/1394/2026, de 17 de diciembre, por la que se aprueban los precios medios de venta aplicables en la gestión del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados, Impuesto sobre Sucesiones y…",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27418",
+"i": "4f1134a1db",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"sociedad"
+],
+"g": [],
+"s": "boe",
+"d": "2026-12-28T23:00Z",
+"t": "Orden TED/1395/2026, de 23 de diciembre, por la que se establecen los precios de los cargos del sistema eléctrico y se establecen diversos costes regulados del sistema eléctrico para el ejercicio 2027.",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27419",
+"i": "8d6f69fe59",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"sociedad"
+],
+"g": [
+"Justicia"
+],
+"s": "boe",
+"d": "2026-12-28T23:00Z",
+"t": "Ley 15/2026, de 6 de noviembre, de actualización de la legislación con relación a los términos empleados para referirse a las personas con discapacidad.",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27420",
+"i": "e06532dafa",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"sociedad"
+],
+"g": [
+"Justicia"
+],
+"s": "boe",
+"d": "2026-12-28T23:00Z",
+"t": "Ley 16/2026, de 20 de noviembre, de protección de la agricultura profesional directa.",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27421",
+"i": "eb3866d2c3",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"sociedad"
+],
+"g": [
+"Justicia"
+],
+"s": "boe",
+"d": "2026-12-28T23:00Z",
+"t": "Ley 8/2026, de 4 de noviembre, por la que se modifica la Ley 1/1999, de 12 de marzo, de Ordenación del Turismo de la Comunidad de Madrid.",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27422",
+"i": "b9081df3f2",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"sociedad"
+],
+"g": [
+"Justicia"
+],
+"s": "boe",
+"d": "2026-12-28T23:00Z",
+"t": "Ley 9/2026, de 11 de noviembre, de la Abogacía General de la Comunidad de Madrid.",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27423",
+"i": "01dab76fe0",
+"r": "",
+"kn": 1
 },
 {
 "k": [
@@ -2629,6 +3771,7 @@
 "r": "El presidente de EEUU abre un nuevo frente militar y geopolítico a un puñado de días de que tome posesión la nueva mayoría demócrata en el Congreso, con sus bases descontentas por la empantanada guerra en Irán y con los republicanos apretándole con Epstein y las brechas de seguridad de Nvidia ANÁLISIS - Qué pretende Trump con su ataque ilegal en Cuba",
 "a": "Andrés Gil",
 "im": 1.0,
+"ev": "f456a92e4f",
 "c": 1
 },
 {
@@ -3154,7 +4297,8 @@
 "t": "Protestas en Roma y Berlín contra los bombardeos de EE.UU. sobre Cuba",
 "u": "https://es.euronews.com/video/2026/12/28/protestas-en-roma-y-berlin-contra-los-bombardeos-de-eeuu-sobre-cuba",
 "i": "71d7309245",
-"im": 0.6
+"im": 0.6,
+"ev": "d8877c5961"
 },
 {
 "k": [
@@ -3410,7 +4554,7 @@
 "u": "https://es.euronews.com/video/2026/12/28/ultimas-noticias-28-diciembre-2026-tarde",
 "i": "6d7b4b4695",
 "im": -0.3,
-"ev": "94b2251460"
+"ev": "01c5916485"
 },
 {
 "k": [
@@ -3784,7 +4928,7 @@
 "r": "El presidente de EEUU comparece públicamente tras el ataque militar contra Cuba lanzado en la madrugada de este lunes: \"Ya veremos qué pasa. Aún no hemos terminado. La primera fase la empezamos ahora, pero la primera fase no es el final\" Estados Unidos ataca Cuba",
 "a": "Andrés Gil",
 "im": 1.0,
-"ev": "6ed8e73493",
+"ev": "d8877c5961",
 "c": 1
 },
 {
@@ -4023,7 +5167,7 @@
 "r": "La Administración de Donald Trump ha incrementado la presión sobre Cuba desde principios de 2026: en primer lugar, con un bloqueo energético que ha estrangulado la economía; en segundo lugar, no ha cesado las amenazas, las sanciones y otras acciones hostiles contra los dirigentes cubanos Trump quiere quedarse con Cuba y no va a parar hasta acabar con el último símbolo comunista de América Latina",
 "a": "elDiario.es",
 "im": 1.0,
-"ev": "6ed8e73493",
+"ev": "d8877c5961",
 "c": 1
 },
 {
@@ -4208,7 +5352,7 @@
 "u": "https://es.euronews.com/2026/12/28/por-que-ha-atacado-eeuu-a-cuba-las-claves-de-la-ofensiva-de-trump",
 "i": "2f2a5336a2",
 "im": 0.6,
-"ev": "6ed8e73493"
+"ev": "d8877c5961"
 },
 {
 "k": [
@@ -4627,7 +5771,7 @@
 "u": "https://es.euronews.com/video/2026/12/28/ultimas-noticias-28-diciembre-2026-mediodia",
 "i": "c9b0a407e3",
 "im": -0.3,
-"ev": "94b2251460"
+"ev": "01c5916485"
 },
 {
 "k": [
@@ -5136,7 +6280,7 @@
 "u": "https://es.euronews.com/2026/12/28/estados-unidos-ataca-instalaciones-militares-en-cuba-para-destruir-su-programa-de-drones-s",
 "i": "8cc1eb1870",
 "im": 1.05,
-"ev": "6ed8e73493"
+"ev": "d8877c5961"
 },
 {
 "k": [
@@ -5194,6 +6338,7 @@
 "r": "Las temperaturas máximas subirán en la mitad norte peninsular y Extremadura, mientras que caerán de forma notable en el sureste y el entorno de Alborán Exploradores españoles llegan hasta la estatua de Lenin en el punto más remoto de la Antártida: “Esto es otro planeta”",
 "a": "Gadea Plaza",
 "im": 0.55,
+"ev": "8b0c67dfbb",
 "c": 1
 },
 {
@@ -5418,7 +6563,7 @@
 "u": "https://es.euronews.com/video/2026/12/28/ultimas-noticias-28-diciembre-2026-manana",
 "i": "cddc3a04a4",
 "im": -0.3,
-"ev": "94b2251460"
+"ev": "01c5916485"
 },
 {
 "k": [
@@ -5540,7 +6685,7 @@
 "i": "0ef8fb451a",
 "r": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
 "im": 0.45,
-"ev": "9dbf9ecb5c",
+"ev": "f50d4f962d",
 "c": 1
 },
 {
@@ -6233,7 +7378,7 @@
 "u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-tarde",
 "i": "251db0e21a",
 "im": -0.3,
-"ev": "94b2251460"
+"ev": "01c5916485"
 },
 {
 "k": [
@@ -6731,7 +7876,7 @@
 "u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-mediodia",
 "i": "f3051dafbf",
 "im": -0.3,
-"ev": "94b2251460"
+"ev": "01c5916485"
 },
 {
 "k": [
@@ -7074,7 +8219,7 @@
 "u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-manana",
 "i": "cc582fbf1d",
 "im": -0.3,
-"ev": "94b2251460"
+"ev": "01c5916485"
 },
 {
 "k": [
@@ -7701,7 +8846,7 @@
 "u": "https://es.euronews.com/video/2026/12/26/ultimas-noticias-26-diciembre-2026-tarde",
 "i": "4ddfce332e",
 "im": -0.3,
-"ev": "94b2251460"
+"ev": "01c5916485"
 },
 {
 "k": [
@@ -8153,7 +9298,7 @@
 "u": "https://es.euronews.com/video/2026/12/26/ultimas-noticias-26-diciembre-2026-mediodia",
 "i": "f685e7f116",
 "im": -0.3,
-"ev": "94b2251460"
+"ev": "01c5916485"
 },
 {
 "k": [
@@ -8444,8 +9589,7 @@
 "u": "https://www.3djuegos.com/juegos/the-legend-of-zelda-ocarina-of-time-2026/noticias/remake-ocarina-of-time-demuestra-que-futuro-incierto-videojuego-ingrediente-secreto-sigue-siendo",
 "i": "2d47da72e1",
 "r": "Nunca tuve oportunidad de jugar a Ocarina of Time en su época, como esos niños parecidos al meme de Nintendo Sixty Four, recibiendo la consola por Navidad y con un flamante cartucho de uno de los videojuegos más valorados de la historia. Por la época, en mi casa solo se permitían ordenadores, así que estaba más…",
-"a": "Alejandro Pascual",
-"im": 0.3
+"a": "Alejandro Pascual"
 },
 {
 "k": [
@@ -8458,8 +9602,7 @@
 "d": "2026-12-26T06:02Z",
 "t": "Europa planta cara a los centros de datos: más de 70 proyectos frenados o rechazados en 2026",
 "u": "https://es.euronews.com/2026/12/26/los-europeos-que-frenan-los-planes-de-centros-de-datos-en-2026",
-"i": "a14753b4c5",
-"im": 0.6
+"i": "a14753b4c5"
 },
 {
 "k": [
@@ -8472,8 +9615,7 @@
 "d": "2026-12-26T06:00Z",
 "t": "Las mejores rutas y senderos de Europa para vivir nuevas aventuras en 2027",
 "u": "https://es.euronews.com/2026/12/26/las-mejores-rutas-y-senderos-de-europa-para-aventuras-en-2027",
-"i": "bb9ad8ccfe",
-"im": 0.6
+"i": "bb9ad8ccfe"
 },
 {
 "k": [
@@ -8488,7 +9630,6 @@
 "i": "923f68c3e2",
 "r": "ACNUR cortó la cobertura de hospitales a los refugiados sirios en Líbano en 2025. Ahora, las familias se endeudan y postergan tratamientos, sin una solución definitiva a futuro.",
 "a": "Guest Contributor",
-"im": 0.45,
 "c": 1
 },
 {
@@ -8500,9 +9641,7 @@
 "d": "2026-12-26T06:00Z",
 "t": "Últimas noticias | 26 diciembre 2026 - Mañana",
 "u": "https://es.euronews.com/video/2026/12/26/ultimas-noticias-26-diciembre-2026-manana",
-"i": "6786130730",
-"im": -0.3,
-"ev": "94b2251460"
+"i": "6786130730"
 },
 {
 "k": [
@@ -8517,8 +9656,7 @@
 "u": "https://www.3djuegos.com/juegos/the-elder-scrolls-iii-morrowind/noticias/llevamos-15-anos-hablando-como-skyrim-cambio-rpg-hay-toda-generacion-juegos-que-quiere-recuperar-que-bethesda-dejo-atras",
 "i": "5d83e88b37",
 "r": "Pocos videojuegos han tenido tantísimo impacto como el mítico Skyrim de Bethesda. Y no lo digo por las 15 versiones que ha estrenado desde 2011 si cuentas cada consola y tienda por separado, sino porque buena parte de sus ideas en cuanto al diseño de mundos abiertos, planteamiento narrativo, exploración y mecánicas…",
-"a": "Alberto Lloria",
-"im": 0.3
+"a": "Alberto Lloria"
 },
 {
 "k": [
@@ -8532,8 +9670,7 @@
 "d": "2026-12-26T05:18Z",
 "t": "El 'dólar de la IA' presiona al euro: ¿Podría volver la paridad en 2027?",
 "u": "https://es.euronews.com/2026/12/26/el-dolar-de-la-ia-presiona-al-euro-podria-volver-la-paridad-en-2027",
-"i": "08ddac150f",
-"im": -0.3
+"i": "08ddac150f"
 },
 {
 "k": [
@@ -8564,8 +9701,7 @@
 "u": "https://www.3djuegos.com/pc/noticias/1983-escritor-intento-hacerse-pasar-poeta-siglo-xix-13-anos-despues-ese-manuscrito-se-convirtio-perturbador-videojuego-asesino",
 "i": "1d22d4c88d",
 "r": "De entre todas las cosas que podían salirle mal a la hora de intentar estafar a una librería de Edimburgo con un diario supersecreto y desaparecido de 1846, lo de falsificar la firma del supuesto autor era lo que menos le preocupaba. Si alguien le preguntaba si aquello lo había escrito Richard Horne podría decir que…",
-"a": "Rubén Márquez",
-"im": 0.3
+"a": "Rubén Márquez"
 },
 {
 "k": [
@@ -8576,8 +9712,7 @@
 "d": "2026-12-26T04:00Z",
 "t": "Portugal tiene cada vez más personas que viven solas y menos hogares con niños",
 "u": "https://es.euronews.com/2026/12/26/portugal-tiene-cada-vez-mas-personas-que-viven-solas-y-menos-hogares-con-ninos",
-"i": "f79e1b2d3b",
-"im": 0.6
+"i": "f79e1b2d3b"
 },
 {
 "k": [
@@ -8593,7 +9728,6 @@
 "i": "26eaeb57dd",
 "r": "El Ejército de EEUU \"está llevando a cabo una serie de ejercicios de entrenamiento marítimo y anfibio en el Caribe en las inmediaciones de la Base Naval de Estados Unidos en la Bahía de Guantánamo, Cuba\", ha declarado el Mando Sur de Estados Unidos (SOUTHCOM)",
 "a": "Andrés Gil",
-"im": 1.0,
 "c": 1
 },
 {
@@ -8605,8 +9739,7 @@
 "d": "2026-12-26T02:00Z",
 "t": "Catland abre en Bélgica: el museo donde los gatos son los protagonistas",
 "u": "https://es.euronews.com/2026/12/26/catland-abre-en-belgica-el-museo-donde-los-gatos-son-los-protagonistas",
-"i": "b7a5f48bf7",
-"im": 0.6
+"i": "b7a5f48bf7"
 },
 {
 "k": [
@@ -8658,8 +9791,7 @@
 "d": "2026-12-25T21:17Z",
 "t": "Chile frena el vertido tóxico al río Mapocho y lleva a Anglo American ante la justicia tras un mes de derrames",
 "u": "https://es.euronews.com/2026/12/25/chile-frena-vertido-toxico-rio-mapocho-lleva-anglo-american-ante-justicia-tras-mes-derrame",
-"i": "cef3f67960",
-"im": 0.6
+"i": "cef3f67960"
 },
 {
 "k": [
@@ -11955,6 +13087,24 @@
 },
 {
 "k": [
+"tecnologia",
+"ciencia"
+],
+"g": [
+"Inteligencia artificial",
+"Internet"
+],
+"s": "sinc",
+"d": "2026-12-24T07:00Z",
+"t": "Así es como los 'gusanos' basados en IA infectan dispositivos conectados a la red en pocos segundos",
+"u": "https://www.agenciasinc.es/Noticias/asi-es-como-los-gusanos-basados-en-ia-infectan-dispositivos-conectados-a-la-red-en-pocos-segundos",
+"i": "799c645aec",
+"r": "Ahora los ciberatacantes pueden usar la IA para crear virus o 'worms' con la capacidad de saltarse las medidas de seguridad de alguna empresa u organismo de forma autónoma. Una investigación, aún pendiente de revisión por pares, presenta un malware que vulnera dispositivos conectados a la red en pocos segundos.",
+"a": "SINC",
+"c": 1
+},
+{
+"k": [
 "actualidad",
 "historia"
 ],
@@ -12110,20 +13260,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-24T05:02Z",
-"t": "PP, Vox y vecinos de Manacor se oponen a una gran mezquita: \"Nadie impone a las mujeres que se tapen el pelo\"",
-"u": "https://www.eldiario.es/illes-balears/sociedad/pp-vox-vecinos-manacor-oponen-gran-mezquita-nadie-impone-mujeres-tapen-pelo_1_13755072.html",
-"i": "fb12afa93d",
-"r": "La comunidad islámica del municipio encuentra el rechazo de la derecha y de parte de los residentes para construir un nuevo espacio. \"Hay quien dice que queremos cambiar su cultura, pero, ¿cómo lo voy a hacer? Yo pago impuestos y participo en la vida de este pueblo\", comenta Moha Oulhri Ouassam Urbanismo da luz verde a construir la mezquita de Sevilla al tumbar los últimos recursos de Abogados Cristianos y Vox",
-"a": "Pablo Sierra del Sol, Francisco Ubilla",
-"c": 1
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [],
@@ -12134,38 +13270,6 @@
 "i": "7c23051c71",
 "r": "Que por estas fechas a tu juego favorito le dé por hacer regalos en forma de muñecos abrigados con los jerseys más feos posibles o un gorro para ponerle al capó de tu coche se ha convertido en algo de lo más habitual. Al que probablemente es uno de los mejores ejemplos de lo que significa pasarse de frenada en un…",
 "a": "Rubén Márquez"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"España"
-],
-"s": "eld",
-"d": "2026-12-24T05:01Z",
-"t": "Gastos y burocracia ante las millonarias ayudas de la Junta por los terremotos de Granada: \"Nadie las puede pedir\"",
-"u": "https://www.eldiario.es/andalucia/granada/gastos-burocracia-millonarias-ayudas-junta-terremotos-granada-nadie-pedir_1_13750282.html",
-"i": "017ac14c77",
-"r": "El Gobierno andaluz defiende que las subvenciones cubrirán el 40% del coste de las actuaciones destinadas a restituir la seguridad estructural de los inmuebles, pero los vecinos afectados consideran que los requisitos técnicos y los gastos previos dificultan el acceso a las subvenciones, sin saber si podrán recuperar parte de la inversión que están haciendo por su cuenta Hemeroteca - Granada tiembla con una serie de seísmos que tiene su pico en un terremoto de magnitud 4.8",
-"a": "Álvaro López",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"España"
-],
-"s": "eld",
-"d": "2026-12-24T05:01Z",
-"t": "Las Zambombas de Jerez, entre el éxito turístico y el hartazgo de los vecinos: de la tradición al botellón",
-"u": "https://www.eldiario.es/andalucia/cadiz/zambombas-jerez-exito-turistico-hartazgo-vecinos-tradicion-botellon_1_13747191.html",
-"i": "73f3fecacc",
-"r": "La masificación de una fiesta que nació en los patios de vecinos enfrenta el atractivo económico de la Navidad jerezana con las quejas por el ruido, la suciedad y la falta de descanso en el centro histórico",
-"a": "Francisco J. Jiménez",
-"c": 1
 },
 {
 "k": [
@@ -12387,20 +13491,6 @@
 "k": [
 "actualidad"
 ],
-"g": [],
-"s": "eld",
-"d": "2026-12-24T04:30Z",
-"t": "Una Navidad con Gaza en la cabeza: acompañar a las familias y frenar el consumo que financia el genocidio",
-"u": "https://www.eldiario.es/canariasahora/sociedad/navidad-genocidio-como-ayudar-a-gaza-palestina-consumo-critico_1_13754663.html",
-"i": "570766ec22",
-"r": "Mientras se celebra el nacimiento de Jesús en medio mundo, bebés como Omar o un recién nacido con heridas de metralla viven su primera Navidad en Gaza. Una activista grancanaria cuenta cómo acompañar a sus familias y las plataformas que lo coordinan El centro de refugiados de Arana en Vitoria abre ya a la espera de que en “dos o tres semanas” lleguen palestinos",
-"a": "Gara Santana",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
 "g": [
 "España",
 "Europa"
@@ -12410,20 +13500,6 @@
 "t": "Europa, epicentro del turismo de negocios: España entre sus grandes destinos",
 "u": "https://es.euronews.com/2026/12/24/europa-epicentro-del-turismo-de-negocios-espana-entre-sus-grandes-destinos",
 "i": "be5208a514"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-24T01:02Z",
-"t": "Dos años sin personal en la oficina agraria de once pueblos de Teruel: \"Pedimos un servicio básico para seguir trabajando\"",
-"u": "https://www.eldiario.es/aragon/economia/anos-personal-oficina-agraria-pueblos-once-teruel-pedimos-servicio-basico-seguir-trabajando_1_13753341.html",
-"i": "4faafc5a77",
-"r": "La falta de medios en la Oficina Comarcal Agroalimentaria (OCA) de Muniesa se ha convertido en un problema crónico desde octubre de 2024 para estos municipios. Agricultores y ganaderos denuncian tener que desplazarse y dificultades para realizar trámites esenciales porque la oficina vuelve a estar cerrada La concentración parcelaria en Aragón: entre proyectos estancados y demandas del campo",
-"a": "María Bosque Senero",
-"c": 1
 },
 {
 "k": [
@@ -12606,20 +13682,6 @@
 "t": "Ucrania: bomberos combaten el incendio en sede del CICR en Kiev tras ataque ruso",
 "u": "https://es.euronews.com/video/2026/12/23/ucrania-bomberos-combaten-el-incendio-en-sede-del-cicr-en-kiev-tras-ataque-ruso",
 "i": "69718d7e65"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-23T22:24Z",
-"t": "Pérez Llorca pagará 4,5 millones al año en ayudas hasta 2033 a la multinacional Stadler, que ha ganado 42 millones en los últimos dos años",
-"u": "https://www.eldiario.es/comunitat-valenciana/economia/perez-llorca-pagara-4-5-millones-ano-ayudas-2033-multinacional-stadler-ganado-42-millones-ultimos-anos_1_13756008.html",
-"i": "0f5fe749e7",
-"r": "El Consell reajusta el reparto de la subvención de 45,1 millones para el plan de inversiones de la planta de Albuixech, con una cartera récord de 5.218,4 millones de euros Hemeroteca - La planta valenciana de Stadler construirá 59 trenes para Renfe por alrededor de 1.000 millones de euros",
-"a": "Miguel Giménez",
-"c": 1
 },
 {
 "k": [
@@ -22530,86 +23592,6 @@
 "i": "aa496352aa",
 "r": "IDEALab (Inclusión, Diseño, Educación y Arte) es un proyecto que explora nuevas formas de crear y experimentar el arte.",
 "a": "Beatriz Rayón Viña, Investigadora Postdoctoral Severo Ochoa en el departamento de Filosofía, Universidad de Oviedo",
-"kn": 1
-},
-{
-"k": [
-"economia"
-],
-"g": [
-"Bancos",
-"Empleo"
-],
-"s": "tc",
-"d": "2026-10-04T22:50Z",
-"t": "Jubilados que supervisan obras en Europa y mayores que trabajan sin otra opción en América Latina",
-"u": "https://theconversation.com/jubilados-que-supervisan-obras-en-europa-y-mayores-que-trabajan-sin-otra-opcion-en-america-latina-288681",
-"i": "7bbb775155",
-"r": "El “umarell” (jubilado italiano que vigila obras) ve reconocida su experiencia y aportación gracias a la presencia cívica. Mientras, en América Latina, trabajar es cuestión de superviviencia para muchos mayores.",
-"a": "Carlos José Monroy Barrero, Sociólogo, Mg Estudios Sociales, Doctorando en Estudios Sociales, Universidad de La Sabana",
-"kn": 1
-},
-{
-"k": [
-"economia"
-],
-"g": [
-"Empleo"
-],
-"s": "tc",
-"d": "2026-10-01T16:21Z",
-"t": "Yolanda Díaz opta a la dirección de una Organización Internacional del Trabajo en plena crisis",
-"u": "https://theconversation.com/yolanda-diaz-opta-a-la-direccion-de-una-organizacion-internacional-del-trabajo-en-plena-crisis-292421",
-"i": "8ba569fd35",
-"r": "La OIT afronta una encrucijada histórica. La combinación de crisis financiera, transformación tecnológica, transición climática y cuestionamiento del multilateralismo obliga a replantearse su papel.",
-"a": "Ivan Williams Jimenez, Profesor Derecho del Trabajo y Seguridad y Salud Laboral, Universidad Carlos III",
-"kn": 1
-},
-{
-"k": [
-"economia"
-],
-"g": [
-"Empleo",
-"Vivienda"
-],
-"s": "tc",
-"d": "2026-09-29T10:20Z",
-"t": "Más grúas, menos regulaciones y mejor salario: la receta de otros países al problema del alquiler",
-"u": "https://theconversation.com/mas-gruas-menos-regulaciones-y-mejor-salario-la-receta-de-otros-paises-al-problema-del-alquiler-293120",
-"i": "ef4b057a96",
-"r": "La vivienda asequible no se consigue regulando los contratos de alquiler: se consigue construyendo más, produciendo más y generando mejores oportunidades laborales.",
-"a": "Sergi Basco, Profesor Agregado de Economia, Universitat de Barcelona",
-"kn": 1
-},
-{
-"k": [
-"economia"
-],
-"g": [],
-"s": "tc",
-"d": "2026-09-28T19:47Z",
-"t": "El caso Maricarmen: cómo proteger a las personas vulnerables sin cargar a los pequeños propietarios",
-"u": "https://theconversation.com/el-caso-maricarmen-como-proteger-a-las-personas-vulnerables-sin-cargar-a-los-pequenos-propietarios-293023",
-"i": "d455b05df5",
-"r": "La crisis de vivienda exige proteger a inquilinos vulnerables, como Maricarmen, pero también dar garantías a pequeños propietarios, aumentar la vivienda pública y una mayor responsabilidad estatal.",
-"a": "Carmen Esther Falcón-Pérez, Profesora Titular de Universidad de Economía Financiera y Contabilidad. Instituto Tides., Universidad de Las Palmas de Gran Canaria",
-"kn": 1
-},
-{
-"k": [
-"economia"
-],
-"g": [
-"Vivienda"
-],
-"s": "tc",
-"d": "2026-09-28T19:47Z",
-"t": "Más allá del ‘Decreto Maricarmen’, España necesita leyes que garanticen el acceso a la vivienda",
-"u": "https://theconversation.com/mas-alla-del-decreto-maricarmen-espana-necesita-leyes-que-garanticen-el-acceso-a-la-vivienda-293020",
-"i": "bfc2ec2e5b",
-"r": "Aunque se apruebe en Consejo de Ministros el llamado Decreto Maricarmen, su continuidad no estaría garantizada pues el Congreso tendría que convalidarlo en un plazo de 30 días.",
-"a": "Miguel Ángel Ajuriaguerra Escudero, Dr. Arquitecto, Especialista en Planificación Estratégica en el Área de Análisis Geográfico, Universidad Rey Juan Carlos",
 "kn": 1
 },
 {
