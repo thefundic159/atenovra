@@ -1,6 +1,357 @@
 {
-"fecha": "2026-12-31T15:03Z",
+"fecha": "2026-12-31T17:55Z",
 "noticias": [
+{
+"k": [
+"actualidad",
+"historia"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T17:35Z",
+"t": "De Sídney a Tokio: el mundo da la bienvenida a 2027 entre fuegos artificiales y fuertes medidas de seguridad",
+"u": "https://es.euronews.com/2026/12/31/sidney-recibe-2027-con-un-espectaculo-de-fuegos-artificiales-de-record",
+"i": "64fa4eb164",
+"im": 0.6,
+"ev": "64fa4eb164"
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Energía"
+],
+"s": "xat",
+"d": "2026-12-31T17:30Z",
+"t": "Las ciudades pueden tener miles de pequeñas centrales eléctricas repartidas sin construir una sola nueva",
+"u": "https://www.xataka.com/energia/ciudades-pueden-tener-miles-pequenas-centrales-electricas-repartidas-construir-sola-nueva",
+"i": "393305f739",
+"r": "Hasta ahora, en lo que a generar energía se refiere, las grandes centrales se llevan el grueso de la producción. Pero quizá el futuro de la energía urbana pase por una alternativa distribuida y sin una instalación física a ese sistema centralizado. Esto es, al menos, lo que proponen desde Tomorrow.City, una plataforma…",
+"a": "Alexandra Ramírez",
+"im": 0.35
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PlayStation",
+"Xbox"
+],
+"s": "3dj",
+"d": "2026-12-31T17:00Z",
+"t": "Hay un GTA 'perdido' del que no sabíamos nada. Es la prueba de que Rockstar quería llevar la saga a Miami mucho antes de Vice City",
+"u": "https://www.3djuegos.com/juegos/grand-theft-auto-2/noticias/hay-gta-perdido-que-no-sabiamos-nada-prueba-que-rockstar-queria-llevar-saga-a-miami-mucho-antes-vice-city",
+"i": "691ddf216c",
+"r": "Rockstar estuvo trabajando para llevar la ciudad de Miami a Grand Theft Auto mucho antes de que los jugadores controlaran a Tommy Vercetti en Vice City. La filial de Take-Two se ha convertido en una de las desarrolladoras más especiales de toda la industria de los videojuegos, así que su historia se ha relatado en…",
+"a": "Brenda Giacconi",
+"im": 0.3
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-31T17:00Z",
+"t": "Robert Eggers confiesa que un clásico de Disney le inspiró con su versión de 'Nosferatu'. \"A mi hijo le encanta y la he visto muchísimas veces\"",
+"u": "https://www.espinof.com/directores-y-guionistas/robert-eggers-confiesa-que-clasico-disney-le-inspiro-su-version-nosferatu-a-mi-hijo-le-encanta-he-visto-muchisimas-veces",
+"i": "22ad1bd1ff",
+"r": "Cualquier persona que tenga un mínimo de contacto con el cine de Robert Eggers podría pensar al aplicar un mínimo de lógica que su obra está en las antípodas de la filmografía de la factoría Disney. No obstante, el séptimo arte crea extraños compañeros de cama, y el cineasta neoyorquino, que está a punto de llegar a…",
+"a": "Víctor López G.",
+"im": 0.3
+},
+{
+"k": [
+"espacio",
+"tecnologia"
+],
+"g": [
+"Luna"
+],
+"s": "xat",
+"d": "2026-12-31T17:00Z",
+"t": "Estos son los hitos espaciales que marcarán 2027: Artemis III, otro eclipse total, la caza de mundos como la Tierra y mucho más",
+"u": "https://www.xataka.com/espacio/estos-hitos-espaciales-que-marcaran-2027-artemis-iii-otro-eclipse-total-caza-mundos-como-tierra-mucho",
+"i": "b6e56167d8",
+"r": "Si 2026 ha sido un año lleno de hitos espaciales, 2027 no se quedará atrás. Durante el próximo año tendremos desde un nuevo eclipse solar visible desde España hasta multitud de misiones que podrían hacer historia tanto en la carrera espacial como en la investigación astronómica. Puede que también haya sorpresas, pues…",
+"a": "Azucena Martín",
+"im": -0.1
+},
+{
+"k": [
+"espacio"
+],
+"g": [],
+"s": "nasa",
+"d": "2026-12-31T17:00Z",
+"t": "What’s Up: January 2027 Skywatching Tips from NASA",
+"u": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+"en": 1,
+"i": "4811db8ae0",
+"r": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and…",
+"im": 0.45,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T17:00Z",
+"t": "Últimas noticias | 31 diciembre 2026 - Tarde",
+"u": "https://es.euronews.com/video/2026/12/31/ultimas-noticias-31-diciembre-2026-tarde",
+"i": "de70b81ce5",
+"im": -0.3,
+"ev": "de70b81ce5"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T16:56Z",
+"t": "Muere Gene Yoon, el empresario surcoreano que convirtió Fila en un gigante mundial de la ropa deportiva",
+"u": "https://es.euronews.com/2026/12/31/muere-gene-yoon-el-empresario-que-convirtio-fila-en-grupo-internacional",
+"i": "e47a67a2ce",
+"im": 1.05
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T16:43Z",
+"t": "El primer ministro de Hungría pide \"calma\" tras el asesinato a tiros de una niña gitana de 9 años",
+"u": "https://es.euronews.com/2026/12/31/hungria-investiga-el-asesinato-de-una-nina-gitana-de-nueve-anos-como-posible-crimen-racist",
+"i": "f618bda99b",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-31T16:37Z",
+"t": "El nuevo impuesto a las fotovoltaicas y antenas de telecomunicaciones de Castilla y León entra en vigor el 1 de enero",
+"u": "https://www.eldiario.es/castilla-y-leon/economia/junta-castilla-leon-aprueba-nuevo-impuesto-fotovoltaicas-antenas-telecomunicaciones_1_13768634.html",
+"i": "9a214e84bb",
+"r": "El tributo pretende compensar las afecciones visuales y medioambientales de las renovables Las patronales de las renovables rechazan el nuevo 'impuesto al sol' de Castilla y León",
+"a": "Alba Camazón",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PC"
+],
+"s": "3dj",
+"d": "2026-12-31T16:30Z",
+"t": "Si juegas en PC, ya puedes descargar gratis y quedarte para siempre el nuevo regalo de Epic Games. Sólo tienes unas horas para hacerte con Payday 3",
+"u": "https://www.3djuegos.com/juegos/payday-3/noticias/juegas-pc-puedes-descargar-gratis-quedarte-para-siempre-nuevo-regalo-epic-games-solo-tienes-unas-horas-para-hacerte-payday-3",
+"i": "2c86218459",
+"r": "Ya está aquí el último juego gratis de 2026. Epic Games, que ha estado repartiendo títulos a los usuarios de PC con su popular iniciativa navideña, ha actualizado su tienda digital para ofrecer un nuevo regalo: Payday 3. Por lo tanto, los jugadores ahora tienen la oportunidad de probar de primera mano el título de…",
+"a": "Brenda Giacconi",
+"im": -0.6,
+"ev": "2c86218459"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "eld",
+"d": "2026-12-31T16:29Z",
+"t": "Dos polémicos consellers de Vox son abucheados por llevar una bandera de España en una celebración en Palma",
+"u": "https://www.eldiario.es/illes-balears/politica/consellers-vox-son-abucheados-llevar-bandera-espana-celebracion-palma_1_13768629.html",
+"i": "600a8d128d",
+"r": "David Gil y Toni Gili han provocado al público que asistía a la Festa de l'Estendard Denuncian a un consejero de Vox en Mallorca por llamar “cruzada de liberación” al golpe franquista de 1936",
+"a": "elDiario.es",
+"im": -0.8,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Migración"
+],
+"s": "eurn",
+"d": "2026-12-31T16:24Z",
+"t": "Rescatados 155 inmigrantes, entre ellos 4 menores, de un cayuco a la deriva frente a El Hierro",
+"u": "https://es.euronews.com/2026/12/31/rescatados-155-migrantes-de-un-cayuco-a-la-deriva-frente-a-el-hierro",
+"i": "0c9501a2cd",
+"im": 0.6,
+"ev": "0c9501a2cd"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-31T16:16Z",
+"t": "Salvamento rescata a más de un centenar de personas de un cayuco a la deriva y sin combustible cerca de El Hierro",
+"u": "https://www.eldiario.es/canariasahora/migraciones/salvamento-rescata-centenar-personas-cayuco-el-hierro-canarias_1_13768626.html",
+"i": "f857062313",
+"r": "La embarcación, en la que viajaban cuatro menores, fue localizada este jueves al mediodía por el Sistema Integrado de Vigilancia Exterior (SIVE) La ruta migratoria hacia Canarias se cobra en 2026 la mayor catástrofe de su historia",
+"a": "Canarias Ahora",
+"im": 0.1,
+"ev": "0c9501a2cd",
+"c": 1
+},
+{
+"k": [
+"tecnologia",
+"actualidad"
+],
+"g": [
+"Inteligencia artificial",
+"Energía",
+"España"
+],
+"s": "xat",
+"d": "2026-12-31T16:00Z",
+"t": "La IA está cambiando el mapa energético de España: el norte tiene lo que Madrid necesita para alimentar sus centros de datos",
+"u": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos",
+"i": "d6da006a72",
+"r": "España tiene terreno, recursos renovables, conexiones y el apetito de las grandes tecnológicas. Sin embargo, también tiene una paradoja: mientras Madrid y Aragón concentran buena parte del interés inversor, son las comunidades del norte como Galicia o Asturias las que mejor reúnen las condiciones para alimentar los…",
+"a": "Alexandra Ramírez",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T15:59Z",
+"t": "Varios ataques contra el Ejército de Colombia dejan al menos 2 militares muertos y 4 heridos",
+"u": "https://es.euronews.com/2026/12/31/colombia-despide-2026-con-una-nueva-oleada-de-ataques-contra-el-ejercito",
+"i": "7f823a0955",
+"im": 1.5,
+"ev": "7f823a0955"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T15:57Z",
+"t": "Condenado a 10 años de prisión el expresidente de Panamá Ricardo Martinelli por el caso Odebrecht",
+"u": "https://es.euronews.com/2026/12/31/condenado-a-10-anos-de-carcel-el-expresidente-de-panama-ricardo-martinelli-por-el-caso-ode",
+"i": "bbff95fdc2",
+"im": 0.6
+},
+{
+"k": [
+"espacio"
+],
+"g": [
+"Luna"
+],
+"s": "nasa",
+"d": "2026-12-31T15:38Z",
+"t": "Artemis III SLS Short Stack Rolls Out",
+"u": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+"en": 1,
+"i": "5b424e8697",
+"r": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters,…",
+"a": "HQ Web Team",
+"im": 0.9,
+"ev": "5b424e8697",
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-31T15:31Z",
+"t": "La Consejería de Agricultura y Ganadería de Vox da marcha atrás: mantendrá el Centro del Lobo sin cambios en la gestión",
+"u": "https://www.eldiario.es/castilla-y-leon/politica/consejeria-agricultura-ganaderia-vox-da-marcha-mantendra-centro-lobo-cambios-gestion_1_13768586.html",
+"i": "c582ddfa09",
+"r": "Tras desistir de la licitación que tenía en marcha con ILEX, la empresa que gestiona el centro, ha llegado a un acuerdo con la misma que garantiza el cuidado especializado de los animales, la apertura al público sin interrupciones desde el 1 de enero y el mantenimiento del calendario de visitas previsto PP y Vox sumen en el caos la gestión del lobo y los animales salvajes en Castilla y León",
+"a": "Laura Cornejo",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-31T15:30Z",
+"t": "Woody Allen opina que es \"estúpido\" que la gente diga que se casó con su hija, aunque sí se califica como una persona \"podrida\"",
+"u": "https://www.espinof.com/actores-y-actrices/woody-allen-cree-que-estupido-que-gente-diga-que-se-caso-su-hija-no-duda-calificarse-como-persona-podrida",
+"i": "3ad390672c",
+"r": "En 1992, Mira Farrow rompió su longeva relación de doce años con Woody Allen después de que descubriese que el cineasta, que por aquél entonces tenía 56 años, estaba teniendo un affair con su hija adoptiva Soon-Yi Previn, de 21. Desde entonces, el imaginario popular ha adoptado la idea de que Allen se termino casando…",
+"a": "Víctor López G.",
+"im": 0.3
+},
+{
+"k": [
+"actualidad",
+"historia"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-31T15:28Z",
+"t": "Los 5 edificios premiados entre los mejores del mundo en Europa: 2 de ellos están en Barcelona",
+"u": "https://es.euronews.com/2026/12/31/europa-reinventa-sus-edificios-los-proyectos-premiados-del-waf-2026",
+"i": "d3709a2d28",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-31T15:17Z",
+"t": "Rusia exige que la OTAN retroceda a 1997 y Polonia responde planteando devolver las armas nucleares a Ucrania",
+"u": "https://es.euronews.com/2026/12/31/rusia-exige-que-la-otan-retroceda-a-1997-y-polonia-responde-planteando-devolver-las-armas-",
+"i": "a525ef5067",
+"im": 1.05
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Móviles"
+],
+"s": "xat",
+"d": "2026-12-31T15:00Z",
+"t": "XTEINK X4 Classic, análisis: quién me iba a decir que el accesorio perfecto para leer venía pegado al móvil",
+"u": "https://www.xataka.com/analisis/xteink-x4-classic-analisis-caracteristicas-precio-especificaciones",
+"i": "076f5a6f7c",
+"r": "De joven era tremenda devoradora de libros y después llegó internet, el móvil, las redes sociales y sí, aunque seguía leyendo, el contenido había cambiado hacia el scroll infinito y los hilos. Hace dos años un libro volvió a engancharme, me apunté a un club de lectura para descubrir nuevas obras y \"obligarme\" y aquí…",
+"a": "Eva R. de Luis",
+"im": -0.55
+},
 {
 "k": [
 "actualidad"
@@ -87,7 +438,7 @@
 "g": [],
 "s": "eurn",
 "d": "2026-12-31T13:41Z",
-"t": "Los 69 mejores mensajes para felicitar el Año Nuevo 2027 por WhatsApp",
+"t": "Las 69 mejores felicitaciones de Año Nuevo 2027 para enviar por WhatsApp",
 "u": "https://es.euronews.com/2026/12/31/los-69-mejores-mensajes-de-whatsapp-para-felicitar-el-ano-nuevo-2027",
 "i": "54d8796a4a",
 "im": 0.6
@@ -211,7 +562,7 @@
 "t": "Page contrapone en su mensaje de fin de año a quien “fabrica odio” con el “espacio de seguridad” de Castilla-La Mancha",
 "u": "https://www.eldiario.es/castilla-la-mancha/politica/page-contrapone-mensaje-ano-fabrica-odio-espacio-seguridad-castilla-mancha_1_13768097.html",
 "i": "2d904fe4e4",
-"r": "Dedica sus primeras palabras a las víctimas y familiares de la tragedia ferroviaria de Urda, reitera su defensa de los derechos humanos y prevé, ante el nuevo gobierno, que “mucha gente se va a tener que adaptar, porque le va a cambiar la vida o los parámetros sociales, políticos y culturales” El presidente de Castilla-La Mancha ya defendió los derechos humanos frente a la prioridad nacional en el Debate sobre el Estado de la Región",
+"r": "Dedica sus primeras palabras a las víctimas y familiares de la tragedia ferroviaria de Urda, reitera su defensa de los derechos humanos y prevé, ante el nuevo Gobierno, que “mucha gente se va a tener que adaptar, porque le va a cambiar la vida o los parámetros sociales, políticos y culturales” El presidente de Castilla-La Mancha ya defendió los derechos humanos frente a la prioridad nacional en el Debate sobre el Estado de la Región",
 "a": "Alicia Avilés Pozo",
 "im": 0.1,
 "c": 1
@@ -259,7 +610,8 @@
 "t": "La bahía de Sídney se llena de gente para disfrutar de los fuegos artificiales de Año Nuevo",
 "u": "https://es.euronews.com/video/2026/12/31/multitudes-abarrotan-la-bahia-de-sidney-para-ver-los-fuegos-artificiales-de-ano-nuevo",
 "i": "b786e41df2",
-"im": 0.6
+"im": 0.6,
+"ev": "64fa4eb164"
 },
 {
 "k": [
@@ -584,7 +936,7 @@
 "g": [],
 "s": "eurn",
 "d": "2026-12-31T11:23Z",
-"t": "Una avalancha en Cachemira deja 28 muertos y 60 desaparecidos",
+"t": "Una avalancha en Cachemira deja al menos 65 muertos y decenas de desaparecidos",
 "u": "https://es.euronews.com/2026/12/31/al-menos-60-muertos-tras-una-avalancha-en-la-cachemira-india",
 "i": "2ff263d62e",
 "im": 1.05
@@ -674,7 +1026,7 @@
 "u": "https://es.euronews.com/video/2026/12/31/ultimas-noticias-31-diciembre-2026-mediodia",
 "i": "0a8b849f51",
 "im": -0.3,
-"ev": "0a8b849f51"
+"ev": "de70b81ce5"
 },
 {
 "k": [
@@ -1342,7 +1694,7 @@
 "u": "https://es.euronews.com/video/2026/12/31/ultimas-noticias-31-diciembre-2026-manana",
 "i": "6ba1251015",
 "im": -0.3,
-"ev": "0a8b849f51"
+"ev": "de70b81ce5"
 },
 {
 "k": [
@@ -2300,6 +2652,7 @@
 "r": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting…",
 "a": "Antonia Jaramillo",
 "im": 0.9,
+"ev": "5b424e8697",
 "c": 1
 },
 {
@@ -2567,7 +2920,7 @@
 "u": "https://es.euronews.com/video/2026/12/30/ultimas-noticias-30-diciembre-2026-tarde",
 "i": "bd35d728cb",
 "im": -0.3,
-"ev": "0a8b849f51"
+"ev": "de70b81ce5"
 },
 {
 "k": [
@@ -2639,8 +2992,7 @@
 "i": "396b7c329c",
 "r": "Un día más, un título más para reclamar en Epic Games Store. Los padres de Fortnite continúan su tradición de entregar juegos gratis durante las fiestas navideñas y ahora han decidido dar una alegría a los fans de los soulslike regalando Another Crab's Treasure. Por lo tanto, los jugadores ahora tienen la oportunidad…",
 "a": "Brenda Giacconi",
-"im": 0.3,
-"ev": "396b7c329c"
+"im": 0.3
 },
 {
 "k": [
@@ -2704,7 +3056,7 @@
 "r": "Los jugadores de PC tienen muchos motivos para pasar las Navidades entre videojuegos. Si bien es cierto que Epic Games ha estado protagonizando muchas noticias por su costumbre de entregar un juego gratis al día durante las fiestas, realmente no es la única plataforma que regala títulos a sus usuarios. GOG también…",
 "a": "Brenda Giacconi",
 "im": 0.3,
-"ev": "396b7c329c"
+"ev": "2c86218459"
 },
 {
 "k": [
@@ -3613,7 +3965,8 @@
 "i": "f32f50b091",
 "r": "Alexandr Wang, director de IA de Meta, dijo el pasado verano ante un grupo de fundadores de startups que la inteligencia artificial acabará siendo mejor que las personas creando empresas, en un tono pasado de rosca: “Somos unos auténticos idiotas. Los humanos somos tan estúpidos. La IA va a ser, sin duda, mejor que…",
 "a": "Antonio Vallejo",
-"im": 0.0
+"im": 0.0,
+"ev": "f32f50b091"
 },
 {
 "k": [
@@ -3693,7 +4046,7 @@
 "u": "https://es.euronews.com/video/2026/12/30/ultimas-noticias-30-diciembre-2026-mediodia",
 "i": "7d2528e315",
 "im": -0.3,
-"ev": "0a8b849f51"
+"ev": "de70b81ce5"
 },
 {
 "k": [
@@ -3722,7 +4075,7 @@
 "r": "Alexandr Wang, de 29 años, pide disculpas por una grabación privada en la que prevé que la IA dejará sin empleo a millones de personas y superará a los humanos ganando dinero Hemeroteca - Zuckerberg paga 14.300 millones para entrar en una empresa de IA y fichar a su jefe de 28 años",
 "a": "Carlos del Castillo",
 "im": 0.55,
-"ev": "7c90e808a9",
+"ev": "f32f50b091",
 "c": 1
 },
 {
@@ -3898,7 +4251,8 @@
 "t": "Los ataques rusos en Zaporiyia dejan 3 muertos, varios heridos y un nuevo apagón",
 "u": "https://es.euronews.com/video/2026/12/30/ataques-rusos-en-zaporiyia-dejan-3-muertos-heridos-y-un-nuevo-apagon",
 "i": "9c51c0b2ca",
-"im": 1.5
+"im": 1.5,
+"ev": "7f823a0955"
 },
 {
 "k": [
@@ -3993,7 +4347,7 @@
 "u": "https://es.euronews.com/2026/12/30/lideres-de-5-empresas-de-ia-testifican-ante-el-congreso-de-eeuu-sobre-regulacion-y-segurid",
 "i": "534fc0d6a1",
 "im": 1.05,
-"ev": "7c90e808a9"
+"ev": "f32f50b091"
 },
 {
 "k": [
@@ -4567,7 +4921,7 @@
 "u": "https://es.euronews.com/video/2026/12/30/ultimas-noticias-30-diciembre-2026-manana",
 "i": "01c5916485",
 "im": -0.3,
-"ev": "0a8b849f51"
+"ev": "de70b81ce5"
 },
 {
 "k": [
@@ -5878,7 +6232,7 @@
 "r": "El equipo de Epic Games ya ha habilitado su nuevo regalo misterioso. Una vez más, y como se ha estado desarrollando a lo largo de las fiestas navideñas, los jugadores de PC tienen la oportunidad de obtener un juego gratis vía Epic Games Store. Y más de un fan de la supervivencia se alegrará con el título de hoy, pues…",
 "a": "Brenda Giacconi",
 "im": -0.6,
-"ev": "396b7c329c"
+"ev": "2c86218459"
 },
 {
 "k": [
@@ -6049,7 +6403,7 @@
 "u": "https://es.euronews.com/video/2026/12/29/ultimas-noticias-29-diciembre-2026-tarde",
 "i": "94b2251460",
 "im": -0.3,
-"ev": "0a8b849f51"
+"ev": "de70b81ce5"
 },
 {
 "k": [
@@ -7222,7 +7576,7 @@
 "u": "https://es.euronews.com/video/2026/12/29/ultimas-noticias-29-diciembre-2026-mediodia",
 "i": "9a1d617d8e",
 "im": -0.3,
-"ev": "0a8b849f51"
+"ev": "de70b81ce5"
 },
 {
 "k": [
@@ -8033,7 +8387,7 @@
 "u": "https://es.euronews.com/video/2026/12/29/ultimas-noticias-29-diciembre-2026-manana",
 "i": "c3c8833dff",
 "im": -0.3,
-"ev": "0a8b849f51"
+"ev": "de70b81ce5"
 },
 {
 "k": [
@@ -9207,7 +9561,7 @@
 "u": "https://es.euronews.com/video/2026/12/28/ultimas-noticias-28-diciembre-2026-tarde",
 "i": "6d7b4b4695",
 "im": -0.3,
-"ev": "0a8b849f51"
+"ev": "de70b81ce5"
 },
 {
 "k": [
@@ -9269,7 +9623,7 @@
 "r": "La cadena de regalos de Epic Games no ha llegado a su fin. De hecho, los padres de Fortnite hoy nos dan un buen motivo para conectarnos a su tienda digital de PC y reclamar su nuevo juego gratis. Y es que se ha desvelado que los jugadores ahora pueden obtener el aplaudido Alien: Isolation sin pagar ni un solo céntimo…",
 "a": "Brenda Giacconi",
 "im": -0.6,
-"ev": "396b7c329c"
+"ev": "2c86218459"
 },
 {
 "k": [
@@ -10426,7 +10780,7 @@
 "u": "https://es.euronews.com/video/2026/12/28/ultimas-noticias-28-diciembre-2026-mediodia",
 "i": "c9b0a407e3",
 "im": -0.3,
-"ev": "0a8b849f51"
+"ev": "de70b81ce5"
 },
 {
 "k": [
@@ -11220,7 +11574,7 @@
 "u": "https://es.euronews.com/video/2026/12/28/ultimas-noticias-28-diciembre-2026-manana",
 "i": "cddc3a04a4",
 "im": -0.3,
-"ev": "0a8b849f51"
+"ev": "de70b81ce5"
 },
 {
 "k": [
@@ -11929,7 +12283,6 @@
 "r": "Los hechos \"podrían ser constitutivos de un delito de homicidio en grado de tentativa y dos delitos de lesiones con arma peligrosa\", según fuentes judiciales Tres ancianos de 81, 86 y 91 años, heridos tras ser apuñalados por un varón de 38 en un parque de Bilbao",
 "a": "Iker Rioja Andueza",
 "im": 0.1,
-"ev": "79e4f33935",
 "c": 1
 },
 {
@@ -12005,8 +12358,7 @@
 "u": "https://www.3djuegos.com/ranking-tops/noticias/25-juegos-esperados-2027-regreso-the-witcher-3-al-primer-juego-original-fromsoftware-elden-ring",
 "i": "2ff92b8cb0",
 "r": "Estamos a escasos cuatro días (y unas pocas horas más) de acabar 2026, un año que pasará al recuerdo por muchas cosas, desde la reorganización completa de XBOX, el adiós del formato físico por parte de PlayStation o el estreno de GTA 6 y el atasco que creó antes de su estreno, con decenas de compañías tratando de huir…",
-"a": "Alberto Lloria; Alberto Pastor; Bruno Ouviña",
-"im": 0.3
+"a": "Alberto Lloria; Alberto Pastor; Bruno Ouviña"
 },
 {
 "k": [
@@ -12019,8 +12371,7 @@
 "u": "https://www.xataka.com/investigacion/ciencia-lleva-25-anos-desmontando-multitarea-problema-que-a-nuestro-cerebro-le-encanta-engano",
 "i": "25a39d47a4",
 "r": "Tienes abiertas quince pestañas en el navegador, Slack parpadea en una esquina, contestas un WhatsApp mientras escuchas un pódcast y, en teoría, estás terminando un informe. La escena es tan cotidiana que casi parece el estado natural del trabajador moderno, pero el problema es que, desde el punto de vista cognitivo…",
-"a": "José A. Lizana",
-"im": 0.35
+"a": "José A. Lizana"
 },
 {
 "k": [
@@ -12031,9 +12382,7 @@
 "d": "2026-12-27T17:00Z",
 "t": "Últimas noticias | 27 diciembre 2026 - Tarde",
 "u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-tarde",
-"i": "251db0e21a",
-"im": -0.3,
-"ev": "0a8b849f51"
+"i": "251db0e21a"
 },
 {
 "k": [
@@ -12048,8 +12397,7 @@
 "u": "https://www.xataka.com/energia/parques-eolicos-estrecho-reciben-alertas-tiempo-real-para-evitar-que-sus-aerogeneradores-maten-aves-migratorias",
 "i": "12d652f1c8",
 "r": "Uno de los principales problemas que tienen las energías renovables no tiene nada que ver con la electricidad y mucho con el entorno. Con frecuencia se discute sobre si su despliegue puede afectar a cuestiones como el territorio, el paisaje o la biodiversidad. Sobre esto último, la energía eólica puede llegar a ser…",
-"a": "Alexandra Ramírez",
-"im": 0.35
+"a": "Alexandra Ramírez"
 },
 {
 "k": [
@@ -12062,8 +12410,7 @@
 "u": "https://www.3djuegos.com/industria-gaming/noticias/estos-15-videojuegos-vendidos-2026",
 "i": "3ab627235a",
 "r": "Nadie dudaba de que GTA 6 iba a convertirse en el videojuego más vendido 2026, pero las cifras que está consiguiendo el mundo abierto de Rockstar Games son difíciles de asimilar incluso para una franquicia tan consolidada. Los datos oficiales: Take-Two confirmó en noviembre que GTA 6 había vendido 32,5 millones de…",
-"a": "Adrián Mira",
-"im": -0.6
+"a": "Adrián Mira"
 },
 {
 "k": [
@@ -12076,8 +12423,7 @@
 "u": "https://www.xataka.com/materiales/diamante-era-escaso-que-china-aprendio-a-fabricarlo-masa",
 "i": "c49743e55b",
 "r": "Lo hemos visto con los paneles solares, también con el coche eléctrico y ahora China ha puesto en marcha su maquinaria para dominar una industria hasta ahora sustentada en el lujo y la escasez: los diamantes. Y además es que golpea a esta industria por los dos extremos: por un lado está fabricando grandes cantidades…",
-"a": "Eva R. de Luis",
-"im": 0.35
+"a": "Eva R. de Luis"
 },
 {
 "k": [
@@ -12091,8 +12437,6 @@
 "i": "cac188c710",
 "r": "El agresor, que sigue bajo custodia policial, tenía problemas psiquiátricos diagnosticados y se le imputan tres intentos de homicidio Tres ancianos de 81, 86 y 91 años, heridos tras ser apuñalados por un varón de 38 en un parque de Bilbao",
 "a": "elDiario.es Euskadi",
-"im": 0.55,
-"ev": "79e4f33935",
 "c": 1
 },
 {
@@ -12104,8 +12448,7 @@
 "d": "2026-12-27T15:05Z",
 "t": "Así ha sido el segundo paseo espacial de 2 astronautas para reparar el sistema de refrigeración de la EEI",
 "u": "https://es.euronews.com/2026/12/27/dos-astronautas-hacen-segundo-paseo-espacial-para-reparar-el-sistema-de-refrigeracion-de-l",
-"i": "890616e20a",
-"im": 0.6
+"i": "890616e20a"
 },
 {
 "k": [
@@ -14625,22 +14968,6 @@
 "k": [
 "actualidad"
 ],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-25T17:38Z",
-"t": "Vox reacciona por primera vez al discurso de Felipe VI compartiendo sus palabras sobre Urda y Adamuz",
-"u": "https://www.eldiario.es/politica/vox-reacciona-primera-vez-discurso-felipe-vi-victimas-urda-adamuz_1_13759408.html",
-"i": "d3d5f2c3d8",
-"r": "El partido de Santiago Abascal sólo se pronuncia sobre las palabras que el rey dedicó a los familiares de las víctimas El rey reclama “proteger los derechos básicos de los inmigrantes” en plena ofensiva de las derechas",
-"a": "elDiario.es",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
 "g": [],
 "s": "eurn",
 "d": "2026-12-25T17:34Z",
@@ -14686,20 +15013,6 @@
 "t": "Ascienden a 73 los muertos por el alud en el sur de Perú mientras continúan la búsqueda y la falta de ayuda",
 "u": "https://es.euronews.com/2026/12/25/ascienden-73-muertos-alud-sur-peru-mientras-continuan-busqueda-falta-ayuda",
 "i": "5695c5945e"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-25T17:03Z",
-"t": "Quevedo actuará en el carnaval de Las Palmas de Gran Canaria y en el de Santa Cruz de Tenerife",
-"u": "https://www.eldiario.es/canariasahora/cultura/quevedo-actuara-carnaval-palmas-gran-canaria-santa-cruz-tenerife_1_13759372.html",
-"i": "51ba56b61e",
-"r": "El artista canario asegura que estará \"tenso\" pero quiere disfrutar de esa actuación ya que el carnaval \"es el momento de hermandad de todo el mundo, de pasárselo bien y disfrutar\". El 22 de febrero será la actuación de Tenerife y el 27 la de Gran Canaria Quevedo y el valor de cuidar la tierra y a su gente",
-"a": "Canarias Ahora",
-"c": 1
 },
 {
 "k": [
@@ -18084,19 +18397,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [
-"Europa"
-],
-"s": "eurn",
-"d": "2026-12-23T17:00Z",
-"t": "Finlandia derriba un dron sospechoso en el centro del país en plena tensión fronteriza por Ucrania",
-"u": "https://es.euronews.com/2026/12/23/finlandia-derriba-dron-sospechoso-centro-pais-plena-tension-fronteriza-ucrania",
-"i": "9871424458"
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -18141,17 +18441,6 @@
 "r": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s…",
 "a": "Jet Propulsion Laboratory",
 "c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-23T17:00Z",
-"t": "Últimas noticias | 23 diciembre 2026 - Tarde",
-"u": "https://es.euronews.com/video/2026/12/23/ultimas-noticias-23-diciembre-2026-tarde",
-"i": "a391d33c90"
 },
 {
 "k": [
@@ -18200,30 +18489,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-23T16:22Z",
-"t": "Dubái ha impulsado el crecimiento de 16 \"unicornios\" valorados en 66 600 millones de dólares",
-"u": "https://es.euronews.com/2026/12/23/dubai-ha-impulsado-el-crecimiento-de-16-unicornios-valorados-en-66-600-millones-de-dolares",
-"i": "50728be4a9"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Europa"
-],
-"s": "eurn",
-"d": "2026-12-23T16:21Z",
-"t": "Tailandia admite que parte de sus 36 ciudadanos reclutados por Rusia fue de forma voluntaria a combatir",
-"u": "https://es.euronews.com/2026/12/23/tailandia-admite-parte-36-ciudadanos-reclutados-por-rusia-fue-de-forma-voluntaria-combatir",
-"i": "891719dd7b"
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [],
@@ -18247,19 +18512,6 @@
 "i": "683e2b86be",
 "r": "Dar el salto de las cafeteras de cápsulas al café en grano recién molido suele tener un gran freno: el espacio. Las cafeteras superautomáticas tradicionales acostumbran a ser aparatos voluminosos que ocupan media encimera. Para solucionar este problema, Cecotec acaba de presentar la Cremmaet Cube Stretta, una nueva…",
 "a": "Fran León"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eurn",
-"d": "2026-12-23T16:14Z",
-"t": "Francia modifica el calendario de las elecciones presidenciales de 2027 tras las críticas recibidas",
-"u": "https://es.euronews.com/2026/12/23/francia-modifica-el-calendario-de-las-elecciones-presidenciales-de-2027-tras-las-criticas-",
-"i": "489645e591"
 },
 {
 "k": [
@@ -18328,17 +18580,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-23T15:58Z",
-"t": "Nepal repatría a 4 cascos azules muertos por artillería israelí en Siria y exige una investigación a fondo",
-"u": "https://es.euronews.com/2026/12/23/nepal-repatria-4-cascos-azules-muertos-artilleria-israeli-siria-exige-investigacion-fondo",
-"i": "a18ef04866"
-},
-{
-"k": [
 "espacio"
 ],
 "g": [],
@@ -18354,17 +18595,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-23T15:47Z",
-"t": "La organización PETA pide al Norad que el trineo de Papá Noel en su página web sea eléctrico y sin renos",
-"u": "https://es.euronews.com/2026/12/23/la-organizacion-peta-pide-al-norad-que-el-trineo-de-papa-noel-en-su-pagina-web-sea-electri",
-"i": "0661ed1431"
-},
-{
-"k": [
 "verificacion"
 ],
 "g": [],
@@ -18374,17 +18604,6 @@
 "u": "https://maldita.es/desinfo/20261223/se-puede-saber-en-que-matadero-se-sacrifico-un-animal-por-el-inicio-del-codigo-del-etiquetado/",
 "i": "b73c138831",
 "r": "Las opiniones y puntos de vista expresados solo comprometen a su(s) autor(es) y no reflejan necesariamente los de la Unión Europea. Ni la Unión Europea ni la autoridad otorgante pueden ser considerados responsables de ellos."
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-23T15:42Z",
-"t": "Los bombardeos contra los puentes parten Zaporiyia en dos y convierten un trayecto de 20 minutos en 5 horas",
-"u": "https://es.euronews.com/2026/12/23/bombardeos-contra-puentes-parten-zaporiyia-dos-convierten-trayecto-20-minutos-5-horas",
-"i": "991c900830"
 },
 {
 "k": [
@@ -18470,19 +18689,6 @@
 "i": "09d5bffb75",
 "r": "Las opiniones y puntos de vista expresados solo comprometen a su(s) autor(es) y no reflejan necesariamente los de la Unión Europea. Ni la Unión Europea ni la autoridad otorgante pueden ser considerados responsables de ellos.",
 "kn": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Europa"
-],
-"s": "eurn",
-"d": "2026-12-23T15:04Z",
-"t": "Kos defiende que la próxima ampliación de la UE debe evitar \"caballos de Troya\" que paralicen al bloque",
-"u": "https://es.euronews.com/2026/12/23/kos-defiende-que-la-proxima-ampliacion-de-la-ue-debe-evitar-caballos-de-troya-que-paralice",
-"i": "73f7a4606e"
 },
 {
 "k": [
