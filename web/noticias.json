@@ -1,6 +1,340 @@
 {
-"fecha": "2026-12-31T06:41Z",
+"fecha": "2026-12-31T09:00Z",
 "noticias": [
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T08:43Z",
+"t": "El petróleo sube más de un 4% y se encamina a su mayor ganancia anual en 5 años",
+"u": "https://es.euronews.com/2026/12/31/el-petroleo-sube-mas-de-un-4-y-se-encamina-a-su-mayor-ganancia-anual-en-5-anos",
+"i": "174d46ec34",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T08:38Z",
+"t": "Tendencias de cruceros para 2027: bienestar, aventura, golf y carga",
+"u": "https://es.euronews.com/2026/12/31/tendencias-de-cruceros-para-2027-bienestar-aventura-golf-y-carga",
+"i": "4f599e919b",
+"im": 0.6
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-31T08:30Z",
+"t": "En 1913, un periodista inglés desató una de las \"adicciones\" más raras de la historia. En 2026, Xataka se suma a ella para celebrar el fin de año",
+"u": "https://www.xataka.com/otros/1913-periodista-ingles-desato-adicciones-raras-historia-2026-xataka-se-suma-a-ella-para-celebrar-fin-ano",
+"i": "e527ced750",
+"r": "Estamos en diciembre de 1913 y Arthur Wynne tiene lo que en jerga periodística llamaríamos \"un marrón de mil demonios\". No solo se le acaba el tiempo para cerrar la edición navideña de \"Fun\", el suplemento de chistes y pasatiempos del New York World; es que sus jefes le han pedido explícitamente que incluya un reto…",
+"a": "Javier Jiménez",
+"im": -0.55
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2026-12-31T08:30Z",
+"t": "Por qué un hielo que se hunde en una bebida alcohólica no significa que el alcohol esté adulterado",
+"u": "https://maldita.es/malditaciencia/20261231/por-que-hielo-hunde-bebida-alcoholica-no-significa-alcohol-adulterado/",
+"i": "ba52381091",
+"r": "Circula una pregunta por varias redes sociales, en especial por Tiktok: ¿es cierto que si los hielos de tu copa no flotan, es que el alcohol está adulterado? Negativo: que el hielo se mantenga en la parte superior o inferior de la mezcla dependerá de la densidad del propio hielo y de los líquidos que el vaso contenga…",
+"kn": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Inteligencia artificial",
+"Robots"
+],
+"s": "xat",
+"d": "2026-12-31T08:29Z",
+"t": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\"",
+"u": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
+"i": "7eab6ab623",
+"r": "El equipo de ingeniería de SpaceX usó de tapadillo los modelos de Anthropic para entrenar a Grok, según The New York Times. Esta práctica de usar a Claude como profesor se prolongó durante más de un año y en ese periodo se apañaron para sortear los sucesivos bloqueos.",
+"a": "Eva R. de Luis",
+"im": 0.35,
+"ev": "7eab6ab623"
+},
+{
+"k": [
+"verificacion"
+],
+"g": [
+"Política"
+],
+"s": "maldita",
+"d": "2026-12-31T08:24Z",
+"t": "Qué sabemos sobre si Milei ha ofrecido a Trump enviar “soldados argentinos” a Cuba",
+"u": "https://maldita.es/desinfo/20261231/milei-le-ha-ofrecido-a-su-amigo-donald-trump-el-envio-de-soldados-argentinos-para-participar-en-la-operacion-militar-sobre-cuba/",
+"i": "652fef6ed8",
+"r": "Posteriormente (aunque también antes del ataque), Milei publicó un vídeo donde demostraba que, a lo largo de los años, siempre se ha posicionado a favor de la intervención militar en Cuba. Además, a partir del segundo 11 muestra su apoyo a Trump a través de un discurso donde dijo que: “Afortunadamente, gracias al…",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-31T08:23Z",
+"t": "Detenido un hombre en Zuera por acosar presuntamente a 33 niñas y amenazar de muerte a sus progenitores",
+"u": "https://www.eldiario.es/aragon/politica/detenido-hombre-zuera-acosar-presuntamente-33-ninas-amenazar-muerte-progenitores_1_13767759.html",
+"i": "f64ed31569",
+"r": "La Guardia Civil sostiene que las seguía y las grababa con el móvil, también a través de las ventanas de un complejo deportivo, y ha intervenido en su domicilio 21 discos duros y memorias USB",
+"a": "ElDiarioAragón",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2026-12-31T08:01Z",
+"t": "Sí, el alcohol engorda (y además, su alta carga calórica no aporta nutrientes)",
+"u": "https://maldita.es/malditaciencia/20261231/alcohol-engorda-carga-calorica-nutrientes/",
+"i": "70ab107b4f",
+"r": "No es la primera vez que nos preguntáis si el alcohol puede ayudarnos a adelgazar o, por el contrario, contribuye a que ganemos algún que otro kilo. Vuestra duda viene de este texto que dice que, pese a la creencia popular de que la gran carga calórica del alcohol se relaciona con un incremento de peso, \"el alcohol…",
+"kn": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-31T08:00Z",
+"t": "'Dune: Parte 3' esquiva la polémica y se estrenará en China según lo previsto antes de que termine el año",
+"u": "https://www.espinof.com/estrenos/dune-parte-3-esquiva-polemica-se-estrenara-china-previsto-termine-ano",
+"i": "aca7010d1f",
+"r": "'Dune: Parte 3' finalmente llegará a los cines de China continental el 31 de diciembre, tal y como estaba previsto al principio. La confirmación oficial pone fin a casi dos semanas de incertidumbre sobre el estreno de la nueva película de Denis Villeneuve, después de que se cancelaran varios pases anticipados y los…",
+"a": "Belén Prieto",
+"im": -0.05
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-31T08:00Z",
+"t": "Carl Zeiss no podía pasar mucho tiempo sentado por una hernia. Gracias a eso fundó un gigante de la óptica hace 180 años",
+"u": "https://www.xataka.com/historia-tecnologica/carl-zeiss-no-podia-pasar-mucho-tiempo-sentado-hernia-gracias-a-eso-fundo-gigante-optica-hace-180-anos",
+"i": "8513e14057",
+"r": "La Historia son batallas, reyes, tendencias, descubrimientos y revoluciones, sí; pero también casualidades. Decía Sainte-Beuve que toda la historia de la Humanidad hubiera cambiado radicalmente si una bala hubiera matado a Napoleón y no sé si estaba en lo cierto, pero hay ocasiones en las que resulta muy difícil no…",
+"a": "Javier Jiménez",
+"im": -0.55
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2026-12-31T08:00Z",
+"t": "La sequedad en la boca que provocan las pepitas de las uvas se debe a los taninos",
+"u": "https://maldita.es/malditaciencia/20261231/sequedad-boca-uvas-taninos/",
+"i": "285c7cc3f2",
+"r": "Resuelta la polémica sobre sus pepitas (acerca de las que no hay evidencias de que causen más atragantamientos) y subrayado el peligro que sí suponen si se consumen enteras, especialmente entre los más pequeños, es hora de responder a la duda definitiva: ¿a qué se debe la sensación de aspereza que notamos en la boca…",
+"kn": 1
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2026-12-31T08:00Z",
+"t": "¿Qué sabemos de la existencia de la estrella de Belén como fenómeno astronómico?",
+"u": "https://maldita.es/malditaciencia/20261231/que-sabemos-de-la-existencia-de-la-estrella-de-belen-como-fenomeno-astronomico-2/",
+"i": "a632a73f31",
+"r": "Otro clásico de las navidades es si realmente existió una brillante estrella de repentina aparición que guio a tres sabios \"magos\" de Oriente hacia el portal donde un niño acababa de nacer. La única referencia a este supuesto fenómeno astronómico la encontramos en algún que otro versículo de la Biblia. Teniendo esto…",
+"kn": 1
+},
+{
+"k": [
+"ciencia",
+"actualidad"
+],
+"g": [
+"Naturaleza",
+"España"
+],
+"s": "xat",
+"d": "2026-12-31T07:30Z",
+"t": "España se alía con Francia, Portugal y Andorra para salvar al desmán ibérico tras una gran caída de su población",
+"u": "https://www.xataka.com/ecologia-y-naturaleza/espana-se-alia-francia-portugal-andorra-para-salvar-al-desman-iberico-gran-caida-su-poblacion",
+"i": "0374719866",
+"r": "El desmán ibérico es sin duda uno de los mamíferos más singulares y desconocidos de la península ibérica, y ahora acaba de recibir su mayor balón de oxígeno hasta la fecha. Precisamente España, Francia, Portugal y Andorra han unido fuerzas en LIFE Save Desman al poner encima de la mesa 17.561.151 euros hasta diciembre…",
+"a": "José A. Lizana",
+"im": 0.35
+},
+{
+"k": [
+"verificacion",
+"actualidad",
+"economia",
+"tecnologia"
+],
+"g": [
+"Estafas",
+"Política",
+"Inversión"
+],
+"s": "maldita",
+"d": "2026-12-31T07:19Z",
+"t": "\"Electoral fraud\" and the sowing of distrust: how Russian propaganda has operated during elections worldwide in 2026",
+"u": "https://maldita.es/investigaciones/20261231/electoral-fraud-russian-propaganda-elections-worldwide-2026/",
+"en": 1,
+"i": "74ab488d9d",
+"r": "Throughout 2026, several elections have taken place in which Russian propaganda has amplified narratives across various countries, concerning alleged electoral fraud or a lack of transparency in the electoral process. One example is Colombia, where TASS, Sputnik Mundo, and Actualidad RT published content regarding the…",
+"im": -0.05
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [],
+"s": "3dj",
+"d": "2026-12-31T07:16Z",
+"t": "La resurrección de Silent Hill no acaba con el remake del primer juego. Konami tiene muchos más planes para su saga de terror",
+"u": "https://www.3djuegos.com/juegos/silent-hill-2-remake/noticias/resurreccion-silent-hill-no-acaba-remake-primer-juego-konami-tiene-muchos-planes-para-su-saga-terror",
+"i": "4fb092c11e",
+"r": "Hace no tantos años, los fans de Silent Hill no sabían si volverían a disfrutar de un nuevo videojuego de la franquicia. Sin embargo, Konami consiguió revitalizar una de las sagas de terror más importantes de la industria con tres lanzamientos en tres años consecutivos. Aunque actualmente el único título anunciado que…",
+"a": "Adrián Mira",
+"im": 0.3
+},
+{
+"k": [
+"verificacion",
+"actualidad",
+"economia",
+"tecnologia"
+],
+"g": [
+"Estafas",
+"Política",
+"Inversión"
+],
+"s": "maldita",
+"d": "2026-12-31T07:16Z",
+"t": "El \"fraude electoral\" y la siembra de desconfianza: así ha funcionado la propaganda rusa en las elecciones de 2026 en todo el mundo",
+"u": "https://maldita.es/investigaciones/20261231/fraude-electoral-propaganda-rusa-elecciones-2026/",
+"i": "b5305a0348",
+"r": "Son varios los comicios que se han celebrado a lo largo de 2026 en los que la propaganda rusa ha amplificado narrativas relacionadas con un supuesto fraude electoral o un proceso poco transparente en diferentes países. Un ejemplo es Colombia, donde TASS, Sputnik Mundo y Actualidad RT publicaron “contenidos sobre el…",
+"im": 1.5
+},
+{
+"k": [
+"actualidad",
+"historia"
+],
+"g": [
+"Libros"
+],
+"s": "eurn",
+"d": "2026-12-31T07:16Z",
+"t": "El 'Libro de los milagros', manuscrito alemán que revela los miedos del Renacimiento",
+"u": "https://es.euronews.com/2026/12/31/el-libro-de-los-milagros-manuscrito-aleman-que-revela-los-miedos-del-renacimiento",
+"i": "75e6e8ff9e",
+"im": 0.6
+},
+{
+"k": [
+"tecnologia",
+"ciencia"
+],
+"g": [],
+"s": "sinc",
+"d": "2026-12-31T07:00Z",
+"t": "La mejor imagen de la Tierra para despedir el año: auroras boreales en el Polo Norte captadas por Smile",
+"u": "https://www.agenciasinc.es/Noticias/la-mejor-imagen-de-la-tierra-para-despedir-el-ano-auroras-boreales-en-el-polo-norte-captadas-por-smile",
+"i": "e5e2f743a2",
+"r": "No es otro planeta, es la Tierra. Esta fotografía la tomó Smile, un satélite de la Agencia Espacial Europea y la Academia China de Ciencias que despegó de Kurú, en la Guayana Francesa, el 19 de mayo de 2026. En ella se muestra un anillo de auroras boreales visto en el hemisferio norte",
+"a": "Manuel Diz-Folgar y Carlos Ulloa Sandre",
+"im": 0.8,
+"c": 1
+},
+{
+"k": [
+"sociedad",
+"ciencia"
+],
+"g": [
+"Igualdad"
+],
+"s": "sinc",
+"d": "2026-12-31T07:00Z",
+"t": "Diez hombres y mujeres de ciencia que nos dejaron en 2026",
+"u": "https://www.agenciasinc.es/Noticias/diez-hombres-y-mujeres-de-ciencia-que-nos-dejaron-en-2026",
+"i": "91e105c9fd",
+"r": "En 2026 hemos despedido a diez grandes personalidades que destacaron en diferentes campos de la ciencia. Su inspiración sigue calando en los científicos y científicas actuales y su legado continuará vivo a través de investigaciones futuras.",
+"a": "SINC",
+"im": 0.8,
+"c": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-31T06:49Z",
+"t": "La NSA vuelve a la carga con la migración poscuántica: estos son los algoritmos que quiere jubilar cuanto antes",
+"u": "https://www.xataka.com/seguridad/nsa-vuelve-a-carga-migracion-poscuantica-estos-algoritmos-que-quiere-jubilar-cuanto-antes",
+"i": "4b53ab0893",
+"r": "La NSA ha vuelto a hablar sobre la migración a la criptografía poscuántica y ha insistido en pisar en acelerador. El comunicado, firmado tanto por la Agencia de Seguridad Nacional estadounidense como por la CISA, el NIST y las oficinas del Director de Inteligencia Nacional y del Director Nacional de Ciberseguridad de…",
+"a": "Eva R. de Luis",
+"im": -0.55
+},
+{
+"k": [
+"actualidad",
+"historia"
+],
+"g": [
+"España",
+"Lengua"
+],
+"s": "eurn",
+"d": "2026-12-31T06:45Z",
+"t": "Unidos por Goya: una donación clave al Prado revela la mirada francesa sobre el icono español",
+"u": "https://es.euronews.com/2026/12/31/el-prado-recibe-un-don-clave-que-revela-la-mirada-francesa-sobre-goya",
+"i": "cca608b14d",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-31T06:45Z",
+"t": "Las 5 disputas comerciales que marcarán la relación entre la UE y EE.UU. en 2027",
+"u": "https://es.euronews.com/2026/12/31/las-5-disputas-comerciales-que-marcaran-la-relacion-entre-la-ue-y-eeuu-en-2027",
+"i": "75e10948e8",
+"im": 1.05
+},
 {
 "k": [
 "videojuegos"
@@ -39,10 +373,10 @@
 ],
 "s": "eurn",
 "d": "2026-12-31T06:02Z",
-"t": "Ciudades europeas se adaptan al cambio climático en 2026",
+"t": "Cómo se adaptan las ciudades europeas al cambio climático en 2026: estos son sus diferentes proyectos",
 "u": "https://es.euronews.com/2026/12/31/ciudades-europeas-se-adaptan-al-cambio-climatico-en-2026",
 "i": "f15419bad8",
-"im": 0.6,
+"im": -0.3,
 "ev": "f15419bad8"
 },
 {
@@ -69,6 +403,24 @@
 "u": "https://es.euronews.com/2026/12/31/en-2027-los-viajes-van-de-las-grand-odysseys-a-los-un-adulting",
 "i": "7c1540c87b",
 "im": 0.6
+},
+{
+"k": [
+"actualidad",
+"sociedad"
+],
+"g": [
+"Justicia"
+],
+"s": "gv",
+"d": "2026-12-31T06:00Z",
+"t": "Sentencia de Corte Internacional de Justicia resuelve que Myanmar cometió genocidio contra los rohinyá",
+"u": "https://es.globalvoices.org/2026/12/31/sentencia-de-corte-internacional-de-justicia-resuelve-que-myanmar-cometio-genocidio-contra-los-rohinya/",
+"i": "0ad0cf5f14",
+"r": "\"Esta sentencia también me trae una sensación de sanación. Siento como si finalmente se le hubiera puesto nombre a una de las enfermedades crónicas que padece Myanmar\".",
+"a": "Mong Palatino",
+"im": 0.45,
+"c": 1
 },
 {
 "k": [
@@ -1137,6 +1489,7 @@
 "r": "SpaceX cortó el acceso a Claude el mes pasado tras las quejas de su rival y frenó los proyectos en los que participaban cientos de trabajadores, según revela 'The New York Times' El jefe de IA de Meta llama “retrasados” a los humanos y vaticina que los gigantes tecnológicos dominarán la economía",
 "a": "elDiario.es",
 "im": 0.55,
+"ev": "7eab6ab623",
 "c": 1
 },
 {
@@ -1688,7 +2041,7 @@
 ],
 "s": "eurn",
 "d": "2026-12-30T14:18Z",
-"t": "La UE eleva a 1.850 millones de euros la financiación para atraer talento científico",
+"t": "La UE eleva a 1.850 millones de euros su financiación para atraer talento científico de todo el mundo",
 "u": "https://es.euronews.com/2026/12/30/la-ue-eleva-a-1850-millones-de-euros-la-financiacion-para-atraer-talento-cientifico",
 "i": "985593e8f1",
 "im": 1.05
@@ -1844,17 +2197,20 @@
 },
 {
 "k": [
-"actualidad"
+"actualidad",
+"tecnologia"
 ],
 "g": [
-"Europa"
+"Europa",
+"Internet"
 ],
 "s": "eurn",
 "d": "2026-12-30T13:37Z",
-"t": "Varios países europeos preparan restricciones en redes para menores en 2027",
+"t": "Redes sociales: Europa endurece el acceso de los menores en 2027",
 "u": "https://es.euronews.com/2026/12/30/varios-paises-europeos-preparan-restricciones-en-redes-para-menores-en-2027",
 "i": "014071edaf",
-"im": 0.6
+"im": 0.6,
+"ev": "014071edaf"
 },
 {
 "k": [
@@ -5122,7 +5478,8 @@
 "t": "Grecia aplicará la prohibición de redes sociales para menores de 15 años desde enero de 2027",
 "u": "https://es.euronews.com/2026/12/29/grecia-aplicara-desde-enero-de-2027-la-prohibicion-de-redes-para-menores-de-15",
 "i": "db00ab4e41",
-"im": 0.6
+"im": 0.6,
+"ev": "014071edaf"
 },
 {
 "k": [
@@ -5154,8 +5511,7 @@
 "i": "e628d3fba1",
 "r": "Las películas de 'Dune' de Denis Villeneuve beben de muchas influencias, pero hay una que parece haber dejado una huella especialmente profunda en su última entrega: la trilogía de 'El Padrino', dirigida por Francis Ford Coppola.",
 "a": "Belén Prieto",
-"im": 0.3,
-"ev": "e628d3fba1"
+"im": 0.3
 },
 {
 "k": [
@@ -7065,8 +7421,7 @@
 "i": "f7d50b6700",
 "r": "Convertirse en otra persona nunca había sonado tan desagradable. Robert Pattinson se mete en la piel de Scytale en 'Dune: Parte Tres', el asesino capaz de modificar su apariencia física para adoptar la identidad de otros personajes. Una habilidad que no solo exigía un importante trabajo visual, sino también una…",
 "a": "Víctor Mopez",
-"im": 0.3,
-"ev": "e628d3fba1"
+"im": 0.3
 },
 {
 "k": [
@@ -11301,8 +11656,7 @@
 "u": "https://www.xataka.com/movilidad/marcas-coches-fiables-para-2027-china-arrasa-ventas-este-ranking-manda-japon",
 "i": "34ee1a784e",
 "r": "Puede que cambies de móvil cada dos o tres años, pero cuando hablamos de un coche, el periodo de renovación se estira mucho más, entre otras porque la inversión es notablemente más alta. Más allá de elecciones como el formato, la tecnología de propulsión, el tamaño o el presupuesto, hay una virtud que todo el mundo…",
-"a": "Eva R. de Luis",
-"im": 0.35
+"a": "Eva R. de Luis"
 },
 {
 "k": [
@@ -11313,8 +11667,7 @@
 "d": "2026-12-27T08:54Z",
 "t": "Zelenski advierte de un posible ataque masivo ruso antes de Año Nuevo",
 "u": "https://es.euronews.com/2026/12/27/zelenski-advierte-de-un-posible-ataque-masivo-ruso-antes-de-ano-nuevo",
-"i": "6e2baed08f",
-"im": 1.05
+"i": "6e2baed08f"
 },
 {
 "k": [
@@ -11327,9 +11680,7 @@
 "d": "2026-12-27T08:47Z",
 "t": "Díaz-Canel asegura que Cuba no se rendirá ante una posible agresión militar de Estados Unidos",
 "u": "https://es.euronews.com/2026/12/27/diaz-canel-asegura-que-cuba-no-se-rendira-ante-una-posible-agresion-militar-de-estados-uni",
-"i": "ff658226ee",
-"im": 0.6,
-"ev": "1838483efa"
+"i": "ff658226ee"
 },
 {
 "k": [
@@ -11343,7 +11694,6 @@
 "i": "8b6cbd843b",
 "r": "Las fuentes consultadas explican que se ha borrado el mensaje al detectarlo y que se están analizando las circunstancias de lo sucedido para aclarar cómo se ha podido producir La Ertzaintza confirma la desaparición de los ocho agentes del grupo especializado en delitos viales, Eten",
 "a": "Iker Rioja Andueza",
-"im": 0.55,
 "c": 1
 },
 {
@@ -11355,8 +11705,7 @@
 "d": "2026-12-27T08:28Z",
 "t": "El Niño deja 13 muertos por calor extremo en Bolivia y obliga a evacuar una localidad en Paraguay",
 "u": "https://es.euronews.com/2026/12/27/el-nino-deja-13-muertos-por-calor-extremo-en-bolivia-y-obliga-a-evacuar-una-localidad-en-p",
-"i": "7cd92f46b6",
-"im": 1.05
+"i": "7cd92f46b6"
 },
 {
 "k": [
@@ -11371,8 +11720,7 @@
 "u": "https://www.3djuegos.com/juegos/memoria/noticias/gog-tiene-otro-regalo-navidad-para-jugadores-pc-aventura-fantasia-89-resenas-positivas",
 "i": "04e1e5a556",
 "r": "La Navidad está siendo una gran época para ampliar nuestra biblioteca de videojuegos en PC sin gastar ni un solo euro. Si bien Epic Games Store continúa regalando títulos a diario, GOG también ha estado celebrando esta fiesta con sus Rebajas de invierno, que incluye más de 8.000 ofertas con descuentos de hasta el 95%…",
-"a": "Adrián Mira",
-"im": -0.6
+"a": "Adrián Mira"
 },
 {
 "k": [
@@ -11387,8 +11735,7 @@
 "u": "https://www.espinof.com/estrenos/vengadores-doomsday-sacrilegio-que-le-hace-flaco-favor-a-mejores-series-marvel-creo-que-se-han-cargado-despedida-que-era-perfecta",
 "i": "1c9ef2ce89",
 "r": "El Universo Cinematográfico de Marvel lleva años construyendo una enorme historia compartida en la que cada película y serie añade nuevas piezas al puzle. Sin embargo, no todas las decisiones de sus últimas producciones están convenciendo al público. 'Vengadores: Doomsday' ha llegado con la intención de cambiar por…",
-"a": "Belén Prieto",
-"im": -0.05
+"a": "Belén Prieto"
 },
 {
 "k": [
@@ -11403,8 +11750,7 @@
 "u": "https://www.xataka.com/aplicaciones/whatsapp-cambia-cifrado-sus-mensajes-para-amenaza-que-no-existe-ordenador-cuantico",
 "i": "487c77e8f6",
 "r": "En plena oleada de ciberataques y tras la advertencia de la NSA para migrar absolutamente todo hacia la criptografía poscuántica, Meta ha hecho los deberes con WhatsApp y ha anunciado que está desplegando la protección poscuántica híbrida en el cifrado de extremo a extremo de la app de mensajería por excelencia. De…",
-"a": "Eva R. de Luis",
-"im": 0.35
+"a": "Eva R. de Luis"
 },
 {
 "k": [
@@ -11421,8 +11767,7 @@
 "d": "2026-12-27T07:17Z",
 "t": "Así es como cinéfilos franceses están salvando películas caseras antiguas y crean memoria colectiva",
 "u": "https://es.euronews.com/2026/12/27/cinefilos-franceses-salvan-peliculas-caseras-antiguas-y-crean-memoria-colectiva",
-"i": "e00809e945",
-"im": -0.3
+"i": "e00809e945"
 },
 {
 "k": [
@@ -11437,8 +11782,7 @@
 "u": "https://www.3djuegos.com/manga-anime/noticias/despues-decadas-anime-gundam-quiere-reunir-sus-distintas-series-nuevo-videojuego",
 "i": "401c52b419",
 "r": "Con 47 años a sus espaldas, Gundam todavía no tiene planes de retirarse. Bandai Namco ha anunciado que Gundam Blitz Order, un videojuego para dispositivos móviles, acaba de entrar en su fase de prerregistro. Este videojuego contará con los mechas de distintas etapas de la franquicia y los pondrá en común en combate…",
-"a": "Raquel Cervantes",
-"im": 0.3
+"a": "Raquel Cervantes"
 },
 {
 "k": [
@@ -11449,8 +11793,7 @@
 "d": "2026-12-27T07:13Z",
 "t": "Israel acaba con la vida de Bilal Abu Issa, jefe del Estado Mayor de Hezbolá",
 "u": "https://es.euronews.com/2026/12/27/israel-acaba-con-la-vida-de-bilal-abu-issa-jefe-del-estado-mayor-de-hezbola",
-"i": "fa15747428",
-"im": 1.05
+"i": "fa15747428"
 },
 {
 "k": [
@@ -11463,8 +11806,7 @@
 "u": "https://www.xataka.com/musica/tres-anos-antes-ipod-reproductor-mp3-puso-pie-guerra-a-industria-musical-rio-pmp300",
 "i": "235a4778cb",
 "r": "En la actualidad, el consumo de música se produce principalmente a través de plataformas de streaming. Si queremos escuchar una canción o un álbum, simplemente tenemos que entrar a una app como Spotify, buscar su nombre y ¡voilà! A mediados de la década de los noventa, varios años antes de la llegada del iPod, el…",
-"a": "Javier Marquez",
-"im": 0.8
+"a": "Javier Marquez"
 },
 {
 "k": [
@@ -11479,8 +11821,7 @@
 "d": "2026-12-27T07:00Z",
 "t": "Nvidia cierra 2026 entre récords históricos, escándalos y una creciente presión sobre su imperio de la IA",
 "u": "https://es.euronews.com/2026/12/27/nvidia-cierra-2026-bajo-escrutinio-regulador-pese-a-record-de-ingresos-y-nueva-plataforma",
-"i": "960955fe4a",
-"im": 1.05
+"i": "960955fe4a"
 },
 {
 "k": [
@@ -18297,49 +18638,6 @@
 },
 {
 "k": [
-"actualidad",
-"espacio"
-],
-"g": [
-"Cohetes",
-"Estrellas y galaxias"
-],
-"s": "eurn",
-"d": "2026-12-23T08:49Z",
-"t": "SpaceX recupera por primera vez las dos piezas del cohete Starship",
-"u": "https://es.euronews.com/video/2026/12/23/spacex-recupera-por-primera-vez-las-dos-etapas-del-cohete-starship",
-"i": "af857dc823"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política",
-"España"
-],
-"s": "eurn",
-"d": "2026-12-23T08:48Z",
-"t": "Cayetana Álvarez de Toledo, elegida nueva presidenta del Congreso en España con 186 votos a favor",
-"u": "https://es.euronews.com/2026/12/23/espana-constituye-las-cortes-las-claves-de-la-nueva-legislatura-con-el-reparto-de-poder-en",
-"i": "6a2f6cbcce"
-},
-{
-"k": [
-"actualidad",
-"economia"
-],
-"g": [
-"Europa"
-],
-"s": "eurn",
-"d": "2026-12-23T08:45Z",
-"t": "Navidad 2026 en Europa: La inflación encarece la energía y los alimentos",
-"u": "https://es.euronews.com/2026/12/23/navidad-2026-en-europa-la-inflacion-encarece-la-energia-y-los-alimentos-de-los-hogares",
-"i": "84fb2b80fd"
-},
-{
-"k": [
 "sociedad"
 ],
 "g": [
@@ -18382,20 +18680,6 @@
 "i": "26065b9867",
 "r": "Este mes, y antes del plazo previsto, Digi ha completado la entrega de los 6 millones de accesos de red de fibra óptica que vendió a Onivia en 2024. Eso ha despertado algunas dudas en los clientes del operador rumano: ¿a qué lugares afecta? ¿Qué cambia a partir de ahora para los usuarios finales? ¿Qué beneficio saca…",
 "a": "Laura Sacristán"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"España",
-"Europa"
-],
-"s": "eurn",
-"d": "2026-12-23T08:36Z",
-"t": "España y Portugal, los destinos europeos más baratos del verano de 2027",
-"u": "https://es.euronews.com/2026/12/23/portugal-lidera-los-destinos-europeos-mas-baratos-del-verano-de-2027",
-"i": "f723d6ba48"
 },
 {
 "k": [
@@ -18447,18 +18731,6 @@
 },
 {
 "k": [
-"actualidad",
-"historia"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-23T08:09Z",
-"t": "Un análisis con rayos X revela una corrección oculta en un papiro egipcio de hace 2.260 años",
-"u": "https://es.euronews.com/2026/12/23/rayos-x-descubren-cambios-en-una-declaracion-de-testigo-del-egipto-antiguo",
-"i": "6ffa41e1c4"
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -18487,55 +18759,6 @@
 },
 {
 "k": [
-"actualidad",
-"espacio"
-],
-"g": [
-"Cohetes"
-],
-"s": "eurn",
-"d": "2026-12-23T08:00Z",
-"t": "Cohetes reutilizables: ¿La clave para una industria espacial más verde?",
-"u": "https://es.euronews.com/2026/12/23/cohetes-reutilizables-la-clave-para-una-industria-espacial-mas-verde",
-"i": "442c6074d1"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Europa"
-],
-"s": "eurn",
-"d": "2026-12-23T07:41Z",
-"t": "Unos nuevos ataques rusos con misiles dejan al menos 7 muertos en Ucrania horas antes de la tregua de Navidad",
-"u": "https://es.euronews.com/2026/12/23/ataques-rusos-con-misiles-dejan-al-menos-7-muertos-en-ucrania-horas-antes-de-la-tregua-de-",
-"i": "16b4961f64"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-23T07:39Z",
-"t": "Druidas y visitantes celebran el primer amanecer tras el solsticio en Stonehenge",
-"u": "https://es.euronews.com/video/2026/12/23/druidas-y-visitantes-celebran-el-primer-amanecer-tras-el-solsticio-en-stonehenge",
-"i": "256c50f7c5"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-23T07:01Z",
-"t": "Drones bajo órdenes rusas habrían causado una explosión en Serbia, según el 'New York Times'",
-"u": "https://es.euronews.com/2026/12/23/drones-ordenados-por-rusia-habrian-causado-una-explosion-en-serbia-segun-el-new-york-times",
-"i": "511e3b0a5e"
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -18548,19 +18771,6 @@
 "i": "cef993111c",
 "r": "Día después de tirar a la basura los décimos de la lotería que no han tocado (o de ver si recogemos ya las ganancias) pero lo que no ha tocado en suerte. Sea como sea, tenemos un nuevo día de refugiarnos en el streaming con alguna de las 42 series, películas y documentales que llegan desde hoy a Netflix, Prime Video…",
 "a": "Albertini"
-},
-{
-"k": [
-"actualidad",
-"historia",
-"videojuegos"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-23T06:59Z",
-"t": "Spielberg y Schwarzenegger rinden homenaje a Clint Eastwood tras su muerte",
-"u": "https://es.euronews.com/2026/12/23/muere-a-los-96-anos-clint-eastwood-spielberg-y-schwarzenegger-le-rinden-homenaje",
-"i": "314638caaa"
 },
 {
 "k": [
@@ -22703,17 +22913,6 @@
 },
 {
 "k": [
-"sociedad"
-],
-"g": [],
-"s": "pj",
-"d": "2026-12-16T07:00Z",
-"t": "El jurado declara culpable de asesinato con alevosía y ensañamiento al acusado de matar a pedradas a un hombre en Barakaldo",
-"u": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Pais-Vasco/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-jurado-declara-culpable-de-asesinato-con-alevosia-y-ensanamiento-al-acusado-de-matar-a-pedradas-a-un-hombre-en-Barakaldo-",
-"i": "d7c957cccf"
-},
-{
-"k": [
 "psicologia"
 ],
 "g": [],
@@ -24931,21 +25130,6 @@
 "t": "Advertencias de la CNMV de entidades no registradas",
 "u": "https://www.cnmv.es/Portal/AlDia/NotasPrensa.aspx?tipo=5#20261130112000",
 "i": "b167c36375"
-},
-{
-"k": [
-"sociedad",
-"ciencia"
-],
-"g": [],
-"s": "sinc",
-"d": "2026-11-30T07:40Z",
-"t": "Así es como la interocepción regula los ‘nervios’ durante las elecciones",
-"u": "https://www.agenciasinc.es/Noticias/asi-es-como-la-interocepcion-regula-los-nervios-durante-las-elecciones",
-"i": "0efaa230dc",
-"r": "La interocepción es un sentido que nos permite entender las sensaciones de nuestro organismo, una habilidad que un estudio reciente propone como beneficiosa contra las posibles consecuencias en la salud física y emocional de los votantes durante unas elecciones.",
-"a": "SINC",
-"c": 1
 },
 {
 "k": [
