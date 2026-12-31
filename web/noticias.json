@@ -1,6 +1,322 @@
 {
-"fecha": "2026-12-31T17:55Z",
+"fecha": "2026-12-31T20:53Z",
 "noticias": [
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T20:32Z",
+"t": "Hong Kong recibe 2027 con el mayor espectáculo de fuegos artificiales de su historia",
+"u": "https://es.euronews.com/2026/12/31/hong-kong-2027-mayor-espectaculo-fuegos-artificiales-historia-drones-ano-nuevo",
+"i": "48a8107528",
+"im": 0.6,
+"ev": "48a8107528"
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-31T20:30Z",
+"t": "\"Todas las demás películas palidecen a su lado\". Tom Hanks afirma que es la mayor obra maestra de la historia del cine",
+"u": "https://www.espinof.com/actores-y-actrices/todas-demas-peliculas-palidecen-a-su-lado-tom-hanks-afirma-que-mayor-obra-maestra-historia-cine",
+"i": "a3a88336e8",
+"r": "Tom Hanks es uno de los actores más queridos y respetados de Hollywood, contando además una carrera que abarca ya 50 años, en los cuales ha tenido tiempo para participar en numerosas películas inolvidables. Cada cual tendrá una película favorita suya, pero de los trabajos ajenos él tiene muy claro cuál considera que…",
+"a": "Mikel Zorrilla",
+"im": -0.05
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "eld",
+"d": "2026-12-31T20:16Z",
+"t": "Ayuso celebra la derrota de Sánchez y deja un recado a los profesores en huelga en su discurso de final de año",
+"u": "https://www.eldiario.es/madrid/ayuso-celebra-derrota-sanchez-deja-recado-profesores-huelga-discurso-final-ano_1_13768028.html",
+"i": "4872b87524",
+"r": "La presidenta autonómica atribuye parte de la victoria de la derecha a \"la firmeza de Madrid\" ante el Gobierno y se alegra de los aires de \"ilusión\" en Cuba y Venezuela tras la intervención ilegal de EEUU Las polémicas del 'año horrible' de Ayuso: del fallido viaje a México al escándalo del ático o la huelga educativa",
+"a": "Marta Barandela",
+"im": -0.8,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "eld",
+"d": "2026-12-31T20:02Z",
+"t": "Moreno obvia el pacto con Vox en su mensaje navideño al defender que su modelo de \"moderación\" da \"resultados\"",
+"u": "https://www.eldiario.es/andalucia/moreno-obvia-pacto-vox-mensaje-navideno-defender-modelo-moderacion-da-resultados_1_13768822.html",
+"i": "8507af8201",
+"r": "\"La vía andaluza sigue adelante\", asegura en un discurso desde la casa natal de García Lorca en el que ha celebrado que 2027 \"traerá un tiempo nuevo\" en España que será de \"reconciliación social y política\", ha vuelto a sembrar dudas sobre la seguridad del AVE y se ha descartado para irse al Gobierno central Juanma Moreno vira hacia la 'España de Vox' sin contestación en las izquierdas: “Dios guarde el sanchismo muchos años”",
+"a": "Antonio Morente",
+"im": -0.8,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [],
+"s": "3dj",
+"d": "2026-12-31T20:00Z",
+"t": "Durante cuatro meses, uno de los grandes creativos de Final Fantasy atendió las llamadas de jugadores enfadados. Aquello marcaría sus siguientes videojuegos",
+"u": "https://www.3djuegos.com/retro-gaming/noticias/durante-cuatro-meses-uno-grandes-creativos-final-fantasy-atendio-llamadas-jugadores-enfadados-aquello-marcaria-sus-siguientes-videojuegos",
+"i": "445744ef74",
+"r": "Con motivo de los recientes The Game Awards, desde 3DJuegos tuvimos la oportunidad de entrevistar a Yasumi Matsuno, una de los grandes nombres de los RPG, con motivo de su próximo proyecto, Lost Order. Este nos ofreció su visión actual sobre el género y los planes que tiene para el futuro, pero, mucho antes, el…",
+"a": "Raquel Cervantes",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T20:00Z",
+"t": "Hong Kong recibe 2027 con su mayor espectáculo de fuegos artificiales, según los organizadores",
+"u": "https://es.euronews.com/video/2026/12/31/hong-kong-recibe-2027-con-su-mayor-espectaculo-de-fuegos-artificiales-segun-los-organizado",
+"i": "c9051b6ea9",
+"im": 0.6,
+"ev": "48a8107528"
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PlayStation"
+],
+"s": "3dj",
+"d": "2026-12-31T19:16Z",
+"t": "Shawn Layden (65 años), exjefe de PlayStation: \"En los videojuegos, todos los caminos conducen o emanan de Miyamoto\"",
+"u": "https://www.3djuegos.com/ps5/noticias/shawn-layden-65-anos-exjefe-playstation-videojuegos-todos-caminos-conducen-emanan-miyamoto",
+"i": "4faca134bc",
+"r": "Sin duda, Shigeru Miyamoto es uno de los creativos más importantes e influyentes de toda la industria de los videojuegos. Las franquicias que ideó, así como la filosofía que transmitió a los desarrolladores de Nintendo, han dejado una huella tan grande en el sector del entretenimiento que todas las personas vinculadas…",
+"a": "Brenda Giacconi",
+"im": 0.3
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-31T19:00Z",
+"t": "Denzel Washington sobre su derrota en los Premios Óscar contra Al Pacino: \"No quería ganar aquella vez. Me habría sentido mal\"",
+"u": "https://www.espinof.com/actores-y-actrices/que-denzel-washington-no-queria-oscar-malcolm-x-me-habria-sentido-mal",
+"i": "5f6aaed3cf",
+"r": "Hay derrotas que duelen más a quienes las contemplan desde fuera que a sus propios protagonistas. Denzel Washington lo sabe bien. Aunque muchos consideran que su interpretación de 'Malcolm X' en la película de Spike Lee es uno de los mejores trabajos de toda su carrera, el actor nunca lamentó quedarse sin el Oscar a…",
+"a": "Víctor Mopez",
+"im": 0.3
+},
+{
+"k": [
+"tecnologia",
+"actualidad"
+],
+"g": [
+"Energía",
+"España"
+],
+"s": "xat",
+"d": "2026-12-31T19:00Z",
+"t": "España produce cada vez más electricidad renovable, pero un estudio advierte de lo que puede pasar cuando llega una tarde sin sol ni viento",
+"u": "https://www.xataka.com/energia/espana-produce-cada-vez-electricidad-renovable-estudio-advierte-que-puede-pasar-cuando-llega-tarde-sol-viento",
+"i": "fef130a642",
+"r": "España está que da gloria en cuanto a renovables. Cada vez hay más parques solares, somos una potencia eólica por capacidad instalada, ya producimos más de la mitad de nuestra energía de forma limpia y la electrificación, aunque mejorable, sigue avanzando a paso firme. Pero ¿qué pasa en una fría tarde de enero cuando…",
+"a": "Alexandra Ramírez",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T19:00Z",
+"t": "¿Qué es 'Perijove'? La nueva variante de la COVID-19 que se extiende por Italia",
+"u": "https://es.euronews.com/2026/12/31/italia-registra-mas-casos-de-covid-que-de-gripe-asi-es-la-variante-perijove",
+"i": "346c594018",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T18:55Z",
+"t": "El Papa despide 2026 con el Te Deum, reivindicando la dignidad de los pobres y la educación de los jóvenes",
+"u": "https://es.euronews.com/2026/12/31/el-papa-despide-2026-con-el-te-deum-reivindicando-la-dignidad-de-los-pobres-y-la-educacion",
+"i": "b5b6fb5a9c",
+"im": -0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-31T18:32Z",
+"t": "De la hegemonía territorial a la Moncloa: el año en que las derechas lo tienen todo",
+"u": "https://www.eldiario.es/politica/hegemonia-territorial-moncloa-ano-derechas_1_13767293.html",
+"i": "ab691d103b",
+"r": "2027 arranca con la mayoría de administraciones de todos los niveles controladas por PP, en algunos casos junto a Vox, y ambos acumularán unas cotas de poder históricas que pondrán a prueba las fórmulas de gobierno determinadas por la presencia de la ultraderecha Los grupos minoritarios estallan contra el hachazo económico de PP y Vox: “La motosierra nunca es para ellos”",
+"a": "José Enrique Monrosi",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-31T18:32Z",
+"t": "Cuando las acusaciones ultras se adueñaron de los tribunales y la política",
+"u": "https://www.eldiario.es/politica/acusaciones-ultras-aduenaron-tribunales-politica_1_13758053.html",
+"i": "71a866ea36",
+"r": "Grupos como Manos Limpias, HazteOir o incluso Vox han dejado atrás años de inadmisiones, rechazos y condenas en costas para protagonizar casos y juicios mediáticos contra el entorno de Pedro Sánchez, el Gobierno o el PSOE que han llevado el compás de la legislatura que acaba de terminar El Supremo “rehabilitó” a Manos Limpias un mes antes de que se lanzara contra la familia de Sánchez",
+"a": "Alberto Pozas",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T18:31Z",
+"t": "La inquietante cripta decorada con huesos humanos cuyo futuro preocupa a los expertos",
+"u": "https://es.euronews.com/video/2026/12/31/la-cripta-de-los-capuchinos-en-roma-convierte-huesos-en-arte-religioso",
+"i": "c8d67a0f04",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Anime"
+],
+"s": "3dj",
+"d": "2026-12-31T18:30Z",
+"t": "Este anime a lo DanDaDan celebra su regreso en Nochevieja rescatando un videojuego de 8 bits que tiene una década de historia",
+"u": "https://www.3djuegos.com/manga-anime/noticias/este-anime-a-dandadan-celebra-su-regreso-nochevieja-rescatando-videojuego-8-bits-que-tiene-decada-historia",
+"i": "7afd3ddbd8",
+"r": "El universo de Monogatari quiere celebrar Nochevieja por todo lo alto y lo hace con un nuevo episodio anime cuya historia nació hace 10 años en un particular videojuego. El el universo creado por el escritor japonés Nisio Isin ha dado lugar a una extensa franquicia de anime que combina el misterio, el romance y los…",
+"a": "Raquel Cervantes",
+"im": -0.6
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Energía"
+],
+"s": "xat",
+"d": "2026-12-31T18:30Z",
+"t": "La electricidad en Europa cierra 2026 en su nivel más caro desde la crisis energética",
+"u": "https://www.xataka.com/energia/electricidad-europa-cierra-2026-su-nivel-caro-crisis-energetica",
+"i": "e0b1ff1cfd",
+"r": "Europa ha cerrado 2026 con el precio de la electricidad en su nivel más elevado desde la crisis de 2022, según Bloomberg. Los culpables, viejos conocidos: el aumento del coste del gas, unas condiciones meteorológicas extremas en la época de verano y la pérdida de capacidad de generación de centrales convencionales han…",
+"a": "Alexandra Ramírez",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T18:28Z",
+"t": "Japón recibe 2027 con 108 campanadas: el ritual budista para dejar atrás el sufrimiento",
+"u": "https://es.euronews.com/video/2026/12/31/japon-recibe-2027-entre-campanas-de-templos-y-rituales-budistas",
+"i": "03ab4dad21",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2026-12-31T18:21Z",
+"t": "Díaz-Canel despide un año \"amargo\" para Cuba mientras La Habana niega negociar con Washington",
+"u": "https://es.euronews.com/2026/12/31/diaz-canel-despide-un-ano-doloroso-para-cuba-ni-las-amenazas-ni-los-peligros-han-terminado",
+"i": "98d3f6af55",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-31T18:00Z",
+"t": "El Doctor Muerte de 1994, que hace un cameo en 'Vengadores: Doomsday', quiere que Marvel rescate la película maldita de 'Los 4 Fantásticos'",
+"u": "https://www.espinof.com/actores-y-actrices/doctor-muerte-1994-que-hace-cameo-vengadores-doomsday-quiere-que-marvel-rescate-pelicula-maldita-4-fantasticos",
+"i": "ac803bc34f",
+"r": "Joseph Culp quiere saldar una cuenta pendiente con la historia cinematográfica de Marvel. El actor que interpretó a Victor Von Doom en la película de 'Los 4 Fantásticos' rodada en 1994, pero nunca estrenada oficialmente, ha iniciado una campaña para conseguir que aquella producción vea finalmente la luz. Y no lo está…",
+"a": "Víctor Mopez",
+"im": 0.3,
+"ev": "ac803bc34f"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "xat",
+"d": "2026-12-31T18:00Z",
+"t": "Qué quería decir Zhuangzi: \"El árbol torcido vive su propia vida; el recto acaba convertido en tablas\"",
+"u": "https://www.xataka.com/magnet/que-queria-decir-zhuangzi-arbol-torcido-vive-su-propia-vida-recto-acaba-convertido-tablas",
+"i": "7474511ec1",
+"r": "Ser el mejor trabajador de la oficina no siempre tiene recompensa. A menudo ocurre lo contrario: cuanto más eficiente y dispuesto estás a ayudar, más responsabilidades te caen encima, sin que una subida en el sueldo (si la hay), lo compense. Aunque pueda parecer un problema propio de nuestra obsesión actual por la…",
+"a": "Marcos Yasif",
+"im": 0.0
+},
+{
+"k": [
+"actualidad",
+"sociedad"
+],
+"g": [
+"América"
+],
+"s": "gv",
+"d": "2026-12-31T18:00Z",
+"t": "Inquieta calma en la ciudad cubana de Matanzas tras el ataque estadounidense",
+"u": "https://es.globalvoices.org/2026/12/31/inquieta-calma-en-la-ciudad-cubana-de-matanzas-tras-el-ataque-estadounidense/",
+"i": "7b4f35e6a2",
+"r": "Desde calles tranquilas hasta manifestaciones organizadas a toda prisa, Matanzas ofrece una visión de la sociedad cubana que vive las secuelas de un ataque militar estadounidense.",
+"a": "Periodismo de Barrio",
+"im": 0.9
+},
 {
 "k": [
 "actualidad",
@@ -453,7 +769,8 @@
 "t": "Nueva Zelanda recibe 2027 con un espectacular castillo de fuegos artificiales en la Sky Tower de Auckland",
 "u": "https://es.euronews.com/video/2026/12/31/nueva-zelanda-recibe-2027-con-un-espectacular-castillo-de-fuegos-en-la-sky-tower-de-auckla",
 "i": "b61dc11345",
-"im": 0.6
+"im": 0.6,
+"ev": "48a8107528"
 },
 {
 "k": [
@@ -2584,7 +2901,7 @@
 "t": "Romero Martínez, el gran desconocido de la Generación del 27 al que fusilaron en 1936: \"Merece ocupar su lugar entre ellos\"",
 "u": "https://www.eldiario.es/sevilla/romero-martinez-gran-desconocido-generacion-27-fusilaron-1936-merece-ocupar-lugar_1_13764733.html",
 "i": "13e1194c9a",
-"r": "El nieto del médico y poeta, que organizó el histórico homenaje a Góngora del Ateneo de Sevilla que fue el hito fundacional de aquel grupo, escribe su vida: \"La primera injusticia fue privarlo de su vida, la segunda de su lugar en la historia\" El año del adiós a 'Litoral', buque insignia de la Generación del 27: así se decidió la despedida de la legendaria revista",
+"r": "El nieto del médico y poeta, que organizó el histórico homenaje a Góngora del Ateneo de Sevilla que fue el hito fundacional de aquel grupo, escribe su biografía: \"La primera injusticia fue privarlo de su vida, la segunda de su lugar en la historia\" El año del adiós a 'Litoral', buque insignia de la Generación del 27: así se decidió la despedida de la legendaria revista",
 "a": "Alejandro Luque",
 "im": 0.1,
 "c": 1
@@ -3024,7 +3341,8 @@
 "i": "f0f281cd38",
 "r": "'Vengadores: Doomsday' ha presentado a Victor Von Doom como un villano marcado por una tragedia familiar que ayuda a explicar su transformación y su obsesión por el poder. Sin embargo, todavía quedan detalles de su pasado que la película de Marvel no ha terminado de contar. Uno de los más llamativos tiene que ver con…",
 "a": "Belén Prieto",
-"im": -0.05
+"im": -0.05,
+"ev": "ac803bc34f"
 },
 {
 "k": [
@@ -3965,8 +4283,7 @@
 "i": "f32f50b091",
 "r": "Alexandr Wang, director de IA de Meta, dijo el pasado verano ante un grupo de fundadores de startups que la inteligencia artificial acabará siendo mejor que las personas creando empresas, en un tono pasado de rosca: “Somos unos auténticos idiotas. Los humanos somos tan estúpidos. La IA va a ser, sin duda, mejor que…",
 "a": "Antonio Vallejo",
-"im": 0.0,
-"ev": "f32f50b091"
+"im": 0.0
 },
 {
 "k": [
@@ -4075,7 +4392,7 @@
 "r": "Alexandr Wang, de 29 años, pide disculpas por una grabación privada en la que prevé que la IA dejará sin empleo a millones de personas y superará a los humanos ganando dinero Hemeroteca - Zuckerberg paga 14.300 millones para entrar en una empresa de IA y fichar a su jefe de 28 años",
 "a": "Carlos del Castillo",
 "im": 0.55,
-"ev": "f32f50b091",
+"ev": "7c90e808a9",
 "c": 1
 },
 {
@@ -4347,7 +4664,7 @@
 "u": "https://es.euronews.com/2026/12/30/lideres-de-5-empresas-de-ia-testifican-ante-el-congreso-de-eeuu-sobre-regulacion-y-segurid",
 "i": "534fc0d6a1",
 "im": 1.05,
-"ev": "f32f50b091"
+"ev": "7c90e808a9"
 },
 {
 "k": [
@@ -8575,8 +8892,7 @@
 "i": "649bc8e765",
 "r": "El 30 de julio de 2004, hace ya 20 años, el director M. Night Shyamalan sorprendía al mundo con El bosque, la historia de una comunidad del siglo XIX en medio de la nada que vivía aislada y atemorizada por los monstruos que acechaban a la aldea y les impedía aventurarse más allá del bosque. Cuando uno de sus…",
 "a": "Rubén Márquez",
-"im": 0.75,
-"ev": "649bc8e765"
+"im": 0.75
 },
 {
 "k": [
@@ -10869,7 +11185,6 @@
 "r": "El país africano supera los 13 946 casos de esta enfermedad zoonótica en un contexto de conflicto armado que dificulta las labores sanitarias. Según apunta la OMS, se han reportado 138 ataques contra los servicios de atención sanitaria desde que empezó el brote.",
 "a": "SINC",
 "im": 1.25,
-"ev": "baf137833e",
 "c": 1
 },
 {
@@ -11332,8 +11647,7 @@
 "t": "Hallan un arsenal de munición de la Segunda Guerra Mundial en Polonia tras la muerte de un hombre",
 "u": "https://es.euronews.com/2026/12/28/evacuan-a-decenas-de-vecinos-en-polonia-tras-hallar-cerca-de-una-tonelada-de-explosivos",
 "i": "e37a986a5b",
-"im": 1.5,
-"ev": "649bc8e765"
+"im": 1.5
 },
 {
 "k": [
@@ -11485,8 +11799,7 @@
 "i": "f7dde9270e",
 "r": "Sigue la oleada de ciberataques: Vodafone ha confirmado que el pasado 22 de diciembre detectó un acceso no autorizado a \"información limitada\" de algunos clientes, como explicaba un portavoz de la teleco y recoge ITV News. Detalla que en ese momento desconectó inmediatamente los sistemas afectados y que avisó a…",
 "a": "Eva R. de Luis",
-"im": 0.8,
-"ev": "f7dde9270e"
+"im": 0.8
 },
 {
 "k": [
@@ -12176,9 +12489,7 @@
 "d": "2026-12-27T20:26Z",
 "t": "La epidemia de ébola en la República Democrática del Congo ya deja más de 7.000 muertos",
 "u": "https://es.euronews.com/2026/12/27/la-epidemia-de-ebola-en-la-republica-democratica-del-congo-ya-deja-mas-de-7000-muertos",
-"i": "b3a7321501",
-"im": 1.5,
-"ev": "baf137833e"
+"i": "b3a7321501"
 },
 {
 "k": [
@@ -12192,7 +12503,6 @@
 "i": "48de87087f",
 "r": "El historiador vasco, investigador de la EHU, ha publicado fruto de su tesis doctoral 'La extrema derecha española y sus vínculos con Francia (1962-1982): redes, influencias y miradas cruzadas', una monografía que toca el presente del 'lepenismo' francés o de las relaciones con Vox en España El Gobierno vasco mete los nombres en castellano, francés e inglés de la EHU en sus nuevos estatutos",
 "a": "Fushan Equiza",
-"im": -0.25,
 "c": 1
 },
 {
@@ -12207,7 +12517,6 @@
 "i": "0d29c68b05",
 "r": "EH Bildu, PSE-EE y PP no disimulan su deseo de aprovecharse de la debilidad de los nacionalistas y el partido se conjura para salvar su \"unidad\" después de varios episodios de tensiones internas Aitor Esteban pide por carta “unidad” a todos los afiliados del PNV tras los malos resultados de las generales",
 "a": "Iker Rioja Andueza",
-"im": 0.1,
 "c": 1
 },
 {
@@ -12222,7 +12531,6 @@
 "i": "6b39f490e9",
 "r": "El presunto agresor fue detenido por la Policía Nacional después de huir del lugar del altercado, ocurrido en las inmediaciones de la calle Tarbes. La víctima se interpuso para evitar que atacara a un amigo Detenido un hombre en Teruel por captar a menores con falsas ofertas de modelaje para obtener imágenes sexuales",
 "a": "ElDiarioAragón",
-"im": 0.1,
 "c": 1
 },
 {
@@ -12238,8 +12546,7 @@
 "u": "https://www.3djuegos.com/juegos/botany-manor/noticias/antes-crear-uno-juegos-cozy-originales-su-directora-se-perdia-mansion-lara-croft",
 "i": "11a7a6f320",
 "r": "Algo que tenía mucho encanto en los primeros juegos de Tomb Raider era poder perderse en la mansión y, ¿por qué no?, meter al mayordomo en el congelador. Ese era el caso de Laure De Mey, una desarrolladora que cogería esa experiencia para trasladarla a su propio juego, Botany Manor. Este no es solo uno de los…",
-"a": "Raquel Cervantes",
-"im": 0.3
+"a": "Raquel Cervantes"
 },
 {
 "k": [
@@ -12252,8 +12559,7 @@
 "u": "https://www.xataka.com/magnet/1998-barbie-tuvo-maquina-para-enviar-mensajes-clave-que-ninos-podian-utilizar-casi-nadie-se-entero",
 "i": "1979778c05",
 "r": "Si te dijeran que la máquina de escribir infantil de Barbie que regalaste a tus hijos aquellas navidades era en realidad una especie de máquina Enigma que podía producir mensajes secretos, pensarías que se han vuelto locos. Pero lo cierto es que Mattel, una de las mayores empresas de juguetes del mundo, vendió desde…",
-"a": "Albert Sanchis",
-"im": 0.35
+"a": "Albert Sanchis"
 },
 {
 "k": [
@@ -12267,7 +12573,6 @@
 "i": "fbf0202e7a",
 "r": "El grupo de teatro del poeta pasó por Almansa, en Albacete, en julio de 1933. Un poeta y maestro local durante la II República, casi por azar, terminó convirtiéndose en el autor del himno, pero quedó relegado al olvido. Paradójicamente, terminó recalando en el partido político en el que militaron los instigadores del asesinato del poeta granadino Cuando el cine ya era un espectáculo de barraca en la Feria de Albacete",
 "a": "Joaquín Sánchez",
-"im": 0.1,
 "c": 1
 },
 {
@@ -12282,7 +12587,6 @@
 "i": "79e4f33935",
 "r": "Los hechos \"podrían ser constitutivos de un delito de homicidio en grado de tentativa y dos delitos de lesiones con arma peligrosa\", según fuentes judiciales Tres ancianos de 81, 86 y 91 años, heridos tras ser apuñalados por un varón de 38 en un parque de Bilbao",
 "a": "Iker Rioja Andueza",
-"im": 0.1,
 "c": 1
 },
 {
@@ -12299,8 +12603,7 @@
 "u": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/ano-gta-6-tambien-ha-sido-uno-peores-para-industria-videojuegos",
 "i": "97ba466488",
 "r": "El 2026 será recordado por el estreno de grandes videojuegos como GTA 6, Forza Horizon 6, Resident Evil Requiem, 007 First Light y muchos otros AAA e indies que merecen mucho la pena. Lo que no permanece en la memoria colectiva de los jugadores son los miles de despidos y la desaparición de estudios que han dado forma…",
-"a": "Adrián Mira",
-"im": 0.3
+"a": "Adrián Mira"
 },
 {
 "k": [
@@ -12313,8 +12616,7 @@
 "u": "https://www.3djuegos.com/retro-gaming/noticias/creadores-croc-hicieron-uno-videojuegos-disparatados-disney-siquiera-kuzco-pudo-salvar-sus-ventas",
 "i": "1fc76ad51c",
 "r": "En la década de los noventa y los 2000, casi cualquier película de Disney venía con sus correspondientes videojuegos; una tendencia que se disparó gracias al éxito de Castle of Illusion, el cual demostró que se podían hacer grandes adaptaciones en el medio. Aladdin, El Rey León, Hércules o Tarzán son algunos de los…",
-"a": "Raquel Cervantes",
-"im": 0.3
+"a": "Raquel Cervantes"
 },
 {
 "k": [
@@ -12326,9 +12628,7 @@
 "d": "2026-12-27T18:02Z",
 "t": "Ciberataque a Vodafone: Reino Unido se encamina a su peor año de hackeos",
 "u": "https://es.euronews.com/2026/12/27/ciberataque-a-vodafonethree-mientras-el-reino-unido-se-encamina-a-su-peor-ano-de-ciberataq",
-"i": "d6cc3e7f83",
-"im": 1.05,
-"ev": "f7dde9270e"
+"i": "d6cc3e7f83"
 },
 {
 "k": [
@@ -12341,8 +12641,7 @@
 "u": "https://www.xataka.com/ingenieria-y-megaconstrucciones/rusia-cree-haber-encontrado-buen-sitio-para-sus-centros-datos-minas-carbon-artico",
 "i": "736ba73a5e",
 "r": "Rusia quiere aprovechar sus minas de carbón para alojar centros de datos subterráneos, invitando a las tecnológicas estadounidenses a participar. Vladímir Putin defendió la idea durante su sesión anual de preguntas y respuestas televisada. Por ahora hay respaldo político y un programa en preparación, pero ni se sabe…",
-"a": "Antonio Vallejo",
-"im": 0.8
+"a": "Antonio Vallejo"
 },
 {
 "k": [
@@ -14881,20 +15180,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-25T20:45Z",
-"t": "Musikene asegura estar en la \"fase final\" de la investigación interna por las denuncias de vejaciones en el aula de arpa",
-"u": "https://www.eldiario.es/euskadi/musikene-asegura-fase-final-investigacion-interna-denuncias-vejaciones-aula-arpa_1_13758223.html",
-"i": "40cdd287eb",
-"r": "Recalca que el alumnado sigue confiando en el centro porque no han descendido las matrículas tras el estallido de este caso, que forzó la suspensión cautelar de la docente señalada por los denunciantes Especial - Toda la cobertura del caso de vejaciones en el aula de arpa de Musikene",
-"a": "Iker Rioja Andueza",
-"c": 1
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -14918,23 +15203,6 @@
 "t": "Nadadores invernales de Berlín mantienen el chapuzón navideño en lago a 3,5 °C",
 "u": "https://es.euronews.com/video/2026/12/25/nadadores-invernales-de-berlin-mantienen-el-chapuzon-navideno-en-lago-a-35-c",
 "i": "3fe6c5a1bd"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política",
-"España"
-],
-"s": "eld",
-"d": "2026-12-25T19:02Z",
-"t": "Tamador Akel, cooperante: “Nos preocupa que cambie el apoyo de España a Palestina\" con un gobierno de PP y Vox",
-"u": "https://www.eldiario.es/castilla-la-mancha/social/tamador-akel-cooperante-preocupa-cambie-apoyo-espana-palestina-gobierno-pp-vox_1_13749922.html",
-"i": "8f198dccfc",
-"r": "Lleva 15 años colaborando con la ONG Palestinian Agricultural Development (PARC), asociada en nuestro país a Asamblea de Cooperación por la Paz. “Esperamos que España no se desmarque de ese marco internacional multilateral que es esencial y mínimamente respetuoso con los derechos humanos”, añade Amaia Camacho, coordinadora de la organización española Eisenkot acaba con la era Netanyahu (de momento): el nefasto legado del político que más tiempo ha gobernado Israel",
-"a": "Carmen Bachiller",
-"c": 1
 },
 {
 "k": [
@@ -18074,31 +18342,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-23T20:51Z",
-"t": "Francia refuerza la presencia militar en París ante la gran afluencia turística",
-"u": "https://es.euronews.com/2026/12/23/francia-refuerza-la-presencia-militar-en-paris-ante-la-gran-afluencia-turistica",
-"i": "ec1189a79d"
-},
-{
-"k": [
-"actualidad",
-"salud"
-],
-"g": [
-"Infecciones"
-],
-"s": "eurn",
-"d": "2026-12-23T20:43Z",
-"t": "La OMS mantiene sin cambios su guía de vacunación contra la covid pese al repunte de la nueva variante PJ.2.1",
-"u": "https://es.euronews.com/2026/12/23/oms-mantiene-sin-cambios-guia-vacunacion-contra-covid-pese-repunte-nueva-variante-pj21",
-"i": "712bc2a922"
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -18114,21 +18357,6 @@
 },
 {
 "k": [
-"actualidad",
-"tecnologia"
-],
-"g": [
-"Inteligencia artificial",
-"Chips"
-],
-"s": "eurn",
-"d": "2026-12-23T20:06Z",
-"t": "Nvidia mantendrá la propiedad de sus chips de IA y los alquilará ante la presión por el contrabando a China",
-"u": "https://es.euronews.com/2026/12/23/nvidia-mantendra-propiedad-chips-ia-alquilara-ante-presion-contrabando-china",
-"i": "ab8a6c5c83"
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -18141,32 +18369,6 @@
 "i": "70f2e05cff",
 "r": "Playground Games tiene buenos motivos para celebrar una fiesta. Forza Horizon 6 ha gozado de un rendimiento comercial tan espectacular que ha logrado establecerse como el videojuego de 2026 que más ingresos ha reunido a lo largo del año en Steam. Ya sabíamos que la experiencia de conducción por Japón había encandilado…",
 "a": "Brenda Giacconi"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eurn",
-"d": "2026-12-23T19:42Z",
-"t": "El Gobierno libanés condena la quema del árbol de Navidad y los bloqueos de Hezbolá en Beirut",
-"u": "https://es.euronews.com/2026/12/23/gobierno-libanes-condena-quema-arbol-navidad-bloqueos-hezbola-beirut",
-"i": "b1015d71a1"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eurn",
-"d": "2026-12-23T19:33Z",
-"t": "Irán respalda a Hezbolá ante las amenazas de Israel por la creciente escalada política en las calles de Líbano",
-"u": "https://es.euronews.com/2026/12/23/iran-respalda-hezbola-ante-amenazas-israel-por-creciente-escalada-politica-calles-libano",
-"i": "5a94b742d7"
 },
 {
 "k": [
