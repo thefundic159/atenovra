@@ -1,6 +1,472 @@
 {
-"fecha": "2026-12-31T09:00Z",
+"fecha": "2026-12-31T11:55Z",
 "noticias": [
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PlayStation",
+"Xbox"
+],
+"s": "3dj",
+"d": "2026-12-31T11:46Z",
+"t": "\"Tratad bien a las mujeres\". Un desarrollador ha dado en GTA 6 con un ejemplo de masculinidad que le gustaría que imitasen los más jóvenes",
+"u": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/tratad-bien-a-mujeres-desarrollador-ha-dado-gta-6-ejemplo-masculinidad-que-le-gustaria-que-imitasen-jovenes",
+"i": "fd552af17c",
+"r": "Pocos habrían imaginado que una de las líneas de debate en torno a GTA 6 giraría alrededor de las relaciones amorosas y sociales, a pesar de que llevábamos años oyendo que esta historia estaría fuertemente inspirada en Bonnie y Clyde. Sin embargo, la relación sentimental entre Jason y Lucía se ha convertido en uno de…",
+"a": "Alberto Lloria",
+"im": -0.05
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2026-12-31T11:45Z",
+"t": "Qué sabemos sobre el fallecimiento de una mujer de 93 años en Vilassar de Mar (Barcelona) tras ser víctima de un robo el día de Navidad",
+"u": "https://maldita.es/desinfo/20261231/dos-magrebies-asesinan-a-la-pianista-rosa-capilla-en-una-calle-de-vilassar-de-mar-barcelona/",
+"i": "786619fb4e",
+"r": "Según informaron los Mossos d’Esquadra, la tarde del 25 de diciembre recibieron un aviso sobre una mujer que se encontraba tirada en la calle después de haber sufrido un tirón durante un robo con violencia en Vilassar de Mar (Barcelona). Tras su ingreso en el hospital Sant Pau, falleció el 26 de diciembre.",
+"im": 0.15
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T11:41Z",
+"t": "Mudarse al extranjero en 2027: Helsinki lidera las ciudades menos estresantes",
+"u": "https://es.euronews.com/2026/12/31/mudarse-al-extranjero-en-2027-helsinki-lidera-las-ciudades-menos-estresantes",
+"i": "dd3e818ffe",
+"im": 0.6
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2026-12-31T11:35Z",
+"t": "Bulos sobre el ataque de Estados Unidos a Cuba en diciembre de 2026",
+"u": "https://maldita.es/desinfo/20261231/bulos-desinformaciones-ataque-eeuu-cuba-2026/",
+"i": "6d3e32d78d",
+"r": "Este vídeo de una multitud se difunde como si fuera una “marcha de antorchas en Cuba” contra el ataque de Estados Unidos del 28 de diciembre de 2026. Pero es falso, las imágenes no son actuales. Pertenecen a la Marcha de las Antorchas del 27 de enero de 2026 y proceden de una retransmisión de Canal Caribe publicada en…",
+"im": 1.05,
+"ev": "6d3e32d78d"
+},
+{
+"k": [
+"verificacion"
+],
+"g": [
+"Política",
+"Imágenes falsas"
+],
+"s": "maldita",
+"d": "2026-12-31T11:31Z",
+"t": "No, este vídeo no muestra a Díaz-Canel, presidente de Cuba, retando a Trump: está manipulado y en el original quien aparece es Maduro en 2024",
+"u": "https://maldita.es/desinfo/20261231/este-video-muestra-a-diaz-canel-presidente-de-cuba-desafiando-a-donald-trump-venga-por-mi-aqui-los-espero-en-la-habana-no-se-tarden-en-llegar-cobardes/",
+"i": "2227f3eba9",
+"r": "",
+"im": 0.6
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Móviles",
+"Coches"
+],
+"s": "xat",
+"d": "2026-12-31T11:30Z",
+"t": "El mayor fabricante de coches del mundo cierra una de sus fábricas históricas: estará parada cinco años",
+"u": "https://www.xataka.com/movilidad/mayor-fabricante-coches-mundo-cierra-sus-fabricas-historicas-estara-parada-cinco-anos",
+"i": "97dadfd1c2",
+"r": "Toyota echa el cierre (temporal) a las líneas de producción en serie de una de sus fábricas más emblemáticas: la manufactura de Motomachi parará en seco en 2029 sus líneas de producción en serie, que no volverán a estar operativas hasta 2033, como ha explicado el fabricante nipón en un comunicado.",
+"a": "Eva R. de Luis",
+"im": 0.8
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-31T11:26Z",
+"t": "La Xunta de Galicia sanciona a dos profesoras del instituto donde los alumnos cantaron 'Bella Ciao'",
+"u": "https://www.eldiario.es/galicia/xunta-galicia-sanciona-profesoras-instituto-alumnos-cantaron-bella-ciao_1_13768199.html",
+"i": "6e3a5a77be",
+"r": "La medida, propuesta por inspección y avanzada por La Voz de Galicia, suspende temporalmente de funciones a la docente que subió el vídeo de la actuación a las redes del centro y a la profesora de música que dirige el coro y se ampara en presuntos ataques a la “neutralidad ideológica” Profesores del instituto gallego donde se cantó 'Bella Ciao': “No vamos a censurar las ideas del alumnado si no atentan contra los derechos humanos”",
+"a": "elDiario.es Galicia",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T11:23Z",
+"t": "Al menos 60 muertos tras una avalancha en la Cachemira india",
+"u": "https://es.euronews.com/2026/12/31/al-menos-60-muertos-tras-una-avalancha-en-la-cachemira-india",
+"i": "2ff263d62e",
+"im": 1.05
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T11:19Z",
+"t": "Al menos 23 muertos y 26 heridos al caer un autobús turístico por un barranco en Turquía",
+"u": "https://es.euronews.com/2026/12/31/al-menos-23-muertos-y-26-heridos-al-caer-un-autobus-turistico-por-un-barranco-en-turquia",
+"i": "ab8abe3244",
+"im": 1.05
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eurn",
+"d": "2026-12-31T11:07Z",
+"t": "Trump estudia una nueva oleada de ataques contra Irán",
+"u": "https://es.euronews.com/2026/12/31/trump-estudia-una-nueva-oleada-de-ataques-contra-iran-segun-medios-estadounidenses",
+"i": "f4dafb10b5",
+"im": 1.05
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-31T11:05Z",
+"t": "El BNG anuncia que no asistirá a la reunión convocada por Feijóo para el 7 de enero",
+"u": "https://www.eldiario.es/galicia/bng-anuncia-no-asistira-reunion-convocada-feijoo-7-enero_1_13768144.html",
+"i": "9c67b05dbf",
+"r": "La formación nacionalista asegura que la llamada al diálogo del PP es una \"escenificación propagandística\" que pretende mostrar una falsa imagen de moderación",
+"a": "elDiario.es Galicia",
+"im": 0.1,
+"ev": "9c67b05dbf",
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-31T11:00Z",
+"t": "Johnny Flynn, nuevo Lucius Malfoy en 'Harry Potter', sobre cómo heredó el papel de Jason Isaacs: \"Es muy agradable contar con su aprobación\"",
+"u": "https://www.espinof.com/actores-y-actrices/johnny-flynn-nuevo-lucius-malfoy-harry-potter-como-heredo-papel-jason-isaacs-muy-agradable-contar-su-aprobacion",
+"i": "1e2d488995",
+"r": "La nueva serie de 'Harry Potter' sigue recuperando a los personajes más queridos del universo mágico, aunque esta vez con rostros diferentes. Uno de los cambios más llamativos es el de Lucius Malfoy, el arrogante patriarca de una de las familias más influyentes del mundo mágico, que ahora es interpretado por Johnny…",
+"a": "Belén Prieto",
+"im": 0.3
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Energía"
+],
+"s": "xat",
+"d": "2026-12-31T11:00Z",
+"t": "150 millones de euros, tres plantas y cuatro horas de autonomía: así es el gran complejo de baterías que Sungrow prepara en Castellón",
+"u": "https://www.xataka.com/energia/150-millones-euros-tres-plantas-cuatro-horas-autonomia-asi-gran-complejo-baterias-que-sungrow-prepara-castellon",
+"i": "29c60ca532",
+"r": "La Vall d’Uixó, en Castellón, se prepara para acoger tres plantas de baterías que almacenarán electricidad a la red. El proyecto, impulsado por la multinacional china Sungrow, prevé una inversión de 150 millones de euros. Todavía se encuentra en fase de permisos, pero va encaminado a convertirse en uno de los…",
+"a": "Antonio Vallejo",
+"im": -0.55
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T11:00Z",
+"t": "Últimas noticias | 31 diciembre 2026 - Mediodía",
+"u": "https://es.euronews.com/video/2026/12/31/ultimas-noticias-31-diciembre-2026-mediodia",
+"i": "0a8b849f51",
+"im": -0.3,
+"ev": "0a8b849f51"
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2026-12-31T10:44Z",
+"t": "Qué sabemos sobre la “prohibición” de celebrar la Navidad en Maldivas",
+"u": "https://maldita.es/desinfo/20261231/maldivas-prohibe-celebrar-la-navidad-en-todo-el-pais-incluso-en-los-complejos-turisticos/",
+"i": "5aa83305da",
+"r": "",
+"im": -0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2026-12-31T10:37Z",
+"t": "Entra en vigor la tregua de Año Nuevo de 48 horas entre Rusia y Ucrania",
+"u": "https://es.euronews.com/2026/12/31/entra-en-vigor-la-tregua-de-ano-nuevo-de-48-horas-entre-rusia-y-ucrania-con-la-mediacion-d",
+"i": "52e6d555a1",
+"im": 1.05,
+"ev": "52e6d555a1"
+},
+{
+"k": [
+"historia",
+"videojuegos"
+],
+"g": [
+"Cine",
+"Cine y series"
+],
+"s": "eld",
+"d": "2026-12-31T10:34Z",
+"t": "Las salas de cine resucitan y aumentan su asistencia un 31% empujadas por el éxito de ‘La bola negra’",
+"u": "https://www.eldiario.es/cultura/cine/salas-cine-resucitan-aumentan-asistencia-31-empujadas-exito-bola-negra_1_13767968.html",
+"i": "f061db5899",
+"r": "El año cinematográfico deja 85,5 millones de entradas vendidas y 613 millones de euros en España en 2026, una asistencia que alcanza su máximo de la década Resumen del año - Las mejores películas españolas de 2026",
+"a": "Francisco Gámiz",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eurn",
+"d": "2026-12-31T10:31Z",
+"t": "Trump impone arancel del 15% al cobre refinado y encarece el metal a nivel mundial",
+"u": "https://es.euronews.com/2026/12/31/trump-impone-arancel-del-15-al-cobre-refinado-y-encarece-el-metal-a-nivel-mundial",
+"i": "0920c0b239",
+"im": 0.6
+},
+{
+"k": [
+"espacio",
+"tecnologia"
+],
+"g": [
+"Estrellas y galaxias"
+],
+"s": "xat",
+"d": "2026-12-31T10:25Z",
+"t": "A 11,5 años luz de la Tierra hay una estrella emitiendo una señal de radio que no debería estar ahí: apunta a un planeta oculto",
+"u": "https://www.xataka.com/espacio/a-11-5-anos-luz-tierra-hay-estrella-emitiendo-senal-radio-que-no-deberia-estar-ahi-apunta-a-planeta-oculto",
+"i": "ad8b923696",
+"r": "Conocemos muy poco del espacio, y es por eso que cuando un equipo de investigadores detecta una señal de radio incoherente, todos los ojos se ponen a buscar de dónde puede venir. Esto es lo que ha pasado con una señal que nos ha llegado desde GJ 725A, una enana roja situada a apenas 11,5 años luz de la Tierra.",
+"a": "José A. Lizana",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-31T10:05Z",
+"t": "El Supremo avala que Bolaños llamase \"denuncia falsa\" al bulo de las cuentas del Gobierno en República Dominicana",
+"u": "https://www.eldiario.es/politica/supremo-avala-bolanos-llamase-denuncia-falsa-bulo-cuentas-gobierno-republica-dominicana_1_13767721.html",
+"i": "7d6b1fd43f",
+"r": "La Sala de lo Civil rechaza la demanda presentada por un abogado contra el ministro en funciones por cargar en el Senado contra la información llevada por el PP hasta los tribunales basada en documentos no comprobados y declaraciones de Víctor de Aldama Archivo - El Supremo rechaza un bulo sobre cuentas en República Dominicana de miembros del Gobierno que el PP impulsó",
+"a": "Alberto Pozas",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Internet"
+],
+"s": "xat",
+"d": "2026-12-31T10:00Z",
+"t": "El código de Windows 3.1 aparece en internet 34 años después. Estaba escondido en un disco de IBM",
+"u": "https://www.xataka.com/aplicaciones/codigo-windows-3-1-aparece-internet-34-anos-despues-estaba-escondido-disco-ibm",
+"i": "8b3ed3fbc7",
+"r": "En abril de 1992, Microsoft lanzaba Windows 3.1, un sistema operativo que evidentemente hoy, con Windows 11 como última versión, está obsoleto (aunque haya gente que haya sido capaz de meterle ChatGPT) pero que en su momento fue clave por novedades como las fuentes TrueType o la ampliación de la aún esencial función…",
+"a": "Eva R. de Luis",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2026-12-31T09:37Z",
+"t": "Chivite asegura que \"hará valer\" los fueros de Navarra ante la llegada de la derecha al Gobierno",
+"u": "https://www.eldiario.es/navarra/chivite-asegura-hara-valer-fueros-navarra-llegada-derecha-gobierno_1_13767796.html",
+"i": "4bf7186d93",
+"r": "En su discurso de fin de año, la presidenta de Navarra ha insistido en que hará uso del autogobierno para, desde la \"lealtad institucional\", defender los intereses de la comunidad foral Chivite pide por carta a Cayetana Álvarez de Toledo que permita el uso de lenguas cooficiales en el Congreso",
+"a": "Rodrigo Saiz",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2026-12-31T09:32Z",
+"t": "Estados Unidos aconseja a sus ciudadanos salir de Cuba",
+"u": "https://es.euronews.com/2026/12/31/estados-unidos-aconseja-a-sus-ciudadanos-salir-de-cuba",
+"i": "2e9f4e7eeb",
+"im": 0.6,
+"ev": "6d3e32d78d"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T09:31Z",
+"t": "Crece la presión para prohibir la purpurina de plástico por su impacto en los océanos",
+"u": "https://es.euronews.com/2026/12/31/crece-la-presion-para-prohibir-la-purpurina-de-plastico-por-su-impacto-en-los-oceanos",
+"i": "089e6433a7",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [],
+"s": "3dj",
+"d": "2026-12-31T09:30Z",
+"t": "Los fans rusos de Metro deberán ir contra su gobierno de Putin si quieren jugar a 2039. Para el Kremlin, los creadores son unos 'indeseables'",
+"u": "https://www.3djuegos.com/juegos/metro-2039/noticias/metro-politico-toda-saga-esta-a-poco-estrenarse-rusia-repite-que-hizo-stalker-2",
+"i": "ebbc57ab6f",
+"r": "Queda apenas un mes para que los jugadores regresen a las profundidades de Moscú con Metro 2039, uno de los próximos y más grandes lanzamientos de 2027. La nueva entrega de la saga de shooters postapocalípticos de 4A Games será también la más política debido a que la invasión de Rusia a Ucrania ha influido…",
+"a": "Adrián Mira; Alberto Lloria",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-31T09:15Z",
+"t": "El proceso del exjuez Alba contra el periodista Carlos Sosa entra en “bloqueo procesal” incompatible con la Constitución",
+"u": "https://www.eldiario.es/canariasahora/tribunales/proceso-exjuez-alba-periodista-carlos-sosa-entra-bloqueo-procesal-incompatible-constitucion_1_13767836.html",
+"i": "9e7117c0a2",
+"r": "El magistrado que debía celebrar el juicio pide al TSJ de Madrid que resuelva el choque entre dos autos firmes \"diametralmente opuestos\" de la Audiencia Provincial, una situación \"inusitada\" para él La Audiencia rebaja las pretensiones del exjuez Alba de meter en la cárcel 22 años al periodista Carlos Sosa",
+"a": "Canarias Ahora",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2026-12-31T09:13Z",
+"t": "No hay rastro de que el padre de Cayetana Álvarez de Toledo fuese el encargado de los “vuelos de la muerte” de la dictadura argentina de Videla",
+"u": "https://maldita.es/desinfo/20261231/el-padre-de-cayetana-alvarez-de-toledo-fue-el-encargado-de-los-aviones-de-la-muerte-durante-el-gobierno-de-videla/",
+"i": "b4d774424d",
+"r": "Los crímenes contra los derechos humanos cometidos durante este periodo se juzgaron en el proceso judicial conocido como Megacausa ESMA (siglas que se relacionan con la Escuela de Mecánica de la Armada, un espacio actualmente dedicado a la memoria de este periodo en Buenos Aires donde se produjeron encarcelaciones y…",
+"im": 0.6,
+"ev": "9c67b05dbf"
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2026-12-31T09:00Z",
+"t": "Los hermanos Russo harán historia con Marvel y una versión exclusiva de 'Vengadores: Doomsday': \"Es nuestra forma de agradecérselo a los fans\"",
+"u": "https://www.espinof.com/estrenos/hermanos-russo-haran-historia-marvel-version-exclusiva-vengadores-doomsday-nuestra-forma-agradecerselo-a-fans",
+"i": "3f961098a7",
+"r": "Los hermanos Russo han encontrado una forma de acercar todavía más 'Vengadores: Doomsday' a sus fans. Por primera vez en la historia de Marvel Studios, los directores ofrecerán un comentario en voz en off que podrá escucharse en las propias salas de cine, sin necesidad de esperar al lanzamiento de la película en…",
+"a": "Belén Prieto",
+"im": 0.3
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "xat",
+"d": "2026-12-31T09:00Z",
+"t": "Las 16 mejores películas de 2026",
+"u": "https://www.xataka.com/cine-y-tv/16-mejores-peliculas-2026",
+"i": "fe6b75b9df",
+"r": "Se acaba el año y aquí estamos como cada 365 días: echando la vista atrás para dirimir cuales fueron los grandes triunfos, los grandes fiascos y las grandes sorpresas del año. Un 2026 que ha marcado record en taquilla (seis películas han superado los mil millones de recaudación, algo que no se veía desde 2019, antes…",
+"a": "John Tones",
+"im": 0.35
+},
+{
+"k": [
+"actualidad",
+"tecnologia"
+],
+"g": [
+"Inteligencia artificial",
+"Internet"
+],
+"s": "eurn",
+"d": "2026-12-31T08:59Z",
+"t": "Anthropic frena un ciberataque tras el robo de código de IA a Google",
+"u": "https://es.euronews.com/2026/12/31/anthropic-frena-un-ciberataque-tras-el-robo-de-codigo-de-ia-a-google",
+"i": "f3e72bf893",
+"im": 1.05,
+"ev": "f3e72bf893"
+},
+{
+"k": [
+"sociedad",
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2026-12-31T08:55Z",
+"t": "El Supremo avala absolver a un joven de 18 años por abuso sexual a una menor de 12 porque su madurez \"desborda su edad\"",
+"u": "https://www.eldiario.es/sociedad/supremo-avala-absolver-joven-18-anos-abuso-sexual-menor-12-madurez-desborda-edad_1_13767767.html",
+"i": "c3070dc383",
+"r": "El alto tribunal aplica la cláusula 'Romeo y Julieta', al considerar que no había \"gran diferencia de edad\" entre el joven y la niña, que \"el contexto de la relación fue estable\", que \"la madurez psicológica y emocional de ambos era similar\" y que \"no existieron presiones, amenazas o abusos de confianza\" Vídeo - Estos son los nombres de las víctimas de violencia machista de 2026",
+"a": "Ep",
+"im": 0.55,
+"c": 1
+},
 {
 "k": [
 "actualidad"
@@ -11,7 +477,21 @@
 "t": "El petróleo sube más de un 4% y se encamina a su mayor ganancia anual en 5 años",
 "u": "https://es.euronews.com/2026/12/31/el-petroleo-sube-mas-de-un-4-y-se-encamina-a-su-mayor-ganancia-anual-en-5-anos",
 "i": "174d46ec34",
-"im": 0.6
+"im": 0.6,
+"ev": "174d46ec34"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2026-12-31T08:43Z",
+"t": "El petróleo se dispara un 5% y apunta a su mayor subida anual en 5 años",
+"u": "https://es.euronews.com/2026/12/31/el-petroleo-sube-mas-del-5-y-se-encamina-a-su-mayor-alza-anual-en-5-anos",
+"i": "cb9003f30b",
+"im": 0.6,
+"ev": "174d46ec34"
 },
 {
 "k": [
@@ -20,7 +500,7 @@
 "g": [],
 "s": "eurn",
 "d": "2026-12-31T08:38Z",
-"t": "Tendencias de cruceros para 2027: bienestar, aventura, golf y carga",
+"t": "Cruceros en 2027: bienestar, aventura, golf y viajes en buques de carga",
 "u": "https://es.euronews.com/2026/12/31/tendencias-de-cruceros-para-2027-bienestar-aventura-golf-y-carga",
 "i": "4f599e919b",
 "im": 0.6
@@ -252,7 +732,7 @@
 ],
 "s": "eurn",
 "d": "2026-12-31T07:16Z",
-"t": "El 'Libro de los milagros', manuscrito alemán que revela los miedos del Renacimiento",
+"t": "El 'Libro de los milagros', el manuscrito alemán que revela los temores del Renacimiento",
 "u": "https://es.euronews.com/2026/12/31/el-libro-de-los-milagros-manuscrito-aleman-que-revela-los-miedos-del-renacimiento",
 "i": "75e6e8ff9e",
 "im": 0.6
@@ -298,12 +778,12 @@
 "g": [],
 "s": "xat",
 "d": "2026-12-31T06:49Z",
-"t": "La NSA vuelve a la carga con la migración poscuántica: estos son los algoritmos que quiere jubilar cuanto antes",
+"t": "Ya es oficial: la NSA desvela qué cifrados de internet \"son los más vulnerables y deben mitigarse de inmediato",
 "u": "https://www.xataka.com/seguridad/nsa-vuelve-a-carga-migracion-poscuantica-estos-algoritmos-que-quiere-jubilar-cuanto-antes",
 "i": "4b53ab0893",
 "r": "La NSA ha vuelto a hablar sobre la migración a la criptografía poscuántica y ha insistido en pisar en acelerador. El comunicado, firmado tanto por la Agencia de Seguridad Nacional estadounidense como por la CISA, el NIST y las oficinas del Director de Inteligencia Nacional y del Director Nacional de Ciberseguridad de…",
 "a": "Eva R. de Luis",
-"im": -0.55
+"im": 0.35
 },
 {
 "k": [
@@ -390,7 +870,7 @@
 "u": "https://es.euronews.com/video/2026/12/31/ultimas-noticias-31-diciembre-2026-manana",
 "i": "6ba1251015",
 "im": -0.3,
-"ev": "6ba1251015"
+"ev": "0a8b849f51"
 },
 {
 "k": [
@@ -1306,6 +1786,23 @@
 "actualidad"
 ],
 "g": [
+"España"
+],
+"s": "eld",
+"d": "2026-12-30T20:00Z",
+"t": "Las otras campanadas en el centro de Madrid por Nochevieja: tradición vecinal y uvas en una iglesia del siglo XIX",
+"u": "https://www.eldiario.es/madrid/somos/malasana/campanadas-centro-madrid-nochevieja-tradicion-vecinal-uvas-iglesia-siglo-xix_1_13761302.html",
+"i": "6f4c08ee51",
+"r": "La cita, que se celebra desde 2019 con el campanero Luis Baldó al frente en la iglesia de San Ildefonso, reproduce el repique, los cuartos y las doce campanadas de Sol Por qué se toman las uvas en la Puerta del Sol: la tradición de Nochevieja que nació de la rebeldía del pueblo madrileño",
+"a": "Nerea Díaz Ochando",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
 "Migración"
 ],
 "s": "eurn",
@@ -1372,12 +1869,12 @@
 "g": [],
 "s": "xat",
 "d": "2026-12-30T19:00Z",
-"t": "Corea del Sur está viviendo algo que no se veía desde hacía siete décadas: un año sin una sola adopción extranjera",
+"t": "Por primera vez en 70 años Corea del Sur no ha aprobado ni una sola adopción extranjera. El motivo: una de las peores polémicas del siglo XX",
 "u": "https://www.xataka.com/magnet/corea-sur-esta-viviendo-algo-que-no-se-veia-siete-decadas-ano-sola-adopcion-extranjera",
 "i": "29c7fbbd9b",
 "r": "2026 será un año histórico para la demografía surcoreana, pero por un motivo que poco tiene que ver con tasas de fertilidad, envejecimiento ni ningún otro de los indicadores que suelen usarse para analizar el crecimiento de una población. No. La clave son las adopciones. Más concretamente, las internacionales, que por…",
 "a": "Carlos Prego",
-"im": 0.35
+"im": 0.8
 },
 {
 "k": [
@@ -1466,7 +1963,7 @@
 "Anime"
 ],
 "s": "3dj",
-"d": "2026-12-30T17:46Z",
+"d": "2026-12-30T17:45Z",
 "t": "Si el final de Bleach te ha dejado con ganas de más, su videojuego Brave Souls recuperará una de las historias que nunca vimos en el anime",
 "u": "https://www.3djuegos.com/juegos/bleach-brave-souls/noticias/final-bleach-te-ha-dejado-ganas-su-videojuego-brave-souls-recuperara-historias-que-nunca-vimos-anime",
 "i": "0dc0a671e1",
@@ -1537,7 +2034,7 @@
 "i": "1838483efa",
 "r": "Es cierto que Cuba tiene siete veces más reservas de cobalto que Estados Unidos. El informe de materia prima mineral de 2026 del Servicio Geológico estadounidense estima que la isla cuenta con 500.000 toneladas (t) de reservas de cobalto y EEUU, con 70.000 t.",
 "im": 0.6,
-"ev": "1838483efa"
+"ev": "6d3e32d78d"
 },
 {
 "k": [
@@ -1564,12 +2061,12 @@
 ],
 "s": "xat",
 "d": "2026-12-30T17:00Z",
-"t": "El vino vive una crisis existencial y eso ha llevado a las bodegas a probar soluciones antes inimaginables: latas y ‘sin’",
+"t": "España se enfrenta a una crisis histórica del vino. Y las bodegas aún no han encontrado la forma de superarla",
 "u": "https://www.xataka.com/magnet/consumo-vino-espana-se-ha-desplomado-a-niveles-pandemia-eso-obliga-a-bodegas-reinventarse-morir",
 "i": "5cb8c75aa5",
 "r": "Quizás lo hayas notado en Nochebuena o quizás lo notes mañana, durante la cena de Nochevieja. En las mesas de España hay cada vez menos botellas de vino. A medida que la sociedad cambia su relación con el alcohol, una tendencia especialmente pronunciada entre los jóvenes, las bodegas se ven obligadas a replantear su…",
 "a": "Carlos Prego",
-"im": 0.35
+"im": 0.8
 },
 {
 "k": [
@@ -1598,7 +2095,7 @@
 "u": "https://es.euronews.com/video/2026/12/30/ultimas-noticias-30-diciembre-2026-tarde",
 "i": "bd35d728cb",
 "im": -0.3,
-"ev": "6ba1251015"
+"ev": "0a8b849f51"
 },
 {
 "k": [
@@ -1670,7 +2167,8 @@
 "i": "396b7c329c",
 "r": "Un día más, un título más para reclamar en Epic Games Store. Los padres de Fortnite continúan su tradición de entregar juegos gratis durante las fiestas navideñas y ahora han decidido dar una alegría a los fans de los soulslike regalando Another Crab's Treasure. Por lo tanto, los jugadores ahora tienen la oportunidad…",
 "a": "Brenda Giacconi",
-"im": 0.3
+"im": 0.3,
+"ev": "396b7c329c"
 },
 {
 "k": [
@@ -1734,7 +2232,7 @@
 "r": "Los jugadores de PC tienen muchos motivos para pasar las Navidades entre videojuegos. Si bien es cierto que Epic Games ha estado protagonizando muchas noticias por su costumbre de entregar un juego gratis al día durante las fiestas, realmente no es la única plataforma que regala títulos a sus usuarios. GOG también…",
 "a": "Brenda Giacconi",
 "im": 0.3,
-"ev": "e8f1ef571d"
+"ev": "396b7c329c"
 },
 {
 "k": [
@@ -1742,7 +2240,7 @@
 ],
 "g": [],
 "s": "3dj",
-"d": "2026-12-30T16:16Z",
+"d": "2026-12-30T16:15Z",
 "t": "Disney encargó un videojuego de Lilo y Stitch y sus creadores hicieron su propio Metal Slug",
 "u": "https://www.3djuegos.com/retro-gaming/noticias/disney-encargo-videojuego-lilo-stitch-sus-creadores-hicieron-su-propio-metal-slug",
 "i": "d2db2cfa72",
@@ -1808,7 +2306,7 @@
 "u": "https://es.euronews.com/2026/12/30/rusia-y-ucrania-intercambian-700-prisioneros-de-guerra-antes-de-la-tregua-de-ano-nuevo",
 "i": "1049f90b0c",
 "im": 1.05,
-"ev": "1049f90b0c"
+"ev": "52e6d555a1"
 },
 {
 "k": [
@@ -1907,7 +2405,6 @@
 "r": "Expertos que han analizado las fotografías difundidas por la Casa Blanca tras el ataque contra La Habana creen que sugieren que el programa cubano de armamento no tripulado es rudimentario, obsoleto y está construido de forma precaria Análisis - Por qué es poco creíble que los drones cubanos sean una amenaza para EEUU, como dice Trump",
 "a": "Julian Borger",
 "im": 0.55,
-"ev": "d5b73e827a",
 "c": 1
 },
 {
@@ -2441,7 +2938,7 @@
 "u": "https://es.euronews.com/2026/12/30/cuba-intensifica-la-vigilancia-y-las-detenciones-de-opositores-tras-el-ataque-de-eeuu",
 "i": "3b1b4b9ec7",
 "im": 1.05,
-"ev": "d5b73e827a"
+"ev": "3b1b4b9ec7"
 },
 {
 "k": [
@@ -2724,7 +3221,7 @@
 "u": "https://es.euronews.com/video/2026/12/30/ultimas-noticias-30-diciembre-2026-mediodia",
 "i": "7d2528e315",
 "im": -0.3,
-"ev": "6ba1251015"
+"ev": "0a8b849f51"
 },
 {
 "k": [
@@ -2837,7 +3334,7 @@
 "g": [],
 "s": "xat",
 "d": "2026-12-30T10:05Z",
-"t": "La justicia lo confirma: las pausas para fumar o tomar café hay que descontarlas de la jornada laboral",
+"t": "La ley es clara y los expertos lo confirman: las empresas pueden descontar de la jornada laboral las pausas para fumar",
 "u": "https://www.xataka.com/magnet/pregunta-trabajadores-que-fuman-horario-laboral-deben-devolver-ese-tiempo-ley-clara-tienes-que-recuperarlo",
 "i": "0a79231f13",
 "r": "En España fumamos cada vez menos. Los últimos cálculos oficiales muestran que el consumo diario de tabaco ha descendido al 15,4% de la población mayor de 15 años, casi la mitad que a comienzos de los años 90 y el valor más bajo desde que se estudia el fenómeno. Con todo, en las fábricas, oficinas y tiendas de España…",
@@ -3131,7 +3628,7 @@
 "u": "https://es.euronews.com/2026/12/30/zelenski-alerta-de-que-rusia-prepara-un-gran-ataque-antes-de-la-tregua-de-ano-nuevo",
 "i": "3cf9021ddc",
 "im": 1.05,
-"ev": "1049f90b0c"
+"ev": "52e6d555a1"
 },
 {
 "k": [
@@ -3173,7 +3670,7 @@
 "i": "1fe8b2cbe3",
 "r": "Este vídeo de una multitud se difunde como si fuera una “marcha de antorchas en Cuba” contra el ataque de Estados Unidos del 28 de diciembre de 2026. Pero es falso, las imágenes no son actuales. Pertenecen a la Marcha de las Antorchas del 27 de enero de 2026 y proceden de una retransmisión de Canal Caribe publicada en…",
 "im": 1.05,
-"ev": "1838483efa"
+"ev": "6d3e32d78d"
 },
 {
 "k": [
@@ -3598,7 +4095,7 @@
 "u": "https://es.euronews.com/video/2026/12/30/ultimas-noticias-30-diciembre-2026-manana",
 "i": "01c5916485",
 "im": -0.3,
-"ev": "6ba1251015"
+"ev": "0a8b849f51"
 },
 {
 "k": [
@@ -4186,7 +4683,7 @@
 "r": "El ataque estadounidense golpea a un régimen de partido único con cada vez menos recursos. Su debilidad no garantiza una transición democrática y las autoridades tienen un nuevo pretexto para acentuar la represión.",
 "a": "David Alvarado, Associate professor, Universidade de Vigo",
 "im": 0.6,
-"ev": "d5b73e827a"
+"ev": "d8877c5961"
 },
 {
 "k": [
@@ -4312,7 +4809,7 @@
 "r": "El presidente de EEUU, que mintió sobre la amenaza inminente de Irán y el supuesto cártel de los Soles en Venezuela, y que miente cada día sobre los peligros de la migración y los supuestos fraudes electorales, ha lanzado un ataque contra Cuba sin fundamentos Trump lanza contra Cuba un nuevo ataque ilegal en su huida hacia adelante",
 "a": "Andrés Gil",
 "im": 0.55,
-"ev": "d5b73e827a",
+"ev": "d8877c5961",
 "c": 1
 },
 {
@@ -4521,7 +5018,7 @@
 "u": "https://es.euronews.com/2026/12/29/cuba-detiene-al-menos-a-7-opositores-tras-el-bombardeo-estadounidense",
 "i": "36a7ed95f0",
 "im": 0.6,
-"ev": "d5b73e827a"
+"ev": "d8877c5961"
 },
 {
 "k": [
@@ -4878,7 +5375,7 @@
 "i": "4c42fc8ca9",
 "r": "En este enlace puedes encontrar más verificaciones de Maldita.es sobre contenidos que están circulando tras el ataque de Estados Unidos a Cuba en diciembre de 2026.",
 "im": 0.6,
-"ev": "1838483efa"
+"ev": "6d3e32d78d"
 },
 {
 "k": [
@@ -4909,7 +5406,7 @@
 "r": "El equipo de Epic Games ya ha habilitado su nuevo regalo misterioso. Una vez más, y como se ha estado desarrollando a lo largo de las fiestas navideñas, los jugadores de PC tienen la oportunidad de obtener un juego gratis vía Epic Games Store. Y más de un fan de la supervivencia se alegrará con el título de hoy, pues…",
 "a": "Brenda Giacconi",
 "im": -0.6,
-"ev": "e8f1ef571d"
+"ev": "396b7c329c"
 },
 {
 "k": [
@@ -5080,7 +5577,7 @@
 "u": "https://es.euronews.com/video/2026/12/29/ultimas-noticias-29-diciembre-2026-tarde",
 "i": "94b2251460",
 "im": -0.3,
-"ev": "6ba1251015"
+"ev": "0a8b849f51"
 },
 {
 "k": [
@@ -5191,7 +5688,8 @@
 "i": "46e425891e",
 "r": "Google ha reconocido este martes que un atacante accedió a uno de sus entornos de pruebas en la nube y se llevó código de dos de sus modelos de IA: Gemini 4 Hydrogen y Gemini 4 Carbon. La intrusión se produjo el 24 y el 25 de diciembre, según la notificación que Alphabet, su matriz, ha remitido a la SEC, el regulador…",
 "a": "Antonio Vallejo",
-"im": 0.35
+"im": 0.35,
+"ev": "f3e72bf893"
 },
 {
 "k": [
@@ -5365,7 +5863,7 @@
 "r": "Arabia Saudí quiere tener sus propios ojos en el espacio para detectar misiles, y Estados Unidos ha dado un primer paso para vendérselos. Hay quien lo considera justo y quien señala que este no debería ser el primer país en recibir satélites de detección de misiles de parte del país más poderoso del mundo. El debate…",
 "a": "Azucena Martín",
 "im": 0.35,
-"ev": "1838483efa"
+"ev": "6d3e32d78d"
 },
 {
 "k": [
@@ -5447,7 +5945,7 @@
 "r": "La presidenta del Congreso toma la decisión después de que el líder del PP señalase esa semana como su prioridad para ser elegido jefe del Gobierno Abascal confirma que hará presidente a Feijóo “en cualquier circunstancia”: “Aunque me lance adoquines a la cabeza el día de la investidura”",
 "a": "Aitor Riveiro",
 "im": 1.0,
-"ev": "fa101bfc89",
+"ev": "9c67b05dbf",
 "c": 1
 },
 {
@@ -6147,7 +6645,7 @@
 "i": "161dffee26",
 "r": "Este vídeo de una multitud se difunde como si fuera una “marcha de antorchas en Cuba” contra el ataque de Estados Unidos del 28 de diciembre de 2026. Pero es falso, las imágenes no son actuales. Pertenecen a la Marcha de las Antorchas del 27 de enero de 2026 y proceden de una retransmisión de Canal Caribe publicada en…",
 "im": 1.05,
-"ev": "1838483efa"
+"ev": "6d3e32d78d"
 },
 {
 "k": [
@@ -6181,7 +6679,7 @@
 "i": "d2c13fe650",
 "r": "Según las imágenes difundidas en 2010 por Canal 7, la televisión pública de Argentina, la foto que se ha viralizado tras la toma de posesión de Cayetana, se hizo en septiembre de 1978 durante la inauguración de la planta industrial de imprenta Papel Prensa, una proveedora de papel a periódicos y revistas en Argentina…",
 "im": 0.6,
-"ev": "fa101bfc89"
+"ev": "9c67b05dbf"
 },
 {
 "k": [
@@ -6211,7 +6709,7 @@
 "i": "40d143908e",
 "r": "No es la primera vez que esta cuenta de TikTok (@redmiasey), ubicada en Panamá según una herramienta de My OSINT tools, y creada en junio de 2026 publica una desinformación. En agosto, los fact-checkers venezolanos Cotejo.info verificaron otro vídeo, también con etiqueta de IA, compartido por este usuario donde…",
 "im": 0.6,
-"ev": "1838483efa"
+"ev": "6d3e32d78d"
 },
 {
 "k": [
@@ -6252,7 +6750,7 @@
 "u": "https://es.euronews.com/video/2026/12/29/ultimas-noticias-29-diciembre-2026-mediodia",
 "i": "9a1d617d8e",
 "im": -0.3,
-"ev": "6ba1251015"
+"ev": "0a8b849f51"
 },
 {
 "k": [
@@ -6918,7 +7416,7 @@
 "u": "https://es.euronews.com/2026/12/29/los-democratas-prometen-frenar-la-ofensiva-de-trump-contra-cuba",
 "i": "643cce4640",
 "im": 1.05,
-"ev": "d5b73e827a"
+"ev": "d8877c5961"
 },
 {
 "k": [
@@ -7063,7 +7561,7 @@
 "u": "https://es.euronews.com/video/2026/12/29/ultimas-noticias-29-diciembre-2026-manana",
 "i": "c3c8833dff",
 "im": -0.3,
-"ev": "6ba1251015"
+"ev": "0a8b849f51"
 },
 {
 "k": [
@@ -7523,7 +8021,7 @@
 "r": "La administración de Trump inauguró el año con la captura de Maduro en Venezuela y lo cierra con el bombardeo a instalaciones militares y un astillero en La Habana, duplicando los ataques respecto a 2025 Estados Unidos ataca Cuba",
 "a": "Yuly Jara, Ainhoa Díez",
 "im": 1.0,
-"ev": "1838483efa",
+"ev": "6d3e32d78d",
 "c": 1
 },
 {
@@ -7924,7 +8422,7 @@
 "r": "La protesta, convocada frente al Ministerio de Asuntos Exteriores por la Asamblea Antiimperialista de Madrid, ha mostrado su solidaridad con el pueblo cubano y ha exigido el levantamiento del embargo comercial contra Cuba y sanciones internacionales a Trump y EEUU Trump amenaza con una ofensiva “devastadora” si Cuba responde y abre la puerta a más ataques “si no cambia”",
 "a": "Guillermo Martínez",
 "im": 0.55,
-"ev": "1838483efa",
+"ev": "6d3e32d78d",
 "c": 1
 },
 {
@@ -7981,7 +8479,7 @@
 "u": "https://es.euronews.com/video/2026/12/28/protestas-en-roma-y-berlin-contra-los-bombardeos-de-eeuu-sobre-cuba",
 "i": "71d7309245",
 "im": 0.6,
-"ev": "d5b73e827a"
+"ev": "d8877c5961"
 },
 {
 "k": [
@@ -8131,7 +8629,7 @@
 "i": "ac2a9ce80d",
 "r": "Este vídeo de un bombardeo grabado desde una terraza no es del ataque de Estados Unidos a Cuba en diciembre de 2026, es de octubre de 2024. La búsqueda inversa de algunos fotogramas da como resultado publicaciones de ese momento en Maariv o TRT World y en redes sociales, donde identificaban el suceso como un ataque…",
 "im": 1.05,
-"ev": "1838483efa"
+"ev": "6d3e32d78d"
 },
 {
 "k": [
@@ -8163,7 +8661,7 @@
 "u": "https://es.euronews.com/2026/12/28/ataque-eeuu-cuba-estrategia-trump-sin-invasion-analisis-rogelio-nunez-elcano",
 "i": "72514eef7b",
 "im": 0.25,
-"ev": "1838483efa"
+"ev": "6d3e32d78d"
 },
 {
 "k": [
@@ -8238,7 +8736,7 @@
 "u": "https://es.euronews.com/video/2026/12/28/ultimas-noticias-28-diciembre-2026-tarde",
 "i": "6d7b4b4695",
 "im": -0.3,
-"ev": "6ba1251015"
+"ev": "0a8b849f51"
 },
 {
 "k": [
@@ -8300,7 +8798,7 @@
 "r": "La cadena de regalos de Epic Games no ha llegado a su fin. De hecho, los padres de Fortnite hoy nos dan un buen motivo para conectarnos a su tienda digital de PC y reclamar su nuevo juego gratis. Y es que se ha desvelado que los jugadores ahora pueden obtener el aplaudido Alien: Isolation sin pagar ni un solo céntimo…",
 "a": "Brenda Giacconi",
 "im": -0.6,
-"ev": "e8f1ef571d"
+"ev": "396b7c329c"
 },
 {
 "k": [
@@ -8613,7 +9111,7 @@
 "r": "El presidente de EEUU comparece públicamente tras el ataque militar contra Cuba lanzado en la madrugada de este lunes: \"Ya veremos qué pasa. Aún no hemos terminado. La primera fase la empezamos ahora, pero la primera fase no es el final\" Estados Unidos ataca Cuba",
 "a": "Andrés Gil",
 "im": 1.0,
-"ev": "d5b73e827a",
+"ev": "d8877c5961",
 "c": 1
 },
 {
@@ -8853,7 +9351,7 @@
 "r": "La Administración de Donald Trump ha incrementado la presión sobre Cuba desde principios de 2026: en primer lugar, con un bloqueo energético que ha estrangulado la economía; en segundo lugar, no ha cesado las amenazas, las sanciones y otras acciones hostiles contra los dirigentes cubanos Trump quiere quedarse con Cuba y no va a parar hasta acabar con el último símbolo comunista de América Latina",
 "a": "elDiario.es",
 "im": 1.0,
-"ev": "d5b73e827a",
+"ev": "3b1b4b9ec7",
 "c": 1
 },
 {
@@ -9038,7 +9536,7 @@
 "u": "https://es.euronews.com/2026/12/28/por-que-ha-atacado-eeuu-a-cuba-las-claves-de-la-ofensiva-de-trump",
 "i": "2f2a5336a2",
 "im": 0.6,
-"ev": "d5b73e827a"
+"ev": "d8877c5961"
 },
 {
 "k": [
@@ -9206,7 +9704,7 @@
 "r": "Tras días de constantes rumores sobre una intervención armada y en medio de la asfixia económica impuesta por la Casa Blanca, el ejército estadounidense ha atacado Cuba, donde se han oído explosiones y se ha registrado al menos un herido Estados Unidos ataca Cuba",
 "a": "Icíar Gutiérrez, Diego Larrouy",
 "im": 0.55,
-"ev": "1838483efa",
+"ev": "6d3e32d78d",
 "c": 1
 },
 {
@@ -9457,7 +9955,7 @@
 "u": "https://es.euronews.com/video/2026/12/28/ultimas-noticias-28-diciembre-2026-mediodia",
 "i": "c9b0a407e3",
 "im": -0.3,
-"ev": "6ba1251015"
+"ev": "0a8b849f51"
 },
 {
 "k": [
@@ -9565,7 +10063,7 @@
 "r": "Es cierto que China aún no está a la altura de SpaceX y mucho menos de todo Estados Unidos, pero su cadencia de lanzamientos demuestra que tiene claro que quiere hacerles la competencia. Así lo han asegurado varios medios de comunicación de Pakistán, un país aliado de China en temas espaciales. Según APP, hasta el 27…",
 "a": "Azucena Martín",
 "im": 0.8,
-"ev": "1838483efa"
+"ev": "6d3e32d78d"
 },
 {
 "k": [
@@ -9950,7 +10448,7 @@
 "r": "Donad Trump amenazó en la noche del domingo a Cuba asegurando que contaba con un plan de fabricación de drones y misiles Trump amenaza con una ofensiva “devastadora” si Cuba responde al bombardeo ilegal y abre la puerta a más ataques “si no cambia”",
 "a": "elDiario.es",
 "im": 0.55,
-"ev": "1838483efa",
+"ev": "6d3e32d78d",
 "c": 1
 },
 {
@@ -9983,7 +10481,7 @@
 "u": "https://es.euronews.com/2026/12/28/trump-anuncia-el-bloqueo-de-los-envios-de-dinero-a-somalia-por-presuntos-vinculos-con-el-t",
 "i": "008d755006",
 "im": 0.6,
-"ev": "1838483efa"
+"ev": "6d3e32d78d"
 },
 {
 "k": [
@@ -10251,7 +10749,7 @@
 "u": "https://es.euronews.com/video/2026/12/28/ultimas-noticias-28-diciembre-2026-manana",
 "i": "cddc3a04a4",
 "im": -0.3,
-"ev": "6ba1251015"
+"ev": "0a8b849f51"
 },
 {
 "k": [
@@ -10566,7 +11064,7 @@
 "u": "https://es.euronews.com/2026/12/27/un-caricom-dividido-pide-a-estados-unidos-abstenerse-de-invadir-cuba",
 "i": "2984e14bb3",
 "im": 0.6,
-"ev": "1838483efa"
+"ev": "6d3e32d78d"
 },
 {
 "k": [
@@ -11064,7 +11562,7 @@
 "u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-tarde",
 "i": "251db0e21a",
 "im": -0.3,
-"ev": "6ba1251015"
+"ev": "0a8b849f51"
 },
 {
 "k": [
@@ -11445,7 +11943,6 @@
 "i": "f79f7d6e8e",
 "r": "La portavoz socialista de Infancia en las Corts, Romina del Rey, alerta de que la resolución publicada el 21 de diciembre deja sin margen de actuación a 90 municipios y cuatro mancomunidades y ya ha provocado numerosas renuncias El Gobierno valenciano abre el plazo de las ayudas al alquiler y da tan solo 10 días hábiles para solicitarlas",
 "a": "elDiariocv",
-"im": 0.1,
 "c": 1
 },
 {
@@ -11457,8 +11954,7 @@
 "d": "2026-12-27T11:50Z",
 "t": "El dron ruso caído en el sureste de Polonia contenía una ojiva militar",
 "u": "https://es.euronews.com/2026/12/27/dron-ruso-caido-en-el-sureste-de-polonia-la-fiscalia-no-halla-amenazas-quimicas-ni-radiolo",
-"i": "2cc3b69b86",
-"im": 0.6
+"i": "2cc3b69b86"
 },
 {
 "k": [
@@ -11474,8 +11970,7 @@
 "u": "https://www.3djuegos.com/industria-gaming/noticias/discos-se-resisten-a-morir-playstation-quiere-dejar-fabricarlos-musica-cine-les-dan-segunda-oportunidad",
 "i": "7ebb54c447",
 "r": "Llama la atención que GTA 6, uno de los videojuegos más importantes de la historia, haya llegado a las tiendas sin disco, pero que su banda sonora sí se comercialice en CD y vinilo. Es una contradicción que refleja el momento que vive la industria de los videojuegos. Si bien algunas editoras avanzan hacia un futuro…",
-"a": "Adrián Mira",
-"im": 0.3
+"a": "Adrián Mira"
 },
 {
 "k": [
@@ -11490,8 +11985,7 @@
 "d": "2026-12-27T11:44Z",
 "t": "Italia desafía la tendencia europea: los precios de la vivienda caen un 2% desde 2010",
 "u": "https://es.euronews.com/2026/12/27/la-vivienda-cae-en-el-mundo-e-italia-baja-un-2-frente-al-61-en-la-ue",
-"i": "87899c96c7",
-"im": 1.05
+"i": "87899c96c7"
 },
 {
 "k": [
@@ -11507,8 +12001,7 @@
 "u": "https://www.xataka.com/movilidad/samsung-patenta-coche-que-aparca-lineas-suelo-se-guia-coches-que-estan-aparcados",
 "i": "8ebf81923a",
 "r": "Samsung Electronics acaba de patentar en Estados Unidos algo curioso y que básicamente sirve para que un coche encuentre un sitio donde aparcar sin mirar las líneas del suelo. No necesita más que tener otros coches aparcados que le sirvan como referencia. El coche detecta con cámaras si hay vehículos aparcados cerca…",
-"a": "Eva R. de Luis",
-"im": 0.35
+"a": "Eva R. de Luis"
 },
 {
 "k": [
@@ -11519,8 +12012,7 @@
 "d": "2026-12-27T11:25Z",
 "t": "Serbia vota en las presidenciales 2 semanas después de una explosión mortal en una fábrica de explosivos",
 "u": "https://es.euronews.com/2026/12/27/serbia-vota-en-las-presidenciales-2-semanas-despues-de-una-explosion-mortal-en-una-fabrica",
-"i": "46de074bf0",
-"im": 0.6
+"i": "46de074bf0"
 },
 {
 "k": [
@@ -11531,8 +12023,7 @@
 "d": "2026-12-27T11:11Z",
 "t": "Israel vuelve a estallar: 31 policías heridos y 29 detenidos en nuevas protestas antigubernamentales",
 "u": "https://es.euronews.com/2026/12/27/al-menos-31-policias-heridos-en-nuevas-protestas-antigubernamentales-en-israel",
-"i": "2ed1303045",
-"im": 1.05
+"i": "2ed1303045"
 },
 {
 "k": [
@@ -11547,8 +12038,7 @@
 "u": "https://www.xataka.com/internet-y-television/todos-estrenos-cine-series-que-llegan-a-movistar-plus-enero",
 "i": "1f5866220f",
 "r": "Aunque Movistar Plus nos ha hecho un breve adelanto de algunos estrenos que llegarán a lo largo de 2027, ya ha confirmado todas las películas, series y documentales que aterrizarán en la plataforma en enero. Empezando, cómo no, por 'La bola negra' de los Javis, que podremos ver el mismo día de Año Nuevo.",
-"a": "Laura Sacristán",
-"im": 0.35
+"a": "Laura Sacristán"
 },
 {
 "k": [
@@ -11559,9 +12049,7 @@
 "d": "2026-12-27T11:00Z",
 "t": "Últimas noticias | 27 diciembre 2026 - Mediodía",
 "u": "https://es.euronews.com/video/2026/12/27/ultimas-noticias-27-diciembre-2026-mediodia",
-"i": "f3051dafbf",
-"im": -0.3,
-"ev": "6ba1251015"
+"i": "f3051dafbf"
 },
 {
 "k": [
@@ -11576,8 +12064,7 @@
 "u": "https://www.espinof.com/actores-y-actrices/jamie-dornan-habla-abiertamente-su-lucha-dismorfia-corporal-ahora-me-doy-cuenta-que-no-importa",
 "i": "65d34284f8",
 "r": "Jamie Dornan ha hablado abiertamente de una de las experiencias personales que más han marcado su vida adulta: la dismorfia corporal. El actor, conocido mundialmente por interpretar a Christian Grey en la saga 'Cincuenta sombras de Grey', ha reconocido que pasó más de dos décadas manteniendo una relación complicada…",
-"a": "Belén Prieto",
-"im": 0.3
+"a": "Belén Prieto"
 },
 {
 "k": [
@@ -11590,8 +12077,7 @@
 "u": "https://www.xataka.com/opinion/empresas-deberian-pedirnos-datos",
 "i": "cd1cf5e25b",
 "r": "Esta semana mi jefa quiso cargar un coche eléctrico y le pidieron matrícula, marca y modelo. Me lo contó recordando un episodio que vivimos juntos en un hotel de Madrid en 2019: en la recepción me pusieron delante una hojita para autorizarles a usar mis datos y me negué a firmarla. Yo temía que me frieran a propaganda…",
-"a": "Javier Lacort",
-"im": 0.35
+"a": "Javier Lacort"
 },
 {
 "k": [
@@ -11606,8 +12092,7 @@
 "u": "https://www.xataka.com/magnet/pentagono-despliega-22-aviones-florida-no-cazas-bombarderos-su-presencia-inquieta-a-cuba",
 "i": "ff71fa922e",
 "r": "En apenas un día, Estados Unidos ha concentrado una gran flota de aviones cisterna en Florida, el estado dentro de su territorio más próximo a Cuba. El Miami Herald recogió primero la llegada de más de una docena, pero en este análisis de la agencia de prensa AFP, la cifra asciende hasta al menos 22.",
-"a": "Eva R. de Luis",
-"im": 0.35
+"a": "Eva R. de Luis"
 },
 {
 "k": [
@@ -11622,8 +12107,7 @@
 "u": "https://www.3djuegos.com/juegos/fortnite/noticias/500-000-resenas-steam-ayudan-a-entender-que-apuesta-ia-companias-como-epic-games-genera-rechazo",
 "i": "2322f42a8a",
 "r": "Durante estos meses estamos siendo testigos del auge de la inteligencia artificial generativa en la industria de los videojuegos. Este tipo de herramientas cada vez están más integradas en los estudios de desarrollo y, aunque la mayoría de estos equipos concibe la IA como una oportunidad para ahorrar tiempo, recursos…",
-"a": "Adrián Mira",
-"im": 0.3
+"a": "Adrián Mira"
 },
 {
 "k": [
@@ -11639,7 +12123,6 @@
 "i": "42fba5e39e",
 "r": "Las formaciones progresistas se posicionan así como tercera fuerza con mayor representación en la Cámara alta, por encima de Vox Junts, PNV, CC y ASG anuncian un acuerdo para formar grupo parlamentario en el Senado, aunque dependerán del PSOE",
 "a": "Lucía Samaniego",
-"im": 0.55,
 "c": 1
 },
 {
@@ -14210,23 +14693,6 @@
 },
 {
 "k": [
-"sociedad",
-"actualidad"
-],
-"g": [
-"Europa"
-],
-"s": "eld",
-"d": "2026-12-25T11:14Z",
-"t": "El Papa felicita la Navidad clamando contra “la oscuridad y el frío” de los niños de Ucrania y Gaza",
-"u": "https://www.eldiario.es/sociedad/papa-felicita-navidad-clamando-oscuridad-frio-ninos-ucrania-gaza_1_13759039.html",
-"i": "949477eb6b",
-"r": "León XIV llama, durante su bendición Urbi et Orbi, a un \"despertar de las conciencias\" para trabajar “incansablemente por la paz” y construir un mundo desde “el poder del derecho, y no el derecho de la fuerza”",
-"a": "Jesús Bastante",
-"c": 1
-},
-{
-"k": [
 "actualidad",
 "historia",
 "videojuegos"
@@ -14296,22 +14762,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [
-"España"
-],
-"s": "eld",
-"d": "2026-12-25T10:29Z",
-"t": "La Guardia Civil localiza a un niño de 4 años deambulando descalzo solo por la calle en plena madrugada",
-"u": "https://www.eldiario.es/andalucia/guardia-civil-localiza-nino-4-anos-deambulando-descalzo-calle-plena-madrugada_1_13758999.html",
-"i": "865fc65848",
-"r": "El niño vestía un pijama, llevaba únicamente unos calcetines y no disponía de calzado. Tampoco conseguía comunicarse verbalmente, lo que hacía aún más difícil conocer su identidad y las circunstancias que le habían llevado a encontrarse solo",
-"a": "elDiarioand",
-"c": 1
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -14340,23 +14790,6 @@
 "i": "aea996dd62",
 "r": "Desde hace tiempo, los juristas que habitan el proceloso mundo de la IA lo venían avisando: el derecho es un área ideal para esta tecnología. Lo es la programación, lo son las matemáticas, que son disciplinas acotadas por reglas fijas. ¿Pero el derecho?",
 "a": "Pablo G. Bejerano"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Política",
-"Migración"
-],
-"s": "eld",
-"d": "2026-12-25T09:39Z",
-"t": "El PP celebra el mensaje del rey pero obvia lo referente a la inmigración y el PSOE lamenta que no hable de violencia machista",
-"u": "https://www.eldiario.es/politica/pp-celebra-mensaje-rey-obvia-referente-inmigracion-psoe-lamenta-no-hable-violencia-machista_1_13758841.html",
-"i": "b426fd48ac",
-"r": "La izquierda critica el uso que hace el rey del cuadro 'El abrazo' de Juan Genovés y lamenta que sea \"equidistante\" sobre quién genera la polarización El rey reclama “proteger los derechos básicos de los inmigrantes” en plena ofensiva de las derechas",
-"a": "elDiario.es",
-"c": 1
 },
 {
 "k": [
@@ -18117,29 +18550,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-23T11:40Z",
-"t": "Harbin, al norte de China, culmina su transformación anual con esculturas y castillos de hielo gigantes",
-"u": "https://es.euronews.com/video/2026/12/23/harbin-se-transforma-con-esculturas-gigantes-de-nieve-y-castillos-de-hielo",
-"i": "e7885db743"
-},
-{
-"k": [
-"actualidad",
-"historia"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-23T11:31Z",
-"t": "Las pancartas se convierten en símbolo del movimiento estudiantil francés",
-"u": "https://es.euronews.com/2026/12/23/las-pancartas-se-convierten-en-simbolo-del-movimiento-estudiantil-frances-y-ya-se-archivan",
-"i": "27db88d1b3"
-},
-{
-"k": [
 "tecnologia"
 ],
 "g": [],
@@ -18150,19 +18560,6 @@
 "i": "83c54d975e",
 "r": "LG Display, la filial de LG que fabrica las pantallas que montan los televisores de la marca surcoreana y los de varias marcas más, ha anunciado que presentará en el CES 2027 su nuevo panel OLED de 97 pulgadas.",
 "a": "Rubén Andrés"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Europa"
-],
-"s": "eurn",
-"d": "2026-12-23T11:16Z",
-"t": "2027 podría ser última oportunidad para visitar iconos europeos antes de que cierren por reformas",
-"u": "https://es.euronews.com/2026/12/23/2027-podria-ser-ultima-oportunidad-para-visitar-iconos-europeos-antes-de-que-cierren-por-r",
-"i": "fbb8267a4b"
 },
 {
 "k": [
@@ -18206,31 +18603,6 @@
 "i": "9b379e817f",
 "r": "El 12 de diciembre, el desarrollador Alex Bouchard puso a GPT-6.3 Astra a descifrar el libro más misterioso del mundo: el manuscrito Voynich. El modelo llevaba apenas dos días en la calle y, pese a que puede pasarse horas trabajando en una sola petición, en un momento determinado, el propio Astra abandonó. Más tarde…",
 "a": "Javier Jiménez"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-23T11:00Z",
-"t": "Últimas noticias | 23 diciembre 2026 - Mediodía",
-"u": "https://es.euronews.com/video/2026/12/23/ultimas-noticias-23-diciembre-2026-mediodia",
-"i": "8302892cdf"
-},
-{
-"k": [
-"actualidad",
-"historia"
-],
-"g": [
-"España"
-],
-"s": "eurn",
-"d": "2026-12-23T11:00Z",
-"t": "España confirma su retirada de Eurovisión 2027 por la presencia de Israel",
-"u": "https://es.euronews.com/2026/12/23/espana-confirma-su-retirada-de-eurovision-2027-por-la-presencia-de-israel",
-"i": "ec1d846c37"
 },
 {
 "k": [
@@ -18489,35 +18861,12 @@
 "actualidad"
 ],
 "g": [],
-"s": "eurn",
-"d": "2026-12-23T09:54Z",
-"t": "Suiza estudia limitar a 80 km/h las autopistas para ahorrar combustible",
-"u": "https://es.euronews.com/2026/12/23/suiza-estudia-limitar-a-80-kmh-las-autopistas-para-ahorrar-combustible",
-"i": "28064dae3a"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
 "s": "ce",
 "d": "2026-12-23T09:53Z",
 "t": "La Comisión desembolsa más de 38 000 millones de euros a Bulgaria, Croacia, Grecia, Hungría, los Países Bajos y Polonia en el marco de NextGenerationEU*",
 "u": "https://ec.europa.eu/commission/presscorner/detail/es/ip_26_2920",
 "i": "ef8faa0744",
 "r": "La Comisión Europea ha desembolsado hoy más de 38 000 millones de euros a Bulgaria, Croacia, Grecia, Hungría, los Países Bajos y Polonia para apoyar inversiones y reformas clave incluidas en sus planes nacionales de recuperación y resiliencia."
-},
-{
-"k": [
-"actualidad",
-"tecnologia"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-23T09:43Z",
-"t": "Portugal activa el \"modo de alerta\" de su gabinete de crisis ante el aumento de los ciberataques",
-"u": "https://es.euronews.com/2026/12/23/portugal-activa-el-modo-de-alerta-de-su-gabinete-de-crisis-ante-el-aumento-de-los-ciberata",
-"i": "370d7822ad"
 },
 {
 "k": [
@@ -18538,20 +18887,6 @@
 },
 {
 "k": [
-"actualidad",
-"salud"
-],
-"g": [
-"Cerebro"
-],
-"s": "eurn",
-"d": "2026-12-23T09:33Z",
-"t": "Un estudio italiano investiga una posible protección frente al Alzheimer",
-"u": "https://es.euronews.com/2026/12/23/equilibrio-entre-hemisferios-investigacion-italiana-apunta-a-posible-proteccion-contra-el",
-"i": "85101767e4"
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -18564,17 +18899,6 @@
 "i": "a327d11192",
 "r": "A pesar de las aparentes promesas de una saga épica de ciencia ficción, Denis Villeneuve nunca planteó ‘Dune’ como blockbusters al uso. Se vale de elementos habituales del cine espectáculo, como crear imágenes espectaculares o emplear elementos de intrigas tanto palaciegas como conspiranoicas, pero su historia es…",
 "a": "Pedro Gallego"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-23T09:26Z",
-"t": "Corea del Norte amenaza con atacar a Japón por su \"imprudente\" rearme militar",
-"u": "https://es.euronews.com/2026/12/23/corea-del-norte-amenaza-con-atacar-a-japon-por-su-imprudente-rearme-militar",
-"i": "4ba5bd8c25"
 },
 {
 "k": [
@@ -22838,17 +23162,6 @@
 "r": "Una investigación de la Universidad de Oviedo analiza la emisión de microfibras de prendas nuevas y de segunda mano a lo largo de ocho ciclos de lavado y evalúa la influencia de la composición textil y el uso de la lavadora.",
 "a": "SINC",
 "c": 1
-},
-{
-"k": [
-"sociedad"
-],
-"g": [],
-"s": "pj",
-"d": "2026-12-16T10:20Z",
-"t": "La Audiencia Provincial de Madrid condena a un exalcalde de Navalcarnero por prevaricación en la compra de piezas históricas de granito",
-"u": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Madrid/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/La-Audiencia-Provincial-de-Madrid-condena-a-un-exalcalde-de-Navalcarnero-por-prevaricacion-en-la-compra-de-piezas-historicas-de-granito",
-"i": "b915bf4d74"
 },
 {
 "k": [
