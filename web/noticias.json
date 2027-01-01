@@ -1,6 +1,287 @@
 {
-"fecha": "2027-01-01T11:53Z",
+"fecha": "2027-01-01T14:59Z",
 "noticias": [
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-01T14:54Z",
+"t": "Detenidos 4 menores y 1 adulto en Mallorca por violar en grupo a una adolescente",
+"u": "https://es.euronews.com/2027/01/01/detenidos-4-menores-y-1-adulto-en-mallorca-por-violar-en-grupo-a-una-adolescente",
+"i": "f870c0842f",
+"im": 0.6
+},
+{
+"k": [
+"actualidad",
+"tecnologia"
+],
+"g": [
+"Inteligencia artificial"
+],
+"s": "eurn",
+"d": "2027-01-01T14:29Z",
+"t": "River AI desafía a los gigantes con River-1-Base, modelo de IA creado por 4 personas en 60 días",
+"u": "https://es.euronews.com/2027/01/01/river-ai-desafia-a-los-gigantes-con-river-1-base-modelo-de-ia-creado-por-4-personas-en-60",
+"i": "22abf10807",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [],
+"s": "3dj",
+"d": "2027-01-01T14:00Z",
+"t": "Una icónica saga RPG de ciencia ficción está en pausa \"por culpa\" de una persona. El padre de Deus Ex reconoce lo que hizo mal con System Shock 3",
+"u": "https://www.3djuegos.com/juegos/system-shock-3/noticias/iconica-saga-rpg-ciencia-ficcion-esta-pausa-culpa-persona-padre-deus-ex-reconoce-que-hizo-mal-system-shock-3",
+"i": "6e7bbcfdda",
+"r": "Han pasado más de 27 años desde que System Shock 2 dejó a los jugadores impresionados con su final. Tras desarrollar una historia de ciencia ficción a lo largo de dos videojuegos, la saga iniciada por Looking Glass Studios se prestaba para una culminación definitiva en forma de tercera entrega. Tal deseo se hizo…",
+"a": "Brenda Giacconi",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "xat",
+"d": "2027-01-01T14:00Z",
+"t": "Hay quien paga para que le saquen al perro. En China también hay gente ahora que paga para sacarle el perro a otro",
+"u": "https://www.xataka.com/magnet/hay-quien-paga-le-saquen-al-perro-china-tambien-hay-gente-paga-para-sacarle-perro-a-otro",
+"i": "784cc5c4a5",
+"r": "Seguro que estás familiarizado con la figura del paseador de perros. Es toda una profesión y en España existen incluso plataformas que conectan a estos trabajadores con los dueños de las mascotas, permitiendo a estos últimos saber muy bien en manos de quién las dejan. Al fin y al cabo, no todo el mundo dispone del…",
+"a": "Marcos Yasif",
+"im": 0.35
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [],
+"s": "iee",
+"d": "2027-01-01T14:00Z",
+"t": "The Trillion-Dollar Dead Heat in R&D Spending",
+"u": "https://spectrum.ieee.org/rd-spending",
+"en": 1,
+"i": "2c030d42b5",
+"a": "Amanda Anderson-You",
+"im": 0.2
+},
+{
+"k": [
+"actualidad",
+"videojuegos"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-01T14:00Z",
+"t": "Skövde: la pequeña ciudad sueca que impulsa un ecosistema único de videojuegos",
+"u": "https://es.euronews.com/2027/01/01/skovde-la-pequena-ciudad-sueca-que-impulsa-un-ecosistema-unico-de-videojuegos",
+"i": "094e08fded",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2027-01-01T14:00Z",
+"t": "Chamanes peruanos realizan ritual en Lima para recibir 2027 y predicen diálogo EE.UU.-Cuba",
+"u": "https://es.euronews.com/video/2027/01/01/chamanes-peruanos-realizan-ritual-en-lima-para-recibir-2027-y-predicen-dialogo-eeuu-cuba",
+"i": "17409b7165",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España",
+"Europa"
+],
+"s": "eurn",
+"d": "2027-01-01T13:59Z",
+"t": "De Madrid a Berlín: Europa celebra la llegada de 2027 con fuegos artificiales y deseos de paz",
+"u": "https://es.euronews.com/2027/01/01/de-madrid-a-berlin-europa-celebra-la-llegada-de-2027-con-fuegos-artificiales-y-deseos-de-p",
+"i": "29cf24ac0c",
+"im": -0.3,
+"ev": "29cf24ac0c"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-01T13:51Z",
+"t": "Tormentas invernales azotan California: inundaciones en Los Ángeles y nieve en Sierra Nevada",
+"u": "https://es.euronews.com/video/2027/01/01/tormentas-invernales-azotan-california-inundaciones-en-los-angeles-y-nieve-en-sierra-nevad",
+"i": "a63228bc0d",
+"im": 1.05,
+"ev": "a63228bc0d"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-01T13:25Z",
+"t": "Suiza recuerda a las 41 víctimas del incendio de un bar en Crans-Montana",
+"u": "https://es.euronews.com/video/2027/01/01/suiza-recuerda-a-las-41-victimas-del-incendio-de-un-bar-en-crans-montana",
+"i": "2c83fc803b",
+"im": 1.05,
+"ev": "2c83fc803b"
+},
+{
+"k": [
+"actualidad",
+"tecnologia"
+],
+"g": [
+"Vida digital",
+"Inteligencia artificial",
+"Robots"
+],
+"s": "eurn",
+"d": "2027-01-01T13:12Z",
+"t": "IA en 2027: expertos prevén cambios en empleo, robots y soberanía digital",
+"u": "https://es.euronews.com/2027/01/01/ia-en-2027-expertos-preven-cambios-en-empleo-robots-y-soberania-digital",
+"i": "e891628433",
+"im": 0.6
+},
+{
+"k": [
+"economia"
+],
+"g": [],
+"s": "eld",
+"d": "2027-01-01T13:01Z",
+"t": "Así quedan las cuantías del ingreso mínimo vital en 2027",
+"u": "https://www.eldiario.es/economia/quedan-cuantias-ingreso-minimo-vital-2027_1_13757848.html",
+"i": "bc0bc3a895",
+"r": "La renta estatal contra la pobreza se incrementa en un 14,1% respecto a 2026, lo que lleva el umbral mínimo a 837 euros al mes, que se incrementa según el tipo de hogar, y se mantiene congelado el CAPI Así aumentan todas las pensiones: las mínimas, no contributivas, máxima y el complemento contra la brecha de género",
+"a": "Laura Olías",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2027-01-01T13:00Z",
+"t": "Las 43 películas más esperadas de 2027 y los mejores estrenos del año: 'Vengadores: Secret Wars', 'La Momia 4', 'El señor de los anillos: La caza de Gollum', 'Frozen 3' y muchas más",
+"u": "https://www.espinof.com/listas/peliculas-esperadas-2027",
+"i": "7411a18eed",
+"r": "El año 2027 va a estar repleto de grandes estrenos cinematográficos con los que intentar convencer al público para ir a su sala más cercana. El repaso que vamos a hacer a continuación sobre las 43 películas más esperadas y los mejores estrenos de 2027 es una buena prueba de ello.",
+"a": "Mikel Zorrilla",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "xat",
+"d": "2027-01-01T13:00Z",
+"t": "Los niños que lloraron la muerte de su Tamagotchi ya tienen sueldo. Y la industria del juguete lo está aprovechando",
+"u": "https://www.xataka.com/magnet/ninos-que-lloraron-muerte-su-tamagotchi-tienen-sueldo-industria-juguete-esta-aprovechando",
+"i": "e523c66b23",
+"r": "Parece que la IA puede ser nuestro psicólogo, darnos la receta perfecta para Nochebuena o generar casi cualquier tipo de imagen que le pidamos. Puede facilitarnos muchas tareas, pero parece que hay algo que todavía no ha podido sustituir, la nostalgia de cuidar una mascota virtual conformada por un número muy pequeño…",
+"a": "Lara Ben-Ameur",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2027-01-01T12:43Z",
+"t": "Lo que no cuenta el epitafio: un vecino de Pontevedra instala en las tumbas códigos QR con la biografía de los fallecidos",
+"u": "https://www.eldiario.es/galicia/no-cuenta-epitafio-vecino-pontevedra-instala-tumbas-codigos-qr-biografia-fallecidos_1_13769350.html",
+"i": "eb4860ecba",
+"r": "Juan José Esperón los ha colocado ya en los nichos de sus padres y su abuelo mientras trabaja en un libro para el que ha recopilado 630 motes de vecinos de la parroquia de Cerponzóns, de apenas 700 habitantes Hemeroteca - En busca de 197 fusilados por el franquismo en el cementerio de Ferrol",
+"a": "elDiario.es Galicia",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PC"
+],
+"s": "3dj",
+"d": "2027-01-01T12:30Z",
+"t": "Los padres de Baldur's Gate 3 prefieren quedarse atrás antes que depender de Epic Games. La resistencia a Unreal Engine 5 tiene mucho que decir",
+"u": "https://www.3djuegos.com/juegos/baldurs-gate-3/noticias/padres-baldur-s-gate-3-prefieren-quedarse-atras-depender-epic-games-resistencia-a-unreal-engine-5-tiene-mucho-que-decir",
+"i": "1ba3d8a718",
+"r": "Si bien Unreal Engine lleva con nosotros casi 30 años, la dependencia de la industria de la quinta versión del motor gráfico de Epic Games es tremendamente preocupante. Esta, anunciada en 2020, ha dado vida a proyectos con un apartado visual de ensueño, pero su uso generalizado ha propiciado que todos los problemas…",
+"a": "Alberto Lloria",
+"im": 0.3
+},
+{
+"k": [
+"actualidad",
+"salud"
+],
+"g": [
+"España"
+],
+"s": "eld",
+"d": "2027-01-01T12:29Z",
+"t": "Aaron, primer bebé andaluz de 2027, nace en el Hospital de Poniente de Almería a las 00.01 horas",
+"u": "https://www.eldiario.es/andalucia/aaron-primer-bebe-andaluz-2027-nace-hospital-poniente-almeria-00-01-horas_1_13769116.html",
+"i": "f4d11fd4ac",
+"r": "El pequeño es el primogénito de Mostafa y Loubna, que ha pesado 3.580 gramos y ha medido 50 centímetros",
+"a": "elDiarioand",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"América"
+],
+"s": "eurn",
+"d": "2027-01-01T12:10Z",
+"t": "Una comisión aprueba el campo de golf de Trump en Washington",
+"u": "https://es.euronews.com/2027/01/01/una-comision-aprueba-el-campo-de-golf-de-trump-en-washington",
+"i": "da6fe011c4",
+"im": 1.5
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Inteligencia artificial",
+"Robots"
+],
+"s": "xat",
+"d": "2027-01-01T12:00Z",
+"t": "Una empresa ha diseñado un electrodoméstico con dos RTX 4090. La idea es aprovechar algo que solemos desperdiciar",
+"u": "https://www.xataka.com/robotica-e-ia/empresa-ha-disenado-electrodomestico-dos-rtx-4090-idea-aprovechar-algo-que-solemos-desperdiciar",
+"i": "0fe488c21c",
+"r": "En casa convivimos con dispositivos que generan calor como consecuencia de su funcionamiento y con otros cuya razón de ser es precisamente producirlo. Un ordenador pertenece al primer grupo, mientras que un calentador eléctrico de agua pertenece al segundo. Hasta ahora, lo habitual ha sido que ambos funcionen de…",
+"a": "Javier Marquez",
+"im": 0.35
+},
 {
 "k": [
 "actualidad"
@@ -42,7 +323,7 @@
 "t": "Guardiola pide una \"segunda transición\" en España y defiende blindar los servicios públicos",
 "u": "https://www.eldiario.es/extremadura/politica/guardiola-pide-segunda-transicion-espana-defiende-blindar-servicios-publicos_1_13769242.html",
 "i": "5ff8db561b",
-"r": "La presidenta de la Junta grabó el discurso de fin de año en un colegio de Malpartida de Cáceres y en la plaza de Valencia de Mombuey, donde reconoció retos pendientes en vivienda, conciliación y listas de espera sanitarias Guardiola lleva a la Asamblea la segunda universidad privada de Extremadura en 14 meses",
+"r": "La presidenta de la Junta grabó el discurso de fin de año en un colegio de Malpartida de Cáceres y en la plaza de Valencia del Mombuey, donde reconoció retos pendientes en vivienda, conciliación y listas de espera sanitarias Guardiola lleva a la Asamblea la segunda universidad privada de Extremadura en 14 meses",
 "a": "elDiarioex",
 "im": 0.1,
 "c": 1
@@ -147,7 +428,8 @@
 "t": "Berlín, París y Londres reciben 2027 con fuegos artificiales y fiestas callejeras",
 "u": "https://es.euronews.com/video/2027/01/01/berlin-paris-y-londres-reciben-2027-con-fuegos-artificiales-y-fiestas-callejeras",
 "i": "d1111efaf8",
-"im": 0.6
+"im": 0.6,
+"ev": "29cf24ac0c"
 },
 {
 "k": [
@@ -219,7 +501,7 @@
 ],
 "s": "eurn",
 "d": "2027-01-01T09:28Z",
-"t": "Rusia y Ucrania intercambian 700 prisioneros de guerra en tregua de Año Nuevo",
+"t": "Rusia y Ucrania intercambian 700 prisioneros de guerra en la tregua de Año Nuevo",
 "u": "https://es.euronews.com/video/2027/01/01/rusia-y-ucrania-intercambian-700-prisioneros-de-guerra-en-tregua-de-ano-nuevo",
 "i": "cf26f65850",
 "im": 1.05,
@@ -407,6 +689,23 @@
 "u": "https://es.euronews.com/2027/01/01/fideos-picantes-o-patatas-fritas-el-desayuno-contra-la-resaca-que-recomienda-un-nutricioni",
 "i": "1ab12eb0c5",
 "im": 0.6
+},
+{
+"k": [
+"economia"
+],
+"g": [
+"Bancos"
+],
+"s": "eld",
+"d": "2027-01-01T08:00Z",
+"t": "Cuándo se cobra el paro en enero de 2027: las fechas de abono en cada banco",
+"u": "https://www.eldiario.es/economia/tu-economia/cobra-paro-enero-2026-fechas-abono-banco_1_13761711.html",
+"i": "b23476e971",
+"r": "El primer mes del año este subsidio se cobrará, con carácter general, el lunes 11 de enero: el 10 cae domingo, día inhábil, lo que desplaza la jornada de cobro al día siguiente Estas van a ser las primeras subastas de letras que el Tesoro Público va a realizar en 2027",
+"a": "Elena Segura",
+"im": 1.0,
+"c": 1
 },
 {
 "k": [
@@ -2020,7 +2319,8 @@
 "t": "Supervivientes y familiares afrontan el primer aniversario del incendio de Crans-Montana que dejó 41 muertos",
 "u": "https://es.euronews.com/2026/12/31/supervivientes-y-familiares-afrontan-el-primer-aniversario-del-incendio-de-crans-montana-q",
 "i": "277716efff",
-"im": 1.05
+"im": 1.05,
+"ev": "2c83fc803b"
 },
 {
 "k": [
@@ -3576,7 +3876,8 @@
 "t": "El norte de California, azotado por una fuerte tormenta invernal",
 "u": "https://es.euronews.com/video/2026/12/30/fuerte-tormenta-invernal-provoca-inundaciones-en-el-norte-de-california",
 "i": "d9ba5cede1",
-"im": 0.6
+"im": 0.6,
+"ev": "a63228bc0d"
 },
 {
 "k": [
@@ -4424,8 +4725,7 @@
 "t": "Sánchez vuelve a Francia para rendir homenaje al presidente de la II República española, Manuel Azaña",
 "u": "https://es.euronews.com/2026/12/30/sanchez-vuelve-a-francia-para-rendir-homenaje-a-azana",
 "i": "6cf56d3dd6",
-"im": 0.6,
-"ev": "6cf56d3dd6"
+"im": 0.6
 },
 {
 "k": [
@@ -4679,6 +4979,7 @@
 "r": "Expertos que han analizado las fotografías difundidas por la Casa Blanca tras el ataque contra La Habana creen que sugieren que el programa cubano de armamento no tripulado es rudimentario, obsoleto y está construido de forma precaria Análisis - Por qué es poco creíble que los drones cubanos sean una amenaza para EEUU, como dice Trump",
 "a": "Julian Borger",
 "im": 0.55,
+"ev": "d5b73e827a",
 "c": 1
 },
 {
@@ -5211,8 +5512,7 @@
 "t": "Detenciones y amenazas en Cuba: varias ONG denuncian una escalada de la represión tras el ataque de EE.UU.",
 "u": "https://es.euronews.com/2026/12/30/cuba-intensifica-la-vigilancia-y-las-detenciones-de-opositores-tras-el-ataque-de-eeuu",
 "i": "3b1b4b9ec7",
-"im": 1.05,
-"ev": "3b1b4b9ec7"
+"im": 1.05
 },
 {
 "k": [
@@ -5662,7 +5962,6 @@
 "r": "Según ha adelantado el diario francés La Dépêche y ha confirmado este periódico, se trata de una \"visita privada\" dentro de un acto organizado por el Ministerio de Memoria Democrática al que Sánchez ha decidido incorporarse Los grupos minoritarios estallan contra el hachazo económico de PP y Vox: “La motosierra nunca es para ellos”",
 "a": "José Enrique Monrosi",
 "im": 0.55,
-"ev": "6cf56d3dd6",
 "c": 1
 },
 {
@@ -6971,7 +7270,7 @@
 "r": "El ataque estadounidense golpea a un régimen de partido único con cada vez menos recursos. Su debilidad no garantiza una transición democrática y las autoridades tienen un nuevo pretexto para acentuar la represión.",
 "a": "David Alvarado, Associate professor, Universidade de Vigo",
 "im": 0.6,
-"ev": "d8877c5961"
+"ev": "d5b73e827a"
 },
 {
 "k": [
@@ -7097,7 +7396,6 @@
 "r": "El presidente de EEUU, que mintió sobre la amenaza inminente de Irán y el supuesto cártel de los Soles en Venezuela, y que miente cada día sobre los peligros de la migración y los supuestos fraudes electorales, ha lanzado un ataque contra Cuba sin fundamentos Trump lanza contra Cuba un nuevo ataque ilegal en su huida hacia adelante",
 "a": "Andrés Gil",
 "im": 0.55,
-"ev": "d8877c5961",
 "c": 1
 },
 {
@@ -7306,7 +7604,7 @@
 "u": "https://es.euronews.com/2026/12/29/cuba-detiene-al-menos-a-7-opositores-tras-el-bombardeo-estadounidense",
 "i": "36a7ed95f0",
 "im": 0.6,
-"ev": "d8877c5961"
+"ev": "d5b73e827a"
 },
 {
 "k": [
@@ -9701,8 +9999,7 @@
 "t": "Los demócratas prometen frenar desde el Congreso la ofensiva militar de Trump contra Cuba",
 "u": "https://es.euronews.com/2026/12/29/los-democratas-prometen-frenar-la-ofensiva-de-trump-contra-cuba",
 "i": "643cce4640",
-"im": 1.05,
-"ev": "d8877c5961"
+"im": 1.05
 },
 {
 "k": [
@@ -10762,7 +11059,7 @@
 "u": "https://es.euronews.com/video/2026/12/28/protestas-en-roma-y-berlin-contra-los-bombardeos-de-eeuu-sobre-cuba",
 "i": "71d7309245",
 "im": 0.6,
-"ev": "d8877c5961"
+"ev": "d5b73e827a"
 },
 {
 "k": [
@@ -11392,7 +11689,7 @@
 "r": "El presidente de EEUU comparece públicamente tras el ataque militar contra Cuba lanzado en la madrugada de este lunes: \"Ya veremos qué pasa. Aún no hemos terminado. La primera fase la empezamos ahora, pero la primera fase no es el final\" Estados Unidos ataca Cuba",
 "a": "Andrés Gil",
 "im": 1.0,
-"ev": "d8877c5961",
+"ev": "d5b73e827a",
 "c": 1
 },
 {
@@ -11406,9 +11703,7 @@
 "d": "2026-12-28T14:55Z",
 "t": "Multitud en la Pequeña Habana de Miami celebra los ataques militares de EE.UU. a Cuba",
 "u": "https://es.euronews.com/video/2026/12/28/multitud-en-la-pequena-habana-de-miami-celebra-los-ataques-militares-de-eeuu-a-cuba",
-"i": "2c9716bbd0",
-"im": 0.15,
-"ev": "a695c92aed"
+"i": "2c9716bbd0"
 },
 {
 "k": [
@@ -11423,8 +11718,7 @@
 "u": "https://www.3djuegos.com/manga-anime/noticias/one-piece-se-prepara-para-celebrar-su-30-aniversario-su-apuesta-videojuegos-va-direccion-muy-diferente-al-anime",
 "i": "09b41b61eb",
 "r": "2027 va a ser un gran año para One Piece. Tenemos por delante el remake con The One Piece de la mano de Wit Studio (Ataque a los Titanes), la tercera temporada del live-action, una nueva película y la celebración del 30 aniversario del manga. Sin embargo, no podemos olvidar los videojuegos que tiene Bandai Namco entre…",
-"a": "Raquel Cervantes",
-"im": -0.6
+"a": "Raquel Cervantes"
 },
 {
 "k": [
@@ -11437,8 +11731,7 @@
 "d": "2026-12-28T14:46Z",
 "t": "Wall Street cae y el dólar sube tras los ataques de EE.UU. al programa de drones y misiles de Cuba",
 "u": "https://es.euronews.com/2026/12/28/wall-street-cae-y-el-dolar-sube-tras-ataques-de-eeuu-al-programa-de-drones-y-misiles-de-cu",
-"i": "8c001dd468",
-"im": 1.05
+"i": "8c001dd468"
 },
 {
 "k": [
@@ -11453,8 +11746,7 @@
 "u": "https://www.espinof.com/directores-y-guionistas/directores-vengadores-doomsday-explican-significado-su-escena-poscreditos-cosas-van-a-ponerse-locas",
 "i": "30c1dd1542",
 "r": "En el universo cinematográfico de Marvel, incluso una película como 'Vengadores: Doomsday', que bien podría ser catalogada como un teaser de 150 minutos para una producción venidera —en este caso 'Vengadores: Secret Wars'—, necesita tener su escena poscréditos de rigor, y hay que reconocer que la que ha acompañado a…",
-"a": "Víctor López G.",
-"im": 0.3
+"a": "Víctor López G."
 },
 {
 "k": [
@@ -11469,8 +11761,7 @@
 "u": "https://www.xataka.com/movilidad/kike-ferrer-mecanico-dentro-20-anos-vamos-a-trabajar-taller-bata-blanca-sera-como-ir-a-tienda-apple",
 "i": "9ec593d95d",
 "r": "Es una realidad que avanzamos hacia un futuro dominado por los coches eléctricos. Aunque España todavía va algo rezagada en esta transición, países como Noruega presentan un panorama muy distinto. En julio, el 97,6% de los turismos nuevos matriculados en el país fueron eléctricos, hasta el punto de que los motores de…",
-"a": "Marcos Yasif",
-"im": 0.0
+"a": "Marcos Yasif"
 },
 {
 "k": [
@@ -11482,8 +11773,7 @@
 "t": "“Nuestro chat se muda, pulsa el botón de abajo”: el mensaje que busca robarte la cuenta de Telegram si compartes tu código de acceso",
 "u": "https://maldita.es/desinfo/20261228/mensajes-de-telegram-con-enlaces-de-mudanza-de-grupo-hackearon-la-cuenta-de-los-usuarios/",
 "i": "9ec04c90a1",
-"r": "Los ciberdelincuentes están difundiendo mensajes en grupos de Telegram que anuncian un supuesto cambio de grupo o una migración del chat para conseguir que los usuarios pulsen un enlace. Al hacerlo, pueden llegar a un bot o una web que les solicita el código de acceso que la aplicación envía al teléfono móvil de la…",
-"im": 0.25
+"r": "Los ciberdelincuentes están difundiendo mensajes en grupos de Telegram que anuncian un supuesto cambio de grupo o una migración del chat para conseguir que los usuarios pulsen un enlace. Al hacerlo, pueden llegar a un bot o una web que les solicita el código de acceso que la aplicación envía al teléfono móvil de la…"
 },
 {
 "k": [
@@ -11498,8 +11788,7 @@
 "u": "https://www.espinof.com/actores-y-actrices/carlos-gonzalez-bola-negra-no-me-considero-feo-quiero-ir-victima-realidad-que-marcas-nivel-no-han-querido-trabajar-conmigo",
 "i": "d99451becd",
 "r": "El éxito de 'La bola negra' ha convertido a sus protagonistas en algunos de los rostros más solicitados del momento. El fenómeno cinematográfico de Los Javis ha despertado el interés de grandes firmas de moda, que no han tardado en acercarse a sus actores para convertirlos en embajadores de sus campañas.",
-"a": "Belén Prieto",
-"im": -0.05
+"a": "Belén Prieto"
 },
 {
 "k": [
@@ -11513,8 +11802,7 @@
 "t": "No, el ministro Félix Bolaños no ha viajado en avión privado a Tánger: lo ha hecho en un vuelo de Iberia",
 "u": "https://maldita.es/desinfo/20261228/el-ministro-felix-bolanos-se-ha-ido-en-avion-privado-de-vacaciones-a-tanger/",
 "i": "9d37d4eb28",
-"r": "En la página web de Iberia se puede comprobar que el vuelo con número IB1361, Madrid-Tánger, del 26 de diciembre con salida a las 11:25, efectivamente existió:",
-"im": 0.6
+"r": "En la página web de Iberia se puede comprobar que el vuelo con número IB1361, Madrid-Tánger, del 26 de diciembre con salida a las 11:25, efectivamente existió:"
 },
 {
 "k": [
@@ -11530,8 +11818,7 @@
 "u": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/hay-38-000-personas-cabreadas-gta-6-exigen-a-rockstar-cambiar-mision-pedir-disculpas-trivializar-violencia",
 "i": "841edd01d8",
 "r": "Si hay algo que ha acompañado a la saga Grand Theft Auto desde sus primeros pasos en la industria es la polémica. De hecho, es bien sabido que, desde sus inicios, el estudio buscaba que la polémica le diese publicidad gratuita al juego, pues cuanto más controvertidos eran los temas tratados, más aparecía en los medios…",
-"a": "Alberto Lloria",
-"im": 0.75
+"a": "Alberto Lloria"
 },
 {
 "k": [
@@ -11544,8 +11831,7 @@
 "u": "https://www.xataka.com/magnet/plan-japon-extranjeros-que-se-mudan-alli-conozcan-pais-que-estudien-idioma-600-horas",
 "i": "fb826602df",
 "r": "Japón lleva años sumido en un invierno demográfico que está drenando su población, envejeciendo la sociedad y lastrando la natalidad, un cóctel explosivo que le obliga a mirar a la inmigración en busca de mano de obra. Sin embargo, el país no está dispuesto a abrir sus puertas a cualquier precio. Aunque el Gobierno ya…",
-"a": "Carlos Prego",
-"im": 0.35
+"a": "Carlos Prego"
 },
 {
 "k": [
@@ -11560,8 +11846,7 @@
 "u": "https://spectrum.ieee.org/top-semiconductor-news-2026",
 "en": 1,
 "i": "7211279114",
-"a": "Samuel K. Moore",
-"im": -0.7
+"a": "Samuel K. Moore"
 },
 {
 "k": [
@@ -11572,9 +11857,7 @@
 "d": "2026-12-28T14:00Z",
 "t": "Yusif Eyvazov encarna a Calaf en la desafiante 'Turandot' de París",
 "u": "https://es.euronews.com/2026/12/28/yusif-eyvazov-encarna-a-calaf-en-la-desafiante-turandot-de-paris",
-"i": "5d6b0d4af3",
-"im": 0.6,
-"ev": "5d6b0d4af3"
+"i": "5d6b0d4af3"
 },
 {
 "k": [
@@ -11585,8 +11868,7 @@
 "d": "2026-12-28T14:00Z",
 "t": "El Centro de Civilización Islámica de Uzbekistán lleva su legado a público mundial",
 "u": "https://es.euronews.com/2026/12/28/el-centro-de-civilizacion-islamica-de-uzbekistan-lleva-su-legado-a-publico-mundial",
-"i": "62c70e4622",
-"im": 0.6
+"i": "62c70e4622"
 },
 {
 "k": [
@@ -11612,9 +11894,7 @@
 "d": "2026-12-28T14:00Z",
 "t": "Yusif Eyvazov encarna a Calaf en la exigente 'Turandot' de Robert Wilson en París",
 "u": "https://es.euronews.com/2026/12/28/yusif-eyvazov-encarna-a-calaf-en-la-exigente-turandot-de-robert-wilson-en-paris",
-"i": "19616afbe5",
-"im": 0.6,
-"ev": "5d6b0d4af3"
+"i": "19616afbe5"
 },
 {
 "k": [
@@ -11631,8 +11911,6 @@
 "i": "68b3e19dd5",
 "r": "La Administración de Donald Trump ha incrementado la presión sobre Cuba desde principios de 2026: en primer lugar, con un bloqueo energético que ha estrangulado la economía; en segundo lugar, no ha cesado las amenazas, las sanciones y otras acciones hostiles contra los dirigentes cubanos Trump quiere quedarse con Cuba y no va a parar hasta acabar con el último símbolo comunista de América Latina",
 "a": "elDiario.es",
-"im": 1.0,
-"ev": "3b1b4b9ec7",
 "c": 1
 },
 {
@@ -11649,8 +11927,7 @@
 "u": "https://www.espinof.com/anime/aquella-vez-que-clint-eastwood-se-colo-dragon-ball-z-como-akira-toriyama-convirtio-al-legendario-director-personaje-sus-mangas",
 "i": "ad93755afb",
 "r": "Además de un gran mangaka, Akira Toriyama era un fan acérrimo del mundo del cine, y además colaba en cuanto podía más de una referencia en sus mangas a sus personajes favoritos. Superman se dejó caer alguna que otra vez por 'Dr. Slump', y Goku está un tanto inspirado en las películas de Jackie Chan... Pero lo que no…",
-"a": "Mariló Delgado",
-"im": 0.3
+"a": "Mariló Delgado"
 },
 {
 "k": [
@@ -11666,8 +11943,7 @@
 "u": "https://www.xataka.com/empresas-y-economia/nueva-ley-chips-eeuu-para-frenar-fuga-a-china-marca-antes-despues-sale-adelante-firma-trump",
 "i": "35da53faf3",
 "r": "Estados Unidos lleva años intentando taponar todas las rendijas por las que su tecnología llega a China. El pulso arrancó con los vetos a las GPU más potentes de Nvidia y escaló con el bloqueo al deseado chip H20, antes de que este otoño Washington tratara de cerrar el alquiler de cómputo en la nube y Jensen Huang…",
-"a": "Pepu Ricca",
-"im": 0.8
+"a": "Pepu Ricca"
 },
 {
 "k": [
@@ -11682,8 +11958,7 @@
 "u": "https://www.xataka.com/energia/europa-quiere-construir-aerogeneradores-gigantes-torres-madera-proximo-medira-175-metros-tendra-7-mw",
 "i": "6533c3eed5",
 "r": "En lo que a energía eólica se refiere, más casi siempre ha significado mejor. Más altura y más lejos suele ser sinónimo de acceder a vientos más fuertes y constantes y, por tanto, a una mayor producción eléctrica. Sin embargo, las dimensiones de los aerogeneradores, cada vez más vastas, y los enclaves inhóspitos donde…",
-"a": "Alexandra Ramírez",
-"im": 0.35
+"a": "Alexandra Ramírez"
 },
 {
 "k": [
@@ -11696,8 +11971,7 @@
 "u": "https://www.3djuegos.com/juegos/alba-a-wildlife-adventure/noticias/veranos-desarrollador-valenciano-acabaron-convertidos-uno-videojuegos-cozy-bonitos",
 "i": "05d00796b1",
 "r": "En verano de 2018, dos trabajadores de Ustwo Games, el estudio responsable de Monument Valley, comenzaron a recordar sus respectivas infancias en España mientras estaban en Londres. David Fernández Huerta, de Valencia, y Kirsty Keatch, que pese a ser escocesa, había pasado parte de la suya en Ibiza. De aquellas…",
-"a": "Raquel Cervantes",
-"im": 0.3
+"a": "Raquel Cervantes"
 },
 {
 "k": [
@@ -11726,7 +12000,6 @@
 "i": "9b58b009dc",
 "r": "La Sala de lo Penal rechaza una petición del exmagistrado de reabrir su caso a raíz de la resolución del Comité de Derechos Humanos de 2021 que declaró vulnerados sus derechos tras ser condenado por prevaricación: \"No es una prueba nueva\" Los tribunales españoles cierran la puerta a las reclamaciones de Baltasar Garzón contra su condena",
 "a": "Alberto Pozas",
-"im": 0.55,
 "c": 1
 },
 {
@@ -11742,9 +12015,7 @@
 "u": "https://www.espinof.com/actores-y-actrices/emma-watson-se-distancia-harry-potter-su-carrera-como-actriz-hbo-estrena-nueva-serie-nino-mago-ella-se-esta-sacando-master-oxford",
 "i": "df80c233be",
 "r": "Mientras los fans de 'Harry Potter' están muy pendientes de la nueva serie de HBO, una de sus antiguas protagonistas ha pasado página para bien. Emma Watson, la Hermione Granger de la saga cinematográfica original, lleva ya un tiempo distanciada del mundo del cine, y ha decidido centrarse en su otra gran pasión: la…",
-"a": "Mariló Delgado",
-"im": 0.3,
-"ev": "4214eb8314"
+"a": "Mariló Delgado"
 },
 {
 "k": [
@@ -11755,8 +12026,7 @@
 "d": "2026-12-28T13:08Z",
 "t": "Los combustibles suben dos veces esta semana en Portugal",
 "u": "https://es.euronews.com/2026/12/28/los-combustibles-suben-dos-veces-esta-semana-en-portugal",
-"i": "efd7715aef",
-"im": 0.6
+"i": "efd7715aef"
 },
 {
 "k": [
@@ -11769,8 +12039,7 @@
 "u": "https://www.xataka.com/aplicaciones/cada-vez-que-grabas-video-puedes-estar-dejando-pista-invisible-cuando-hiciste-esta-aplicacion-promete-averiguarlo",
 "i": "7b44056875",
 "r": "Por la naturaleza de la corriente eléctrica que pasa por nuestros cables, su frecuencia fluctúa de forma continua. Las fluctuaciones no son constantes, sino que varían dependiendo de la red eléctrica, del día y del momento. Lo que no es tan conocido es que esto puede dejar huella en lo que grabamos en interiores: si…",
-"a": "Iván Linares",
-"im": 0.35
+"a": "Iván Linares"
 },
 {
 "k": [
@@ -11784,7 +12053,6 @@
 "i": "02d5d7dd72",
 "r": "La sentencia considera abusivas las cláusulas de los contratos de ambas operadoras que establecían, como norma general, que las facturas se enviarían en formato electrónico si los clientes no decían lo contrario: el papel es el \"método prevalente\" El Supremo establece que los aires acondicionados deben instalarse con permiso de la comunidad de vecinos",
 "a": "Alberto Pozas",
-"im": 0.55,
 "c": 1
 },
 {
@@ -11800,8 +12068,7 @@
 "u": "https://www.espinof.com/estrenos/vengadores-doomsday-hace-historia-1500-millones-pocos-dias-15-peliculas-taquilleras-todos-tiempos",
 "i": "f6e88371bb",
 "r": "El extraordinario éxito en taquilla de 'Vengadores: Doomsday' sigue rompiendo récords. De hecho, la película dirigida por los Hermanos Russo apenas ha necesitado 12 días para superar los 1.500 millones de recaudación mundial, convirtiéndose ya en una de las 15 películas más taquilleras de la historia del cine.",
-"a": "Mikel Zorrilla",
-"im": -0.05
+"a": "Mikel Zorrilla"
 },
 {
 "k": [
@@ -11815,9 +12082,7 @@
 "d": "2026-12-28T12:40Z",
 "t": "¿Por qué ha atacado EE.UU. a Cuba? Las claves de la ofensiva de Trump",
 "u": "https://es.euronews.com/2026/12/28/por-que-ha-atacado-eeuu-a-cuba-las-claves-de-la-ofensiva-de-trump",
-"i": "2f2a5336a2",
-"im": 0.6,
-"ev": "d8877c5961"
+"i": "2f2a5336a2"
 },
 {
 "k": [
@@ -11828,8 +12093,7 @@
 "d": "2026-12-28T12:34Z",
 "t": "Barcelona dispara un 173% la tasa turística: aprueba subir la tasa a pasajeros de cruceros hasta 30€ en 2030",
 "u": "https://es.euronews.com/2026/12/28/barcelona-aprueba-subir-la-tasa-a-pasajeros-de-crucero-hasta-30-en-2030",
-"i": "374541d49f",
-"im": 1.05
+"i": "374541d49f"
 },
 {
 "k": [
@@ -11842,8 +12106,7 @@
 "u": "https://www.3djuegos.com/juegos/dark-petition/noticias/este-rpg-se-juega-como-expedition-33-su-fantasia-oscura-grite-soulslike-todos-lados-problema-siempre",
 "i": "41a7045490",
 "r": "Si algo hemos aprendido tras más de quince años disfrutando de los proyectos de FromSoftware es que allí donde hay un reino en decadencia, caballeros malditos y criaturas de pesadilla, seguramente estemos ante un soulslike. Sin embargo, hay un pequeño estudio independiente que ha decidido romper con esta tradición e…",
-"a": "Alberto Lloria",
-"im": 0.3
+"a": "Alberto Lloria"
 },
 {
 "k": [
@@ -11858,8 +12121,7 @@
 "u": "https://www.xataka.com/moviles/huawei-pone-cifra-plazo-a-harmonyos-fuera-china-30-millones-usuarios-cinco-anos",
 "i": "965762adfe",
 "r": "Huawei se ha acostumbrado a crecer a contracorriente en su país natal, pero su cúpula ha dejado claro hacia dónde apuntan. En una entrevista, el CEO de la división de consumo de la compañía, He Gang, volvió a situar los 200 millones de smartphones al año como su gran objetivo tras el desplome posterior a las sanciones…",
-"a": "Pepu Ricca",
-"im": 0.35
+"a": "Pepu Ricca"
 },
 {
 "k": [
@@ -11873,7 +12135,6 @@
 "i": "cce5114b5f",
 "r": "El Pleno confirma la paralización de las disposiciones que suprimían la norma de 2019 y del papel judicial de la Junta, pero levanta otros puntos recurridos El Constitucional abre la vía contra la Ley de Concordia de Extremadura por rebajar la protección de las víctimas",
 "a": "Santiago Manchado",
-"im": 0.55,
 "c": 1
 },
 {
@@ -11889,8 +12150,7 @@
 "u": "https://www.xataka.com/movilidad/ataque-a-dgt-ha-dejado-ayudas-plan-auto-aire-concesionarios-no-esperan-matriculaciones-7-enero",
 "i": "69aebfafb3",
 "r": "El pasado mes de noviembre, en España se matricularon más de 120.000 coches. Cuántos se matricularán este mes de diciembre es toda una incógnita. Con la DGT paralizada, miles de compradores han visto frenada la posibilidad de registrar su coche antes de que termine el año, incluso con la compra hecha y el coche en el…",
-"a": "Alberto de la Torre",
-"im": 0.35
+"a": "Alberto de la Torre"
 },
 {
 "k": [
@@ -11905,8 +12165,7 @@
 "u": "https://www.espinof.com/actores-y-actrices/morgan-eastwood-hija-pequena-clint-siempre-me-decian-que-era-padre-mayor-para-mi-tenia-tanta-vida-dentro-como-demas",
 "i": "871be95477",
 "r": "El 22 de diciembre falleció Clint Eastwood, dejando tras de sí una de las filmografías más prodigiosas de todos los tiempos, tanto como actor como director. También deja ocho hijos, algunos de los cuales han seguido sus pasos en el cine, como Scott y Alison Eastwood. No es el caso de su hija menor, Morgan Eastwood, de…",
-"a": "Marcos Yasif",
-"im": 0.3
+"a": "Marcos Yasif"
 },
 {
 "k": [
@@ -11922,8 +12181,7 @@
 "u": "https://www.xataka.com/medicina-y-salud/llevamos-toda-vida-matando-bacterias-para-evitar-caries-nueva-pasta-dientes-espanola-propone-cepillarte-ellas",
 "i": "219f1ffd37",
 "r": "Durante más de un siglo, la estrategia de la higiene bucodental ha sido simplemente cepillar, enjuagar y eliminar la mayor cantidad posible de bacterias que puedan generar una caries. Sin embargo, el microbioma oral es bastante complejo y es por ello que un científico valenciano ha apostado por combatir las caries…",
-"a": "José A. Lizana",
-"im": 0.35
+"a": "José A. Lizana"
 },
 {
 "k": [
@@ -15244,20 +15502,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-26T14:09Z",
-"t": "Tres ancianos de 81, 86 y 91 años, heridos tras ser apuñalados por un varón de 38 en un parque de Bilbao",
-"u": "https://www.eldiario.es/euskadi/tres-ancianos-81-86-91-anos-heridos-apunalados-varon-38-parque-bilbao_1_13760065.html",
-"i": "5f83d06444",
-"r": "El sospechoso había huido del lugar tras el ataque, pero ha sido poco después arrestado por una patrulla de la Ertzaintza Musikene asegura estar en la “fase final” de la investigación interna por las denuncias de vejaciones en el aula de arpa",
-"a": "elDiario.es Euskadi",
-"c": 1
-},
-{
-"k": [
 "espacio",
 "tecnologia"
 ],
@@ -15354,20 +15598,6 @@
 "t": "Pánico en el lago de St. Moritz: el hielo cedió bajo los pies de un grupo de turistas",
 "u": "https://es.euronews.com/2026/12/26/panico-en-el-lago-de-st-moritz-el-hielo-cedio-bajo-los-pies-de-un-grupo-de-turistas",
 "i": "53b96a65ff"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-26T12:25Z",
-"t": "El TSJ obliga a Catalá a readmitir a dos funcionarios cesados ilegalmente del área de Fallas 'fichados' por Compromís en 2017",
-"u": "https://www.eldiario.es/comunitat-valenciana/valencia/tsj-obliga-catala-readmitir-funcionarios-cesados-ilegalmente-area-fallas-fichados-compromis_1_13759861.html",
-"i": "f8da20b0a3",
-"r": "El TSJCV avala los fallos del Tribunal de instancia de València al considerar ilegales los ceses de Josep Lluís Marín y de Gil Manuel Hernández y obligar al Ayuntamiento a \"asignarles un puesto de trabajo conforme a los sistemas de carrera y provisión vigentes\" Una sentencia obliga a Catalá a readmitir a un funcionario despedido ilegalmente que 'fichó' Compromís en 2017",
-"a": "Carlos Navarro Castelló",
-"c": 1
 },
 {
 "k": [
@@ -17547,42 +17777,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-24T14:59Z",
-"t": "La superluna más cercana desde 2018 se eleva sobre el Cristo Redentor de Río de Janeiro",
-"u": "https://es.euronews.com/video/2026/12/24/la-superluna-mas-cercana-desde-2018-se-eleva-sobre-el-cristo-redentor-en-rio",
-"i": "b84f79d7c5"
-},
-{
-"k": [
-"actualidad",
-"economia"
-],
-"g": [
-"Vivienda"
-],
-"s": "eurn",
-"d": "2026-12-24T14:52Z",
-"t": "Río de Janeiro activa la alerta máxima por calor, mientras 41.000 viviendas quedan sin luz",
-"u": "https://es.euronews.com/2026/12/24/rio-de-janeiro-activa-el-maximo-alerta-por-calor-y-41000-viviendas-quedan-sin-luz",
-"i": "6666553b7d"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-24T14:47Z",
-"t": "António Guterres se despide de la ONU tras diez años marcados por las guerras, los vetos y la crisis climática",
-"u": "https://es.euronews.com/2026/12/24/antonio-guterres-despide-onu-tras-diez-anos-marcados-por-las-guerras-los-vetos-y",
-"i": "b2f813b6d7"
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -17610,17 +17804,6 @@
 "i": "869cba92e0",
 "r": "Leonardo DiCaprio lleva años utilizando su popularidad para llamar la atención sobre la emergencia climática y la necesidad de proteger el medioambiente. El actor, ganador del Óscar por 'El renacido', ha participado en documentales como 'Before the Flood', con el que busca concienciar sobre las consecuencias del…",
 "a": "Belén Prieto"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-24T14:22Z",
-"t": "Los rusos recurren al humor negro y a una web satírica de \"fusilamiento masivo\" para esquivar la censura",
-"u": "https://es.euronews.com/2026/12/24/rusos-recurren-humor-negro-una-web-satirica-fusilamiento-masivo-para-esquivar-censura",
-"i": "fff7f65363"
 },
 {
 "k": [
@@ -17668,19 +17851,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [
-"España"
-],
-"s": "eurn",
-"d": "2026-12-24T14:00Z",
-"t": "Pedro Sánchez se despide de las tropas en el exterior y prepara la retirada española de Líbano en 2027",
-"u": "https://es.euronews.com/2026/12/24/pedro-sanchez-despide-tropas-exterior-prepara-retirada-espanola-libano-2027",
-"i": "e152b2f726"
-},
-{
-"k": [
 "verificacion"
 ],
 "g": [],
@@ -17690,19 +17860,6 @@
 "u": "https://maldita.es/desinfo/20261224/el-gobierno-en-funciones-obligara-a-los-autonomos-a-pagar-una-cuota-minima-de-474-euros-desde-el-1-de-enero/",
 "i": "f5359cf300",
 "r": "Hay que recordar que este cálculo realizado por Maldita.es es un cálculo provisional realizado con las cantidades recogidas en el borrador de la orden de cotizaciones para 2027, a la espera de que se publique definitivamente por parte del Gobierno:"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Europa"
-],
-"s": "eurn",
-"d": "2026-12-24T13:23Z",
-"t": "Ucrania y sus aliados piden a Rusia ampliar la tregua de Navidad en enero",
-"u": "https://es.euronews.com/2026/12/24/ucrania-y-sus-aliados-piden-a-rusia-ampliar-la-tregua-de-navidad-en-enero",
-"i": "048ccf6557"
 },
 {
 "k": [
@@ -17733,17 +17890,6 @@
 "i": "d9ab1dd703",
 "r": "Es la fase cálida del fenómeno natural El Niño-Oscilación del Sur, que tiene tres fases: El Niño (cálida), La Niña (fría) y una fase neutra.",
 "kn": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-24T13:11Z",
-"t": "20 minutos al límite en Nazaré: la lucha por sobrevivir del surfista alemán Steudtner se hace viral",
-"u": "https://es.euronews.com/2026/12/24/20-minutos-al-limite-en-nazare-la-lucha-por-sobrevivir-del-surfista-aleman-steudtner-se-ha",
-"i": "cbe4d80f8a"
 },
 {
 "k": [
@@ -17801,17 +17947,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-24T12:32Z",
-"t": "Papá Noel parte de su aldea ártica en Finlandia para repartir regalos de Navidad",
-"u": "https://es.euronews.com/2026/12/24/papa-noel-parte-de-su-aldea-artica-en-finlandia-para-repartir-regalos-de-navidad",
-"i": "189f385a43"
-},
-{
-"k": [
 "verificacion"
 ],
 "g": [],
@@ -17865,20 +18000,6 @@
 "i": "fdff343d64",
 "r": "Jensen Huang lleva más de tres décadas al frente de Nvidia. Durante todo ese tiempo, el directivo ha evitado hablar de quién ocuparía su puesto si algún día debía soltar el timón de la compañía que fundó. Su argumento: asignar a un sucesor le parecía contraproducente.",
 "a": "Rubén Andrés"
-},
-{
-"k": [
-"actualidad",
-"tecnologia"
-],
-"g": [
-"Inteligencia artificial"
-],
-"s": "eurn",
-"d": "2026-12-24T11:57Z",
-"t": "Altman reclama una agencia federal para controlar los riesgos de la IA y supervisar su desarrollo",
-"u": "https://es.euronews.com/2026/12/24/altman-pide-a-washington-un-regulador-de-ia-mientras-la-ue-ya-actua",
-"i": "301babb0cb"
 },
 {
 "k": [
