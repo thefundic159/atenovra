@@ -1,6 +1,172 @@
 {
-"fecha": "2027-01-01T06:42Z",
+"fecha": "2027-01-01T09:00Z",
 "noticias": [
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PC"
+],
+"s": "3dj",
+"d": "2027-01-01T08:46Z",
+"t": "El primer juego con Unreal Engine 6 se ha adelantado un año a la propia Epic Games. Lo de este shooter realista no es magia, es un truco inesperado",
+"u": "https://www.3djuegos.com/pc/noticias/primer-juego-unreal-engine-6-se-ha-adelantado-ano-a-propia-epic-games-este-shooter-realista-no-magia-truco-inesperado",
+"i": "8c57a92e16",
+"r": "Aunque solo han pasado seis meses desde que Epic Games presentó oficialmente Unreal Engine 6 y todavía queda un año para que su versión de acceso anticipado llegue al mercado, ya tenemos al que parece ser el primer juego que ha dejado de lado Unreal Engine 5 y ha dado el salto a la nueva generación del motor…",
+"a": "Alberto Lloria",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "eld",
+"d": "2027-01-01T08:40Z",
+"t": "La Aemet anuncia un arranque de 2027 con heladas en Madrid, temperaturas bajo cero y un fin de semana con posibles lluvias",
+"u": "https://www.eldiario.es/madrid/somos/aemet-anuncia-arranque-2027-heladas-madrid-temperaturas-cero-semana-posibles-lluvias-pm_1_13768413.html",
+"i": "7e0202c21a",
+"r": "La Comunidad de Madrid recibirá enero con heladas generalizadas y un aumento progresivo de la nubosidad antes de un fin de semana con cambios térmicos y posibilidad de precipitaciones débiles",
+"a": "Gadea Plaza",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"sociedad",
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2027-01-01T08:39Z",
+"t": "El tiempo en Año Nuevo: bajan las temperaturas y persisten las lluvias y el viento fuerte en el norte este 1 de enero",
+"u": "https://www.eldiario.es/sociedad/el-tiempo/tiempo-ano-nuevo-bajan-temperaturas-persisten-lluvias-viento-fuerte-norte-1-enero-pm_1_13768036.html",
+"i": "07891b718b",
+"r": "La Aemet prevé que las precipitaciones se extiendan a amplias zonas del país durante el primer fin de semana de enero Ya no basta con tener propósitos de Año Nuevo, ahora también hay que medirlos: pasamos “del disfrute al rendimiento”",
+"a": "Gadea Plaza",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-01T08:32Z",
+"t": "Más de 2.400 bañistas se lanzan al helado mar del Norte en Año Nuevo en Søndervig, Dinamarca",
+"u": "https://es.euronews.com/video/2027/01/01/mas-de-2400-banistas-se-lanzan-al-helado-mar-del-norte-en-ano-nuevo-en-sondervig-dinamarca",
+"i": "e6fd59cc1f",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-01T08:08Z",
+"t": "Efecto enero: El oro y el cobre podrían impulsar a los mercados en 2027",
+"u": "https://es.euronews.com/2027/01/01/efecto-enero-el-oro-y-el-cobre-podrian-impulsar-a-los-mercados-en-2027",
+"i": "27dfaf2a7b",
+"im": 0.6
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2027-01-01T08:00Z",
+"t": "Porcentaje de cacao, azúcares, grasas…: ¿En qué debemos fijarnos si buscamos la tableta de chocolate menos insana?",
+"u": "https://maldita.es/malditaciencia/20270101/cacao-az%C3%BAcar-grasa-tableta-chocolate-saludable/",
+"i": "2f291caf23",
+"r": "Que el chocolate es un producto del que echar mano solo en ocasiones puntuales, entre otras cosas por la gran cantidad de azúcar que suele contener, es algo que hemos repetido en Maldita.es a diestro y siniestro. Eso sí, no todos los tipos de chocolate y derivados son iguales. Hay puntos clave en su receta que pueden…",
+"kn": 1
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2027-01-01T08:00Z",
+"t": "Por qué no hace falta hacer ejercicio durante al menos 45 minutos para empezar a perder grasa",
+"u": "https://maldita.es/malditaciencia/20270101/por-que-no-hace-falta-hacer-ejercicio-durante-45-minutos-empezar-perder-grasa/",
+"i": "9d763314c3",
+"r": "En los últimos meses nos habéis consultado múltiples dudas relacionadas con el deporte: desde si el ejercicio de alta intensidad es perjudicial para las personas con problemas cardíacos a si es recomendable utilizar mascarilla para evitar posibles contagios en deportes aeróbicos grupales como el remo. En esta ocasión…",
+"kn": 1
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2027-01-01T08:00Z",
+"t": "Especial Dietas (y gimnasios) de Maldita Ciencia",
+"u": "https://maldita.es/malditaciencia/20270101/especial-dietas-y-gimnasios-de-maldita-ciencia/",
+"i": "0054d254f4",
+"r": "En Maldita Ciencia sabemos que ponerse en forma es una de las preocupaciones más habituales relacionadas con la salud: perder peso, comer sano, hacer ejercicio, conseguir buenos hábitos... Y también que enero o septiembre, tras las vacaciones, las comilonas y ese último trocito de roscón que intenta poner punto y…",
+"kn": 1
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2027-01-01T08:00Z",
+"t": "Cómo aliviar la resaca de Nochevieja: lo que la ciencia sabe (y lo que no) sobre la resaca y cómo \"curarla\": spoiler lo mejor, no beber",
+"u": "https://maldita.es/malditaciencia/20270101/como-aliviar-la-resaca-de-nochevieja-lo-que-la-ciencia-sabe-y-lo-que-no-sobre-la-resaca-y-como-curarla-spoiler-lo-mejor-no-beber/",
+"i": "9391d8c02f",
+"r": "La resaca, tan familiar y a la vez tan desconocida. A día de hoy es prácticamente imposible recopilar todas las teorías sobre la causa, prevención y posible solución de ese mal cuerpo que te da la lata durante la mañana (y a veces la tarde) siguiente a una noche de excesos. Y sin embargo, hay muy pocas cosas que…",
+"kn": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-01T08:00Z",
+"t": "El inesperado desayuno antirresaca que proponen los nutricionistas para Año Nuevo",
+"u": "https://es.euronews.com/2027/01/01/fideos-picantes-o-patatas-fritas-el-desayuno-contra-la-resaca-que-recomienda-un-nutricioni",
+"i": "1ab12eb0c5",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-01T07:32Z",
+"t": "Los bosques ribereños de Uzbekistán rescatan al ciervo de Bujará de la extinción",
+"u": "https://es.euronews.com/2027/01/01/los-bosques-riberenos-de-uzbekistan-rescatan-al-ciervo-de-bujara-de-la-extincion",
+"i": "194bd3ebbf",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2027-01-01T07:00Z",
+"t": "Se ha convertido en el fenómeno del cine español del año. Ahora, por fin, ‘La bola negra’ se estrena en streaming",
+"u": "https://www.espinof.com/cine-espanol/se-ha-convertido-fenomeno-cine-espanol-ano-ahora-fin-bola-negra-se-estrena-streaming",
+"i": "5ae100b084",
+"r": "Hay años más completos, pero no se puede decir que el 2026 haya sido especialmente malo para el cine español. Ni en lo comercial, ni desde luego en lo creativo. Y, aun así, por todos los frentes ha dominado tanto la conversación una misma película como si fuera una enorme nube capaz de tapar todo el horizontes: ‘La…",
+"a": "Pedro Gallego",
+"im": 0.3,
+"ev": "5ae100b084"
+},
 {
 "k": [
 "videojuegos"
@@ -392,6 +558,21 @@
 "a": "Jennifer M. Dooren",
 "im": 0.45,
 "c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "ce",
+"d": "2026-12-31T23:00Z",
+"t": "Comienzan a aplicarse los acuerdos comerciales y de inversión entre la UE e Indonesia",
+"u": "https://ec.europa.eu/commission/presscorner/detail/es/ip_26_2912",
+"i": "978b625ce6",
+"r": "Hoy, 1 de enero de 2027, comenzarán a aplicarse provisionalmente el Acuerdo de Asociación Económica Global (AAE) UE-Indonesia y el Acuerdo de Protección de las Inversiones (API).",
+"im": 1.0
 },
 {
 "k": [
@@ -1959,6 +2140,7 @@
 "r": "El año cinematográfico deja 85,5 millones de entradas vendidas y 613 millones de euros en España en 2026, una asistencia que alcanza su máximo de la década Resumen del año - Las mejores películas españolas de 2026",
 "a": "Francisco Gámiz",
 "im": 0.55,
+"ev": "5ae100b084",
 "c": 1
 },
 {
@@ -7697,8 +7879,7 @@
 "i": "6d917445d7",
 "r": "Arabia Saudí quiere tener sus propios ojos en el espacio para detectar misiles, y Estados Unidos ha dado un primer paso para vendérselos. Hay quien lo considera justo y quien señala que este no debería ser el primer país en recibir satélites de detección de misiles de parte del país más poderoso del mundo. El debate…",
 "a": "Azucena Martín",
-"im": 0.35,
-"ev": "6d3e32d78d"
+"im": 0.35
 },
 {
 "k": [
@@ -9584,8 +9765,7 @@
 "i": "649bc8e765",
 "r": "El 30 de julio de 2004, hace ya 20 años, el director M. Night Shyamalan sorprendía al mundo con El bosque, la historia de una comunidad del siglo XIX en medio de la nada que vivía aislada y atemorizada por los monstruos que acechaban a la aldea y les impedía aventurarse más allá del bosque. Cuando uno de sus…",
 "a": "Rubén Márquez",
-"im": 0.75,
-"ev": "649bc8e765"
+"im": 0.75
 },
 {
 "k": [
@@ -10494,7 +10674,7 @@
 "u": "https://es.euronews.com/2026/12/28/ataque-eeuu-cuba-estrategia-trump-sin-invasion-analisis-rogelio-nunez-elcano",
 "i": "72514eef7b",
 "im": 0.25,
-"ev": "6d3e32d78d"
+"ev": "72514eef7b"
 },
 {
 "k": [
@@ -11537,7 +11717,7 @@
 "r": "Tras días de constantes rumores sobre una intervención armada y en medio de la asfixia económica impuesta por la Casa Blanca, el ejército estadounidense ha atacado Cuba, donde se han oído explosiones y se ha registrado al menos un herido Estados Unidos ataca Cuba",
 "a": "Icíar Gutiérrez, Diego Larrouy",
 "im": 0.55,
-"ev": "6d3e32d78d",
+"ev": "72514eef7b",
 "c": 1
 },
 {
@@ -11894,8 +12074,7 @@
 "i": "da94fd1274",
 "r": "Es cierto que China aún no está a la altura de SpaceX y mucho menos de todo Estados Unidos, pero su cadencia de lanzamientos demuestra que tiene claro que quiere hacerles la competencia. Así lo han asegurado varios medios de comunicación de Pakistán, un país aliado de China en temas espaciales. Según APP, hasta el 27…",
 "a": "Azucena Martín",
-"im": 0.8,
-"ev": "6d3e32d78d"
+"im": 0.8
 },
 {
 "k": [
@@ -12077,8 +12256,7 @@
 "u": "https://www.3djuegos.com/tv-series/noticias/rigido-como-poste-miope-como-topo-feo-como-piojo-jean-claude-van-damme-no-siempre-fue-heroe-cine-accion-que-todos-conocemos-1",
 "i": "71e07f0111",
 "r": "El cine de acción de los años 90 habría sido muy distinto sin Jean-Claude Van Damme. Si bien el especialista en artes marciales belga nunca llegó a ser una estrella de cine tan cotizada como Arnold Schwarzenegger y Sylvester Stallone, supo abrirse paso en una industria altamente competitiva y regalarnos varios papeles…",
-"a": "Marcos Yasif",
-"im": -0.05
+"a": "Marcos Yasif"
 },
 {
 "k": [
@@ -12092,7 +12270,6 @@
 "i": "3a6109e75e",
 "r": "El Tribunal de Cuentas detecta gasto imputado a partidas indebidas, patrocinios duplicados y espacios en radios contratados sin concurrencia La Justicia de Aragón avala la queja de elDiario.es y pide al PP de Zaragoza que justifique por qué paga más a medios con menos audiencia",
 "a": "Luis Faci",
-"im": 0.1,
 "c": 1
 },
 {
@@ -12108,8 +12285,7 @@
 "u": "https://www.espinof.com/directores-y-guionistas/alberto-conejero-guionista-bola-negra-javis-me-dijeron-tu-escribe-como-no-fuera-a-existir-rodaje",
 "i": "3b0b4f4a15",
 "r": "El éxito de 'La bola negra' no se explica solo por el trabajo que han hecho Javier Calvo y Javier Ambrossi. Detrás de la película también hay un equipo creativo en el que destaca especialmente Alberto Conejero, guionista del largometraje junto a los Javis y autor de 'La piedra oscura', la obra de teatro que sirve de…",
-"a": "Belén Prieto",
-"im": 0.3
+"a": "Belén Prieto"
 },
 {
 "k": [
@@ -12126,8 +12302,7 @@
 "u": "https://www.xataka.com/medicina-y-salud/cientificos-franceses-apuntan-a-que-azucar-fundamental-para-consolidar-recuerdos-demuestra-que-hambre-memoria-estan-conectados",
 "i": "6aab50d241",
 "r": "Generar nuevos recuerdos no es algo que salga completamente gratis, puesto que consolidar una memoria a largo plazo exige al cerebro sintetizar proteínas, reforzar conexiones y quemar una cantidad considerable de energía. Y cuando el combustible escasea, el organismo tiene que decidir si merece la pena invertir…",
-"a": "José A. Lizana",
-"im": 0.35
+"a": "José A. Lizana"
 },
 {
 "k": [
@@ -12141,7 +12316,6 @@
 "i": "d7af3bc512",
 "r": "Zanini cuenta con alrededor de 1.800 empleados y dispone de catorce plantas productivas distribuidas en diez países Jasone Altuna, directora general de Euskaltel: \"Arraigo es apostar por lo que contribuye a que Euskadi sea competitivo\"",
 "a": "elDiario.es Euskadi",
-"im": 0.1,
 "c": 1
 },
 {
@@ -12156,8 +12330,7 @@
 "d": "2026-12-28T08:28Z",
 "t": "Singapur presenta cargos penales contra Megaspeed en pleno escándalo por el desvío de chips de Nvidia a China",
 "u": "https://es.euronews.com/2026/12/28/singapur-acusa-a-megaspeed-de-presuntas-transferencias-ilegales-de-chips-nvidia",
-"i": "f01f62f686",
-"im": 0.6
+"i": "f01f62f686"
 },
 {
 "k": [
@@ -12173,8 +12346,7 @@
 "u": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/nunca-volvera-a-haber-nada-igual-gta-6-puede-marcar-fin-era-industria-videojuegos",
 "i": "330d19b0f8",
 "r": "Que el lanzamiento de GTA 6 iba a convertirse en un fenómeno difícil de replicar estaba clarísimo. Literal, ha paralizado la industria del videojuego. No sólo en su lanzamiento, alcanzando cifras estratosféricas en apenas unos días; sino en los meses previos, alterando los planes de decenas de videojuegos que han…",
-"a": "Alberto Pastor",
-"im": -0.05
+"a": "Alberto Pastor"
 },
 {
 "k": [
@@ -12189,8 +12361,7 @@
 "u": "https://www.espinof.com/directores-y-guionistas/vengadores-doomsday-se-ha-hecho-para-ninos-10-anos-no-digo-yo-sino-sus-propios-directores-tratando-defenderse-criticas",
 "i": "ae4fa8944e",
 "r": "Hace unas semanas, Joe Russo trató de prevenir al público sobre la dureza y adultez de 'Vengadores: Doomsday', afirmando que \"no es una película sin riesgos. Mi hermano y yo no hemos vuelto para eso. Lo que no tiene riesgos no se queda contigo durante días, semanas y años\" y comentando que la película responde a la…",
-"a": "Randy Meeks",
-"im": -0.05
+"a": "Randy Meeks"
 },
 {
 "k": [
@@ -12205,8 +12376,7 @@
 "u": "https://www.xataka.com/seguridad/intruso-entro-mistral-ai-noviembre-empresa-aviso-nochebuena-que-se-sabe-que-no-ataque-a-vibe",
 "i": "79278d6ea2",
 "r": "Apenas unas horas después de conocerse el acceso no autorizado a los datos de clientes de Vodafone en Reino Unido, la oleada de incidentes de ciberseguridad con la que se cierra el año nos deja uno más: la francesa Mistral AI ha confirmado que sufrió un ataque a principios de noviembre contra Vibe, el asistente que…",
-"a": "Pepu Ricca",
-"im": -0.55
+"a": "Pepu Ricca"
 },
 {
 "k": [
@@ -12219,8 +12389,7 @@
 "u": "https://www.xataka.com/televisores/tu-televisor-presume-cubrir-100-espacio-bt-2020-eso-no-significa-que-pueda-reproducir-todos-sus-colores",
 "i": "77ef33f912",
 "r": "Tras algunos años de relativo estancamiento, el sector de los televisores está viviendo su propia revolución que tiene a las pantallas como principal protagonista. La tecnología RGB MiniLED ha disparado la capacidad de representación del color y con ello la creatividad en los departamentos de marketing de las marcas.",
-"a": "Rubén Andrés",
-"im": 0.35
+"a": "Rubén Andrés"
 },
 {
 "k": [
@@ -12234,8 +12403,7 @@
 "d": "2026-12-28T07:59Z",
 "t": "La inmigración irregular hacia Europa seguirá descendiendo en 2027, pero Ucrania es la gran incógnita",
 "u": "https://es.euronews.com/2026/12/28/la-ue-preve-menos-llegadas-irregulares-en-2027-pero-alerta-del-riesgo-de-nuevas-crisis-mig",
-"i": "b740909d7e",
-"im": 1.05
+"i": "b740909d7e"
 },
 {
 "k": [
@@ -12250,8 +12418,7 @@
 "u": "https://www.xataka.com/movilidad/gabriel-bernal-dueno-siete-camiones-electricos-comprarlos-cuesta-doble-cargarlo-tres-veces-barato-que-diesel-1",
 "i": "0799356d10",
 "r": "Si estás leyendo mientras viajas de Zaragoza a Lleida, lo primero que te pido es que sueltes el móvil si vas conduciendo. Si eres el copiloto o cualquier otro pasajero, te pido otra cosa: busca un camión de Transbernal.",
-"a": "Alberto de la Torre",
-"im": 0.35
+"a": "Alberto de la Torre"
 },
 {
 "k": [
@@ -12262,8 +12429,7 @@
 "d": "2026-12-28T07:52Z",
 "t": "3 explosiones provocan un incendio y una densa columna de humo en el bastión de Hezbolá en Beirut",
 "u": "https://es.euronews.com/video/2026/12/28/tres-explosiones-provocan-llamas-y-denso-humo-en-el-sur-de-beirut",
-"i": "1d46bfec19",
-"im": 0.6
+"i": "1d46bfec19"
 },
 {
 "k": [
@@ -12279,8 +12445,6 @@
 "i": "55d7c7e3d2",
 "r": "Donad Trump amenazó en la noche del domingo a Cuba asegurando que contaba con un plan de fabricación de drones y misiles Trump amenaza con una ofensiva “devastadora” si Cuba responde al bombardeo ilegal y abre la puerta a más ataques “si no cambia”",
 "a": "elDiario.es",
-"im": 0.55,
-"ev": "6d3e32d78d",
 "c": 1
 },
 {
@@ -12295,9 +12459,7 @@
 "d": "2026-12-28T07:23Z",
 "t": "Ataque de EE.UU. a Cuba: Trump confirma contactos con La Habana y Díaz-Canel dice que responderá \"con fuerza\"",
 "u": "https://es.euronews.com/2026/12/28/estados-unidos-ataca-instalaciones-militares-en-cuba-para-destruir-su-programa-de-drones-s",
-"i": "8cc1eb1870",
-"im": 1.05,
-"ev": "d5b73e827a"
+"i": "8cc1eb1870"
 },
 {
 "k": [
@@ -12311,9 +12473,7 @@
 "d": "2026-12-28T07:23Z",
 "t": "Trump quiere prohibir el envío de dinero desde Estados Unidos a Somalia alegando vínculos con el terrorismo",
 "u": "https://es.euronews.com/2026/12/28/trump-anuncia-el-bloqueo-de-los-envios-de-dinero-a-somalia-por-presuntos-vinculos-con-el-t",
-"i": "008d755006",
-"im": 0.6,
-"ev": "6d3e32d78d"
+"i": "008d755006"
 },
 {
 "k": [
@@ -12326,8 +12486,7 @@
 "u": "https://www.3djuegos.com/retro-gaming/noticias/primer-videojuego-toy-story-escondia-fase-3d-que-nacio-parodia-doom-protagonizada-mickey-mouse",
 "i": "b31c15e48a",
 "r": "En 1995, Disney y Pixar revolucionaron la industria de la animación con Toy Story, la primera película animada íntegramente por ordenador. Sin embargo, no fue más sencillo trasladar aquella revolución tecnológica a las consolas de 16 bits Los encargados de hacerlo fueron los integrantes de Traveller's Tales…",
-"a": "Raquel Cervantes",
-"im": -0.6
+"a": "Raquel Cervantes"
 },
 {
 "k": [
@@ -12338,9 +12497,7 @@
 "d": "2026-12-28T07:13Z",
 "t": "Hallan un arsenal de munición de la Segunda Guerra Mundial en Polonia tras la muerte de un hombre",
 "u": "https://es.euronews.com/2026/12/28/evacuan-a-decenas-de-vecinos-en-polonia-tras-hallar-cerca-de-una-tonelada-de-explosivos",
-"i": "e37a986a5b",
-"im": 1.5,
-"ev": "649bc8e765"
+"i": "e37a986a5b"
 },
 {
 "k": [
@@ -12355,8 +12512,6 @@
 "i": "311969349c",
 "r": "Las temperaturas máximas subirán en la mitad norte peninsular y Extremadura, mientras que caerán de forma notable en el sureste y el entorno de Alborán Exploradores españoles llegan hasta la estatua de Lenin en el punto más remoto de la Antártida: “Esto es otro planeta”",
 "a": "Gadea Plaza",
-"im": 0.55,
-"ev": "8b0c67dfbb",
 "c": 1
 },
 {
@@ -12372,8 +12527,7 @@
 "d": "2026-12-28T07:01Z",
 "t": "EE.UU. endurece los controles a la exportación de chips avanzados pese al rechazo de Trump",
 "u": "https://es.euronews.com/2026/12/28/las-restricciones-de-eeuu-a-la-exportacion-de-chips-entraran-en-vigor-sin-la-firma-de-trum",
-"i": "1df1ec271d",
-"im": 0.6
+"i": "1df1ec271d"
 },
 {
 "k": [
@@ -12388,8 +12542,7 @@
 "d": "2026-12-28T07:00Z",
 "t": "De WhatsApp a Google Meet: cómo la IA y las imágenes 3D podrían transformar las videollamadas",
 "u": "https://es.euronews.com/2026/12/28/hologramas-y-llamadas-3d-lo-que-ya-es-posible-y-lo-que-sigue-en-el-laboratorio",
-"i": "45a1f801e9",
-"im": 0.6
+"i": "45a1f801e9"
 },
 {
 "k": [
@@ -12400,8 +12553,7 @@
 "d": "2026-12-28T06:51Z",
 "t": "Perú decreta la emergencia eléctrica hasta mayo de 2027 ante el riesgo de cortes de luz por 'El Niño'",
 "u": "https://es.euronews.com/2026/12/28/peru-declara-la-emergencia-electrica-ante-las-altas-temperaturas-del-fenomeno-el-nino",
-"i": "9e32eec2c5",
-"im": 1.05
+"i": "9e32eec2c5"
 },
 {
 "k": [
@@ -12415,8 +12567,7 @@
 "d": "2026-12-28T06:50Z",
 "t": "Un ciberataque a un proveedor de Samsung expone más de 1.600 números de teléfono y datos de empleados",
 "u": "https://es.euronews.com/2026/12/28/samsung-ciberataque-proveedor-externo-filtracion-datos-empleados",
-"i": "4c5a9c89d3",
-"im": 1.05
+"i": "4c5a9c89d3"
 },
 {
 "k": [
@@ -17841,32 +17992,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-24T08:54Z",
-"t": "Irán informa de que se han incendiado 4 petroleros por minas en el estrecho de Ormuz",
-"u": "https://es.euronews.com/2026/12/24/iran-informa-de-que-se-han-incendiado-4-petroleros-por-minas-en-el-estrecho-de-ormuz",
-"i": "7f21f791a3"
-},
-{
-"k": [
-"actualidad",
-"historia",
-"tecnologia"
-],
-"g": [
-"Inteligencia artificial"
-],
-"s": "eurn",
-"d": "2026-12-24T08:43Z",
-"t": "El biopic 'Michael' de Michael Jackson usó IA para cambiar diálogos sin rodar de nuevo",
-"u": "https://es.euronews.com/2026/12/24/el-biopic-michael-de-michael-jackson-uso-ia-para-cambiar-dialogos-sin-rodar-de-nuevo",
-"i": "974137b674"
-},
-{
-"k": [
 "verificacion"
 ],
 "g": [
@@ -17878,17 +18003,6 @@
 "u": "https://maldita.es/desinfo/20261224/esta-imagen-muestra-a-los-ninos-de-san-ildefonso-del-sorteo-de-la-loteria-de-navidad-de-2026-racializados-y-con-velo/",
 "i": "2fc5c14315",
 "r": "La imagen difundida en las redes sociales tiene inconsistencias en la disposición de los bombos, ya que se encuentran situados de una manera distinta a la original."
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-24T08:41Z",
-"t": "La Navidad ofrece un raro momento de alegría en la Goma, un municipio golpeado por la guerra",
-"u": "https://es.euronews.com/video/2026/12/24/navidad-ofrece-un-raro-momento-de-alegria-a-la-goma-golpeada-por-la-guerra",
-"i": "1a0cdb4a48"
 },
 {
 "k": [
@@ -17970,39 +18084,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-24T07:47Z",
-"t": "Meliá abrirá su primer resort en La Gomera, en las islas Canarias",
-"u": "https://es.euronews.com/2026/12/24/melia-abrira-su-primer-resort-en-la-gomera-en-las-islas-canarias",
-"i": "46c2362b16"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-24T07:27Z",
-"t": "EssilorLuxottica compra la canadiense New Look Vision Group y suma 500 ópticas en Norteamérica",
-"u": "https://es.euronews.com/2026/12/24/essilorluxottica-compra-la-canadiense-new-look-vision-group-y-suma-500-opticas-en-norteame",
-"i": "361842c4b1"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-24T07:27Z",
-"t": "El cantante y actor alemán Frank Zander invita a 2.500 personas sin hogar a su cena de Navidad en Berlín",
-"u": "https://es.euronews.com/2026/12/24/el-cantante-y-actor-aleman-frank-zander-invita-a-2500-personas-sin-hogar-a-su-cena-de-navi",
-"i": "b3ca7752aa"
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -18016,19 +18097,6 @@
 "i": "bd0ac149aa",
 "r": "Antes de estrenar su versión final, Path of Exile 2 ya me parecía un juego colosal con una barbaridad de contenidos y opciones para mantenerte horas y horas delante del PC o consola. Y aunque no debería sorprenderme a estas alturas porque ya son años siguiendo el proyecto, me sigue fascinando lo bien diseñado que está…",
 "a": "Alberto Pastor"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Europa"
-],
-"s": "eurn",
-"d": "2026-12-24T07:10Z",
-"t": "¿Cómo está blindando Europa su industria de Defensa frente al sabotaje ruso?",
-"u": "https://es.euronews.com/2026/12/24/como-esta-blindando-europa-su-industria-de-defensa-frente-al-sabotaje-ruso",
-"i": "c19821c122"
 },
 {
 "k": [
@@ -18128,29 +18196,6 @@
 },
 {
 "k": [
-"actualidad",
-"historia"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-24T06:58Z",
-"t": "Las 47 mejores felicitaciones de Navidad para sorprender por WhatsApp este 24 de diciembre",
-"u": "https://es.euronews.com/2026/12/24/no-reenvie-los-mensajes-navidenos-en-whatsapp-aqui-tiene-las-47-mejores-felicitaciones",
-"i": "0b14eae886"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-24T06:51Z",
-"t": "Bukele anuncia el relevo de 293 soldados salvadoreños desplegados en Haití",
-"u": "https://es.euronews.com/2026/12/24/bukele-anuncia-el-relevo-de-293-soldados-salvadorenos-desplegados-en-haiti",
-"i": "9bee2425bd"
-},
-{
-"k": [
 "tecnologia"
 ],
 "g": [],
@@ -18161,17 +18206,6 @@
 "i": "42da721ff4",
 "r": "El 13 de enero de este año contábamos que Endesa había sufrido un ciberataque. Pues bien, la empresa energética se va a despedir con otro ciberataque, de acuerdo con una carta a sus clientes que se ha filtrado en Twitter y de la que se han hecho eco medios como BandaAncha. Al parecer, un ataque a un proveedor de…",
 "a": "Eva R. de Luis"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-24T06:45Z",
-"t": "Conmoción en París: muere una de las 2 bebés que habrían sido arrojadas por un hombre desde un tercer piso",
-"u": "https://es.euronews.com/2026/12/24/un-hombre-arroja-presuntamente-a-2-bebes-gemelas-de-su-expareja-desde-un-tercer-piso-en-pa",
-"i": "c2e2265d20"
 },
 {
 "k": [
