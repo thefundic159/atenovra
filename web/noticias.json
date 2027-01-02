@@ -1,6 +1,161 @@
 {
-"fecha": "2027-01-02T06:22Z",
+"fecha": "2027-01-02T08:55Z",
 "noticias": [
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2027-01-02T08:34Z",
+"t": "Ucrania denuncia 16 muertes a manos de Rusia durante el alto el fuego de Año Nuevo",
+"u": "https://es.euronews.com/2027/01/02/ucrania-denuncia-16-muertes-a-manos-de-rusia-durante-el-alto-el-fuego-de-ano-nuevo",
+"i": "47e9a05c73",
+"im": 1.05
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Inteligencia artificial",
+"Robots",
+"Móviles"
+],
+"s": "xat",
+"d": "2027-01-02T08:26Z",
+"t": "Anthropic lleva más de dos años enviando el título de tus chats con Claude y hasta la ubicación del móvil a una empresa antifraude",
+"u": "https://www.xataka.com/robotica-e-ia/durante-dos-anos-anthropic-envio-titulos-chats-claude-a-empresa-deteccion-fraude",
+"i": "2e47c36469",
+"r": "Puede que Sift no te suene de nada, pero es uno de los actores principales de esta historia que ha dejado en muy mal lugar a uno de los laboratorios de IA más punteros del mundo, y también uno de los que más se jacta de proteger la seguridad: Anthropic. Sift es el proveedor antifraude de Anthropic y como ya es un…",
+"a": "Eva R. de Luis",
+"im": 0.8
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Móviles",
+"Coches"
+],
+"s": "xat",
+"d": "2027-01-02T08:00Z",
+"t": "En 1906 un coche superó los 200 km/h: no llevaba una sola gota de gasolina, funcionaba con vapor de agua",
+"u": "https://www.xataka.com/movilidad/1906-coche-supero-200-km-h-no-llevaba-sola-gota-gasolina-funcionaba-vapor-agua",
+"i": "2169fe14af",
+"r": "No dejan de sucederse las noticias sobre avances en baterías de litio, en las de estado sólido, en el uso de hidrógeno o en la posibilidad de utilizar combustibles sintéticos para impulsar nuestros automóviles. Y no es un hecho casual, hace más de un siglo, la automoción vivía en el mismo estado de ebullición.",
+"a": "Alberto de la Torre",
+"im": 0.35
+},
+{
+"k": [
+"verificacion"
+],
+"g": [
+"Salud"
+],
+"s": "maldita",
+"d": "2027-01-02T08:00Z",
+"t": "De nata, crema, trufa o sin relleno: si es de forma puntual, come el tipo de roscón que quieras y como más te guste y cuidado con las \"alternativas saludables\"",
+"u": "https://maldita.es/malditaciencia/20270102/roscon-reyes-dentro-de-alimentacion-saludable/",
+"i": "5324f02801",
+"r": "No podíamos despedir las navidades habiendo hablado de mazapanes y polvorones sin hacerlo también del dulce por excelencia estos primeros días de enero: el roscón de Reyes. Como supondrás, no venimos a contarte que, frente a todo pronóstico, sea saludable (no, no lo es). Ahora bien, como cualquier otro producto y como…",
+"kn": 1
+},
+{
+"k": [
+"verificacion",
+"actualidad",
+"economia",
+"tecnologia"
+],
+"g": [
+"Estafas"
+],
+"s": "maldita",
+"d": "2027-01-02T08:00Z",
+"t": "Todo, absolutamente todo lo detox, es un timo",
+"u": "https://maldita.es/malditaciencia/20270102/todo-absolutamente-todo-lo-detox-es-un-timo-3/",
+"i": "025c710fef",
+"r": "Aunque el apellido ‘detox’ en productos, alimentos y supuestos remedios resurge especialmente tras épocas de excesos, como las navidades, el verano o las vacaciones, en general, esta industria es ya una constante en nuestras vidas: dietas, tés, pastillas, tratamientos alternativos, rutinas de entrenamiento... Pocas…",
+"kn": 1
+},
+{
+"k": [
+"verificacion"
+],
+"g": [],
+"s": "maldita",
+"d": "2027-01-02T08:00Z",
+"t": "Mitos y bulos sobre hacer deporte: sudor, adelgazar rápido, agujetas y proteínas \"de bote\"",
+"u": "https://maldita.es/malditaciencia/20270102/mitos-y-bulos-sobre-hacer-deporte-sudor-adelgazar-rapido-agujetas-y-proteinas-de-bote/",
+"i": "fdb7714287",
+"r": "Preentrenos, rutinas, estiramientos... Juntos forman el caldo de cultivo perfecto para multitud de mitos y bulos sobre perder peso más rápido, aumentar masa muscular antes o comer esto o lo otro para que todo ello sea efectivo. En Maldita Ciencia desmentimos algunos de ellos, para que no te la cuelen en la pista, en…",
+"kn": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-02T07:41Z",
+"t": "EE.UU. e Israel lanzan una nueva gran ofensiva contra Irán: la guerra se extiende por toda la región",
+"u": "https://es.euronews.com/2027/01/02/eeuu-e-israel-lanzan-una-nueva-gran-ofensiva-contra-iran",
+"i": "cd86a70231",
+"im": 1.05,
+"ev": "cd86a70231"
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Móviles",
+"Internet"
+],
+"s": "xat",
+"d": "2027-01-02T07:21Z",
+"t": "En Italia varios bancos han apagado su web y sus apps móviles hasta el lunes por miedo a un ciberataque",
+"u": "https://www.xataka.com/seguridad/italia-apaga-web-app-varios-bancos-lunes-ciberataque",
+"i": "4f3772df59",
+"r": "Segundo fin de semana largo por la Navidad, cuatro días por delante para descansar, disfrutar y hackear... así que Italia ha tomado una medida drástica para evitarlo: cerrar el grueso de su banca online. El Consorzio Servizi Bancari (CSE), proveedor informático de numerosas entidades italianas, ha suspendido la banca…",
+"a": "Eva R. de Luis",
+"im": 0.8
+},
+{
+"k": [
+"sociedad",
+"ciencia"
+],
+"g": [],
+"s": "sinc",
+"d": "2027-01-02T07:00Z",
+"t": "Los objetivos y propósitos de Año Nuevo tienen más éxito de lo que se piensa",
+"u": "https://www.agenciasinc.es/Noticias/los-objetivos-y-propositos-de-ano-nuevo-tienen-mas-exito-de-lo-que-se-piensa",
+"i": "b978ea6914",
+"r": "Mucha gente deja para el año siguiente ese idioma que le gustaría aprender o ese carnet de conducir para el que nunca tiene tiempo. Ahora, una investigación reciente revela que proyectar objetivos a largo plazo podría ayudar a que los cumplamos.",
+"a": "Marcos D. Oliveros",
+"im": 0.8,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [],
+"s": "3dj",
+"d": "2027-01-02T06:30Z",
+"t": "En España es imposible crear los videojuegos que se hacen en Polonia. Le hemos pedido a dos desarrolladores que nos expliquen por qué",
+"u": "https://www.3djuegos.com/juegos/denshattack/noticias/espana-imposible-crear-videojuegos-que-se-hacen-polonia-le-hemos-pedido-a-dos-desarrolladores-que-nos-expliquen-que",
+"i": "82b0c3eec9",
+"r": "En cuanto a la calidad de los lanzamientos, el último año ha sido uno de los más destacados de la historia del videojuego español. No solo ha salido Denshattack!, mi GOTY personal y uno de los cinco mejores indies del año según los Game Awards, sino que también llegaron Call of the Elder Gods, Gothic 1 Remake…",
+"a": "Bruno Ouviña",
+"im": 0.3
+},
 {
 "k": [
 "actualidad"
@@ -52,6 +207,19 @@
 "a": "Maksuda Akter",
 "im": 0.45,
 "c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-02T06:00Z",
+"t": "Últimas noticias | 02 enero 2027 - Mañana",
+"u": "https://es.euronews.com/video/2027/01/02/ultimas-noticias-02-enero-2027-manana",
+"i": "bab913f9c7",
+"im": -0.3,
+"ev": "bab913f9c7"
 },
 {
 "k": [
@@ -154,10 +322,10 @@
 "t": "EEUU e Israel lanzan una nueva oleada de bombardeos contra Irán",
 "u": "https://www.eldiario.es/internacional/eeuu-e-israel-lanzan-nueva-oleada-bombardeos-iran_1_13769733.html",
 "i": "fbd9a6bce0",
-"r": "Los ataques, ordenados por el presidente de EEUU, Donald Trump, suponen la reanudación de los ataques a gran escala y reavivan una guerra costosa e impopular, y están siendo respondidos por Irán con bombardeos de ciudades israelíes, como Tel Aviv ANÁLISIS - De EEUU a Israel: la ley del más fuerte se apodera de la esfera internacional, por Jesús Núñez",
+"r": "Los ataques, ordenados por el presidente de EEUU, Donald Trump, suponen la reanudación de los ataques a gran escala y reavivan una guerra costosa e impopular, y están siendo respondidos por Irán con bombardeos de ciudades israelíes, como Tel Aviv Directo - Última hora del ataque de EEUU e Israel a Irán, en directo",
 "a": "Andrés Gil",
 "im": 1.0,
-"ev": "fbd9a6bce0",
+"ev": "cd86a70231",
 "c": 1
 },
 {
@@ -167,7 +335,7 @@
 "g": [],
 "s": "eurn",
 "d": "2027-01-01T21:22Z",
-"t": "Colombia: De la Espriella ordena un bombardeo contra un grupo paramilitar que deja al menos 29 muertos",
+"t": "De la Espriella ordena un bombardeo contra un grupo paramilitar que deja al menos 29 muertos en Colombia",
 "u": "https://es.euronews.com/2027/01/01/colombia-de-la-espriella-ordena-un-bombardeo-contra-un-grupo-paramilitar",
 "i": "a834be58c7",
 "im": 1.05
@@ -771,7 +939,7 @@
 "u": "https://es.euronews.com/video/2027/01/01/ultimas-noticias-01-enero-2027-tarde",
 "i": "f1613955bb",
 "im": -0.3,
-"ev": "f1613955bb"
+"ev": "bab913f9c7"
 },
 {
 "k": [
@@ -1227,7 +1395,7 @@
 ],
 "s": "xat",
 "d": "2027-01-01T11:00Z",
-"t": "China ya tiene sobre la mesa su gran ley de IA: 81 artículos para controlar una tecnología estratégica",
+"t": "China cambia las reglas de la IA: prepara una ley con 81 artículos para controlar la tecnología que quiere dominar",
 "u": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
 "i": "cc3214263f",
 "r": "La inteligencia artificial es la gran tecnología de los últimos años sin lugar a dudas y, según a quién le preguntes, también el mayor peligro. Dicho esto, grandes personajes de la tecnología como Bill Gates ya han adelantado que su integración en nuestra vida va a ser turbulenta incluso en las mejores circunstancias…",
@@ -1245,7 +1413,7 @@
 "u": "https://es.euronews.com/video/2027/01/01/ultimas-noticias-01-enero-2027-mediodia",
 "i": "7b2c8af7a7",
 "im": -0.3,
-"ev": "f1613955bb"
+"ev": "bab913f9c7"
 },
 {
 "k": [
@@ -1666,7 +1834,7 @@
 "u": "https://es.euronews.com/video/2027/01/01/ultimas-noticias-01-enero-2027-manana",
 "i": "afb37d8051",
 "im": -0.3,
-"ev": "f1613955bb"
+"ev": "bab913f9c7"
 },
 {
 "k": [
@@ -2521,7 +2689,8 @@
 "i": "ac803bc34f",
 "r": "Joseph Culp quiere saldar una cuenta pendiente con la historia cinematográfica de Marvel. El actor que interpretó a Victor Von Doom en la película de 'Los 4 Fantásticos' rodada en 1994, pero nunca estrenada oficialmente, ha iniciado una campaña para conseguir que aquella producción vea finalmente la luz. Y no lo está…",
 "a": "Víctor Mopez",
-"im": 0.3
+"im": 0.3,
+"ev": "ac803bc34f"
 },
 {
 "k": [
@@ -2660,7 +2829,7 @@
 "u": "https://es.euronews.com/video/2026/12/31/ultimas-noticias-31-diciembre-2026-tarde",
 "i": "de70b81ce5",
 "im": -0.3,
-"ev": "f1613955bb"
+"ev": "bab913f9c7"
 },
 {
 "k": [
@@ -3521,7 +3690,7 @@
 "u": "https://es.euronews.com/2026/12/31/trump-estudia-una-nueva-oleada-de-ataques-contra-iran-segun-medios-estadounidenses",
 "i": "f4dafb10b5",
 "im": 1.05,
-"ev": "fbd9a6bce0"
+"ev": "cd86a70231"
 },
 {
 "k": [
@@ -3582,7 +3751,7 @@
 "u": "https://es.euronews.com/video/2026/12/31/ultimas-noticias-31-diciembre-2026-mediodia",
 "i": "0a8b849f51",
 "im": -0.3,
-"ev": "f1613955bb"
+"ev": "bab913f9c7"
 },
 {
 "k": [
@@ -4262,7 +4431,7 @@
 "u": "https://es.euronews.com/video/2026/12/31/ultimas-noticias-31-diciembre-2026-manana",
 "i": "6ba1251015",
 "im": -0.3,
-"ev": "f1613955bb"
+"ev": "bab913f9c7"
 },
 {
 "k": [
@@ -5587,7 +5756,7 @@
 "u": "https://es.euronews.com/video/2026/12/30/ultimas-noticias-30-diciembre-2026-tarde",
 "i": "bd35d728cb",
 "im": -0.3,
-"ev": "f1613955bb"
+"ev": "bab913f9c7"
 },
 {
 "k": [
@@ -5691,7 +5860,8 @@
 "i": "f0f281cd38",
 "r": "'Vengadores: Doomsday' ha presentado a Victor Von Doom como un villano marcado por una tragedia familiar que ayuda a explicar su transformación y su obsesión por el poder. Sin embargo, todavía quedan detalles de su pasado que la película de Marvel no ha terminado de contar. Uno de los más llamativos tiene que ver con…",
 "a": "Belén Prieto",
-"im": -0.05
+"im": -0.05,
+"ev": "ac803bc34f"
 },
 {
 "k": [
@@ -6709,7 +6879,7 @@
 "u": "https://es.euronews.com/video/2026/12/30/ultimas-noticias-30-diciembre-2026-mediodia",
 "i": "7d2528e315",
 "im": -0.3,
-"ev": "f1613955bb"
+"ev": "bab913f9c7"
 },
 {
 "k": [
@@ -7414,8 +7584,7 @@
 "t": "Fuertes explosiones sacuden Kiev tras un ataque ruso con misiles en vísperas de la tregua de Año Nuevo",
 "u": "https://es.euronews.com/2026/12/30/rusia-lanza-misiles-contra-kiev-antes-de-la-tregua-de-ano-nuevo",
 "i": "7e492e7c0c",
-"im": 1.05,
-"ev": "7e492e7c0c"
+"im": 1.05
 },
 {
 "k": [
@@ -7597,7 +7766,7 @@
 "u": "https://es.euronews.com/video/2026/12/30/ultimas-noticias-30-diciembre-2026-manana",
 "i": "01c5916485",
 "im": -0.3,
-"ev": "f1613955bb"
+"ev": "bab913f9c7"
 },
 {
 "k": [
@@ -9074,7 +9243,7 @@
 "u": "https://es.euronews.com/video/2026/12/29/ultimas-noticias-29-diciembre-2026-tarde",
 "i": "94b2251460",
 "im": -0.3,
-"ev": "f1613955bb"
+"ev": "bab913f9c7"
 },
 {
 "k": [
@@ -10243,7 +10412,7 @@
 "u": "https://es.euronews.com/video/2026/12/29/ultimas-noticias-29-diciembre-2026-mediodia",
 "i": "9a1d617d8e",
 "im": -0.3,
-"ev": "f1613955bb"
+"ev": "bab913f9c7"
 },
 {
 "k": [
@@ -10669,9 +10838,7 @@
 "d": "2026-12-29T08:48Z",
 "t": "Un ataque ruso mata a 3 personas en Sumy a las puertas de la tregua de Año Nuevo en Ucrania",
 "u": "https://es.euronews.com/2026/12/29/un-ataque-ruso-deja-3-muertos-en-sumy-mientras-se-prepara-un-intercambio-de-prisioneros",
-"i": "dd6bd545f2",
-"im": 1.05,
-"ev": "7e492e7c0c"
+"i": "dd6bd545f2"
 },
 {
 "k": [
@@ -10684,8 +10851,7 @@
 "u": "https://www.xataka.com/investigacion/agujero-capa-ozono-ha-crecido-27-3-millones-km2-2026-ha-sido-uno-mayores-casi-medio-siglo",
 "i": "b31b472be3",
 "r": "Si en 2025 el agujero de la capa de ozono sobre la Antártida nos dio un respiro al registrarse como el quinto más pequeño desde 1992, este año ha dejado una fotografía muy distinta. Y es que, antes de cerrarse el pasado 5 de diciembre, el fenómeno alcanzó una extensión que lo sitúa entre los mayores observados en los…",
-"a": "José A. Lizana",
-"im": 0.35
+"a": "José A. Lizana"
 },
 {
 "k": [
@@ -10699,8 +10865,7 @@
 "d": "2026-12-29T08:41Z",
 "t": "Comprar una vivienda en 2027: los países de la eurozona con las hipotecas más caras y más baratas",
 "u": "https://es.euronews.com/2026/12/29/hipotecas-en-la-eurozona-se-encarecen-tras-3-subidas-del-bce-los-paises-que-pagan-mas",
-"i": "399a05593c",
-"im": 1.05
+"i": "399a05593c"
 },
 {
 "k": [
@@ -10715,8 +10880,7 @@
 "u": "https://www.espinof.com/directores-y-guionistas/robert-eggers-asegura-que-su-cuento-navidad-se-cancelo-culpa-ti-west-johnny-depp-se-nos-adelantaron",
 "i": "0170528aba",
 "r": "Suele decirse que, a estas alturas, después de que el ser humano lleve contando historias desde hace una eternidad, es cada vez más complicado innovar y hacer alarde de originalidad. Puede que este sea uno de los motivos, además de lo que muchos etiquetan como una suerte de \"electricidad en el ambiente\", que hacen que…",
-"a": "Víctor López G.",
-"im": -0.6
+"a": "Víctor López G."
 },
 {
 "k": [
@@ -10727,8 +10891,7 @@
 "d": "2026-12-29T08:15Z",
 "t": "¿Por qué los alemanes regalan cerditos de mazapán en Año Nuevo? El origen de una tradición centenaria",
 "u": "https://es.euronews.com/2026/12/29/alemania-recibe-el-ano-nuevo-con-cerditos-de-mazapan-de-la-suerte",
-"i": "b10f1b479c",
-"im": 0.6
+"i": "b10f1b479c"
 },
 {
 "k": [
@@ -10739,8 +10902,7 @@
 "d": "2026-12-29T08:13Z",
 "t": "La Iglesia ortodoxa rusa canoniza a Aleksandr Suvórov, responsable de una matanza de civiles en Varsovia",
 "u": "https://es.euronews.com/2026/12/29/la-iglesia-ortodoxa-rusa-canoniza-a-aleksandr-suvorov-el-general-de-la-matanza-de-civiles-",
-"i": "8013cabeec",
-"im": 0.6
+"i": "8013cabeec"
 },
 {
 "k": [
@@ -10753,8 +10915,7 @@
 "u": "https://www.xataka.com/componentes/eeuu-saca-al-mayor-fabricante-chino-ram-su-lista-empresas-vetadas-no-esperamos-alivio-precios",
 "i": "cf585b87d1",
 "r": "En plena crisis de la memoria, EEUU ha dado un paso atrás muy medido en su pulso con China: según un aviso del Departamento de Defensa firmado el 23 de diciembre y con publicación programada para hoy, el Pentágono ha decidido retirar a CXMT, el mayor fabricante chino de DRAM, de su lista de «empresas militares chinas».",
-"a": "Pepu Ricca",
-"im": 0.35
+"a": "Pepu Ricca"
 },
 {
 "k": [
@@ -10770,8 +10931,7 @@
 "u": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/ha-pasado-tres-anos-trabajando-gta-6-cree-que-ser-adulto-jugar-a-videojuegos-perder-tiempo",
 "i": "8bf7969366",
 "r": "Para muchos de nosotros, salir en un Grand Theft Auto sería un hito en nuestras vidas, una ilusión que comparten artistas, programadores, actores de voz o cantantes. Sin embargo, para Michael Jai White, uno de los actores que han participado en GTA 6, ni siquiera haber cobrado el que posiblemente sea el mayor cheque…",
-"a": "Alberto Lloria",
-"im": 0.3
+"a": "Alberto Lloria"
 },
 {
 "k": [
@@ -10786,8 +10946,7 @@
 "u": "https://www.espinof.com/actores-y-actrices/zendaya-recurrio-a-euphoria-para-convencer-a-denis-villeneuve-que-podia-ser-chani-dune-persegui-esta-oportunidad",
 "i": "89c9a79678",
 "r": "Mucho ha cambiado la carrera de Zendaya desde que comenzó a hacerse un hueco en Hollywood. Sin embargo, antes de convertirse en uno de los rostros principales de la saga 'Dune', la actriz tuvo que enfrentarse a una etiqueta que no terminaba de convencerla: la de antigua estrella juvenil de Disney. Y tenía bastante…",
-"a": "Víctor Mopez",
-"im": 0.3
+"a": "Víctor Mopez"
 },
 {
 "k": [
@@ -10829,8 +10988,7 @@
 "u": "https://www.xataka.com/medicina-y-salud/llevas-tres-semanas-tosiendo-test-gripe-covid-da-negativo-datos-explican-que-nos-esta-pasando-esta-navidad",
 "i": "c05a3d945b",
 "r": "Basta con abrir cualquier red social o escuchar las conversaciones de sobremesa estas Navidades para detectar un patrón de personas que llevan dos o tres semanas arrastrando una tos interminable, con congestión, malestar y un test de farmacia que insiste en que no hay rastro de gripe y covid. Y la pregunta que se hace…",
-"a": "José A. Lizana",
-"im": -0.55
+"a": "José A. Lizana"
 },
 {
 "k": [
@@ -10845,8 +11003,7 @@
 "d": "2026-12-29T07:50Z",
 "t": "26 países de la UE piden contención a Trump en Cuba tras el bloqueo de Eslovaquia a una declaración conjunta",
 "u": "https://es.euronews.com/2026/12/29/los-26-paises-de-la-ue-piden-contencion-y-respeto-a-los-derechos-humanos-en-cuba",
-"i": "3454370874",
-"im": 1.05
+"i": "3454370874"
 },
 {
 "k": [
@@ -10860,8 +11017,7 @@
 "d": "2026-12-29T07:38Z",
 "t": "Ilarina, la 'Maricarmen portuguesa': Tiene 90 años, cáncer y afronta un desahucio tras 64 años en su casa",
 "u": "https://es.euronews.com/2026/12/29/ilarina-la-maricarmen-portuguesa-de-lisboa-afronta-un-desahucio-a-sus-90-anos",
-"i": "1672231e2c",
-"im": 1.05
+"i": "1672231e2c"
 },
 {
 "k": [
@@ -10876,8 +11032,7 @@
 "u": "https://www.espinof.com/actores-y-actrices/kit-harington-tilda-desalentadora-falta-diversidad-casting-nuevo-james-bond-lista-actores-era-sorprendentemente-blanca",
 "i": "5f7a0bdac9",
 "r": "A pesar de que las conspiraciones sobre una presunta cultura woke y sobre una especie de tiranía de la corrección política están a la orden del día en las conversaciones sobre la industria hollywoodiense, el ansiado —y casi eterno— proceso de casting del nuevo James Bond se ha terminado traduciendo, para sorpresa de…",
-"a": "Víctor López G.",
-"im": 0.3
+"a": "Víctor López G."
 },
 {
 "k": [
@@ -10891,8 +11046,7 @@
 "d": "2026-12-29T07:29Z",
 "t": "Oulu, la ciudad finlandesa que aspira a convertirse en la gran capital creativa del norte de Europa",
 "u": "https://es.euronews.com/2026/12/29/oulu-capital-europea-de-la-cultura-impulsa-lumo-para-consolidar-su-futuro-creativo",
-"i": "18055bb17a",
-"im": 0.6
+"i": "18055bb17a"
 },
 {
 "k": [
@@ -10906,8 +11060,7 @@
 "d": "2026-12-29T07:19Z",
 "t": "Los demócratas prometen frenar desde el Congreso la ofensiva militar de Trump contra Cuba",
 "u": "https://es.euronews.com/2026/12/29/los-democratas-prometen-frenar-la-ofensiva-de-trump-contra-cuba",
-"i": "643cce4640",
-"im": 1.05
+"i": "643cce4640"
 },
 {
 "k": [
@@ -10921,8 +11074,7 @@
 "d": "2026-12-29T07:18Z",
 "t": "De Times Square a la Casa Blanca: los estadounidenses salen a la calle contra los ataques de Trump a Cuba",
 "u": "https://es.euronews.com/video/2026/12/29/protestas-en-nueva-york-y-washington-contra-los-ataques-militares-de-trump-a-cuba",
-"i": "d2f893336b",
-"im": 1.05
+"i": "d2f893336b"
 },
 {
 "k": [
@@ -10936,8 +11088,7 @@
 "d": "2026-12-29T07:08Z",
 "t": "Los ataques de EE.UU. a Cuba provocan una oleada de protestas en capitales europeas y latinoamericanas",
 "u": "https://es.euronews.com/2026/12/29/protestas-contra-ataques-eeuu-cuba-europa-america-latina",
-"i": "ac612b1808",
-"im": 1.05
+"i": "ac612b1808"
 },
 {
 "k": [
@@ -10952,8 +11103,7 @@
 "u": "https://www.espinof.com/directores-y-guionistas/vengadores-doomsday-no-tiene-montaje-alternativo-hermanos-russo-confirman-que-que-hemos-visto-cines-version-director",
 "i": "ada1aa79ea",
 "r": "Como si de la superación de un duelo cualquiera se tratase, ciertos sectores del fandom del Universo Cinematográfico de Marvel han pasado de experimentar una fuerte negación sobre la cuestionable calidad de 'Vengadores: Doomsday' en términos cinematográficos a intentar agarrarse a un clavo ardiendo para defender a…",
-"a": "Víctor López G.",
-"im": -0.05
+"a": "Víctor López G."
 },
 {
 "k": [
@@ -10970,7 +11120,6 @@
 "i": "76d2ce8302",
 "r": "\"Lo que se les quita a los caribeños cuando se les niega el acceso [a la playa] no es simplemente un espacio recreativo. Es parte del mundo que hemos construido juntos\".",
 "a": "Guest Contributor",
-"im": 0.45,
 "c": 1
 },
 {
@@ -10985,8 +11134,7 @@
 "d": "2026-12-29T06:58Z",
 "t": "El presupuesto de la UE, contra el reloj electoral: 4 escenarios que marcarán el futuro de Europa en 2027",
 "u": "https://es.euronews.com/2026/12/29/como-pueden-afectar-las-elecciones-de-2027-al-presupuesto-de-la-ue",
-"i": "e70378f50e",
-"im": 1.05
+"i": "e70378f50e"
 },
 {
 "k": [
@@ -10999,8 +11147,7 @@
 "u": "https://www.3djuegos.com/juegos/the-blood-of-dawnwalker/noticias/piotr-kucharski-guionista-the-blood-of-dawnwalker-solo-vea-1-jugadores-que-hace-unica-experiencia",
 "i": "b2be5a531b",
 "r": "Creo que de este 2026, The Blood of Dawnwalker ha sido uno de los videojuegos más interesantes que hemos podido disfrutar, tanto en lo jugable como en lo narrativo. En otro artículo os conté lo que me explicó su responsable narrativo Piotr Kucharski sobre el impuesto de sangre de Vale Sangora, una idea que me parece…",
-"a": "Chema Mansilla",
-"im": -0.05
+"a": "Chema Mansilla"
 },
 {
 "k": [
@@ -11011,8 +11158,7 @@
 "d": "2026-12-29T06:30Z",
 "t": "De Valentino a Chuck Norris: los famosos que nos han dejado en 2026",
 "u": "https://es.euronews.com/2026/12/29/famosos-que-nos-han-dejado-2026-jamenei-robert-duvall-gemma-cuervo",
-"i": "c8baf03c2c",
-"im": 0.6
+"i": "c8baf03c2c"
 },
 {
 "k": [
@@ -11025,8 +11171,7 @@
 "d": "2026-12-29T06:29Z",
 "t": "Hasta 33,50 euros menos por depósito: por qué los portugueses cruzan la frontera para repostar en España",
 "u": "https://es.euronews.com/2026/12/29/repostar-en-espana-puede-ahorrar-mas-de-30-euros-a-los-portugueses",
-"i": "8142b9e741",
-"im": 0.6
+"i": "8142b9e741"
 },
 {
 "k": [
@@ -15343,20 +15488,6 @@
 "actualidad"
 ],
 "g": [],
-"s": "eld",
-"d": "2026-12-27T08:39Z",
-"t": "Acceden al canal de Telegram oficial de la Ertzaintza y del Departamento de Seguridad para publicar una estafa",
-"u": "https://www.eldiario.es/euskadi/acceden-canal-telegram-oficial-ertzaintza-departamento-seguridad-publicar-estafa-informatica_1_13760297.html",
-"i": "8b6cbd843b",
-"r": "Las fuentes consultadas explican que se ha borrado el mensaje al detectarlo y que se están analizando las circunstancias de lo sucedido para aclarar cómo se ha podido producir La Ertzaintza confirma la desaparición de los ocho agentes del grupo especializado en delitos viales, Eten",
-"a": "Iker Rioja Andueza",
-"c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
 "s": "eurn",
 "d": "2026-12-27T08:28Z",
 "t": "El Niño deja 13 muertos por calor extremo en Bolivia y obliga a evacuar una localidad en Paraguay",
@@ -17361,33 +17492,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-25T08:53Z",
-"t": "León XIV pide en la misa de la noche de Navidad superar las injusticias y servir a la humanidad herida",
-"u": "https://es.euronews.com/2026/12/25/leon-xiv-pide-en-la-misa-de-la-noche-de-navidad-superar-las-injusticias-y-servir-a-la-huma",
-"i": "a86b4ec0d2"
-},
-{
-"k": [
-"actualidad",
-"historia",
-"videojuegos"
-],
-"g": [
-"Cine",
-"Cine y series"
-],
-"s": "eurn",
-"d": "2026-12-25T08:51Z",
-"t": "Rosalía lanza en Amazon Music la película de su gira mundial 'LUX' por Navidad",
-"u": "https://es.euronews.com/2026/12/25/rosalia-lanza-en-amazon-music-la-pelicula-de-su-gira-mundial-lux-por-navidad",
-"i": "59acab527c"
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [],
@@ -17398,17 +17502,6 @@
 "i": "cec425685a",
 "r": "De chaval pasé mucho tiempo meditando sobre el enigma del acero. Para quien no la tenga fresca, Conan el bárbaro (Conan the Barbarian, 1982) arranca con el padre del protagonista contándole a su hijo, un jovencísimo Jorge Sanz, que unos gigantes le robaron a Crom el enigma del acero. También le advierte de que en este…",
 "a": "Chema Mansilla"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-25T08:06Z",
-"t": "Así ha sido el seguimiento del reparto de Papa Noel de sus más de 5.000 millones de regalos",
-"u": "https://es.euronews.com/video/2026/12/25/norad-rastrea-a-santa-claus-mientras-reparte-mas-de-5000-millones-de-regalos",
-"i": "94f0c53752"
 },
 {
 "k": [
@@ -17455,30 +17548,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-25T08:00Z",
-"t": "Password repasa las grandes historias de tecnología y salud de 2026",
-"u": "https://es.euronews.com/2026/12/25/password-repasa-las-grandes-historias-de-tecnologia-y-salud-de-2026",
-"i": "ae82a18fcc"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Europa"
-],
-"s": "eurn",
-"d": "2026-12-25T07:44Z",
-"t": "Rusia y Ucrania se acusan de violar el alto el fuego navideño en su primer día",
-"u": "https://es.euronews.com/2026/12/25/rusia-y-ucrania-se-acusan-de-violar-el-alto-el-fuego-navideno-en-su-primer-dia",
-"i": "f6c270771d"
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [],
@@ -17489,29 +17558,6 @@
 "i": "e418d2af69",
 "r": "El lanzamiento de Tales of Arise marcó un antes y un después para una de las sagas más importantes de la historia del JRPG. Y no es solo porque el juego terminase convirtiéndose en la entrega más popular de la franquicia después de tres décadas con muchas obras de culto y pocos éxitos contundentes, también porque…",
 "a": "Bruno Ouviña"
-},
-{
-"k": [
-"actualidad",
-"historia"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-25T07:13Z",
-"t": "Maurizio Cattelan y Pierpaolo Ferrari firman un mensaje navideño más animal",
-"u": "https://es.euronews.com/2026/12/25/maurizio-cattelan-y-pierpaolo-ferrari-firman-un-mensaje-navideno-mas-animal",
-"i": "6a3cea1f61"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-25T07:05Z",
-"t": "El canto de los pájaros hace más felices a las personas según un estudio",
-"u": "https://es.euronews.com/2026/12/25/mas-diversidad-de-aves-mas-felicidad-un-estudio-aleman-lo-vincula",
-"i": "7f099b3a91"
 },
 {
 "k": [
