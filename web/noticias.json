@@ -1,6 +1,233 @@
 {
-"fecha": "2027-01-02T11:45Z",
+"fecha": "2027-01-02T14:49Z",
 "noticias": [
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2027-01-02T14:30Z",
+"t": "Clint Eastwood sobre las diferencias entre Estados Unidos y Francia: \"Los franceses hablan de películas durante días y los estadounidenses simplemente dicen: Estuvo bien\"",
+"u": "https://www.espinof.com/directores-y-guionistas/clint-eastwood-diferencias-estados-unidos-francia-franceses-hablan-peliculas-durante-dias-estadounidenses-simplemente-dicen-estuvo-bien",
+"i": "ec9b790fea",
+"r": "Clint Eastwood falleció el 22 de diciembre de 2026 a los 96 años de edad, dejándonos así sin una de las mayores leyendas de la historia del cine. Es cierto que la práctica totalidad de de su carrera transcurrió en Hollywood, pero fue precisamente con los spaghetti westerns que hizo en Europa cuando todo cambió para…",
+"a": "Mikel Zorrilla",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "xat",
+"d": "2027-01-02T14:30Z",
+"t": "Las lluvias torrenciales abren un almendral en Granada que deja al descubierto una necrópolis de la época romana",
+"u": "https://www.xataka.com/magnet/lluvias-torrenciales-abren-almendral-granada-que-deja-al-descubierto-necropolis-epoca-romana",
+"i": "03c6eafe83",
+"r": "Cuando llueve mucho y muy fuerte, el agua arrastra lo que no está escrito: suciedad, cultivos y hasta la tierra. Eso es precisamente lo que pasó con las lluvias que cayeron sobre un campo de almendros en la Puebla de Don Fadrique. Y lo que normalmente suele aparecer es más tierra, pero en ese terreno de ese pequeño…",
+"a": "Eva R. de Luis",
+"im": 0.35,
+"ev": "03c6eafe83"
+},
+{
+"k": [
+"espacio",
+"tecnologia"
+],
+"g": [
+"Cohetes",
+"Estrellas y galaxias"
+],
+"s": "xat",
+"d": "2027-01-02T14:00Z",
+"t": "Dos estudiantes han conseguido hackear una antena de Starlink y SpaceX los ha recompensado con 100.000 dólares por contarlo",
+"u": "https://www.xataka.com/espacio/dos-estudiantes-han-conseguido-hackear-antena-starlink-spacex-ha-recompensado-100-000-dolares-contarlo",
+"i": "63fe0450a0",
+"r": "Dos estudiantes de la Universidad Técnica de Viena (TU Wien), Georg Felber y Johannes Berndorfer, lograron hackear una antena de Starlink con un cable de red, sin tocarla físicamente, sacando a relucir un problema de software que había pasado desapercibido a los ingenieros de SpaceX. En vez de aprovecharse de la…",
+"a": "Azucena Martín",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-02T13:47Z",
+"t": "EE.UU. e Israel bombardean varias plantas nucleares iraníes mientras la guerra se extiende por Oriente Medio",
+"u": "https://es.euronews.com/2027/01/02/eeuu-e-israel-bombardean-varias-plantas-nucleares-iranies",
+"i": "ee019372e6",
+"im": 1.05,
+"ev": "ee019372e6"
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Energía"
+],
+"s": "xat",
+"d": "2027-01-02T13:30Z",
+"t": "Una calculadora gratuita utiliza datos de la Comisión Europea para descubrir si las placas solares compensan en tu tejado",
+"u": "https://www.xataka.com/energia/calculadora-gratuita-utiliza-datos-comision-europea-para-descubrir-placas-solares-compensan-tu-tejado",
+"i": "fe2140ee76",
+"r": "Nuestro país tiene sol e instalar paneles solares en casa es una de las alternativas para reducir la factura de la electricidad que más se está extendiendo en los últimos tiempos. Para comprobar su viabilidad, hay que estudiar cuántas horas de luz tiene nuestra localidad, qué consumo eléctrico es habitual en nuestra…",
+"a": "Alexandra Ramírez",
+"im": 1.25
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eld",
+"d": "2027-01-02T13:07Z",
+"t": "Una visita a la base militar atacada en Cuba evidencia que EEUU tenía poco que temer sobre sus drones",
+"u": "https://www.eldiario.es/internacional/theguardian/visita-base-militar-atacada-cuba-evidencia-eeuu-tenia-temer-drones_1_13770255.html",
+"i": "4832735d30",
+"r": "Cuba utiliza la base Granma, en La Habana, para mantener y almacenar armamento, pero también se dedica a reparar cocinas y fabricar artículos metálicos Crónica - Primer fracaso de Trump en el intento de aplicar a Cuba el modelo venezolano, por Iñigo Sáenz de Ugarte",
+"a": "Ruaridh Nicoll",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2027-01-02T13:00Z",
+"t": "Malas noticias para Marvel. 'Vengadores: Doomsday' se filtra online en 4K apenas dos semanas después de su estreno",
+"u": "https://www.espinof.com/estrenos/malas-noticias-para-marvel-vengadores-doomsday-se-filtra-online-4k-apenas-dos-semanas-despues-su-estreno",
+"i": "f0d878e8ad",
+"r": "Hace apenas dos semanas que 'Vengadores: Doomsday' llegó a los cines, consiguiendo además un arrollador éxito en taquilla. Sin embargo, la noticia ahora es que la carísima película liderada por Robert Downey Jr. se ha filtrado ahora completa online en 4K.",
+"a": "Mikel Zorrilla",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "xat",
+"d": "2027-01-02T13:00Z",
+"t": "En 2026, la mayor revolución educativa de Harvard ha consistido en quitarles el ordenador a los estudiantes en una clase",
+"u": "https://www.xataka.com/magnet/2026-mayor-revolucion-educativa-harvard-ha-consistido-quitarles-ordenador-a-estudiantes-clase",
+"i": "cd46a71228",
+"r": "En tiempos en los que la inteligencia artificial se ha convertido prácticamente en nuestra mejor amiga y la rendición cognitiva es un riesgo cada vez más presente, más de un pensador ha pedido reforzar las humanidades y la formación cultural para preservar nuestro pensamiento crítico. Quizás por ello esté teniendo…",
+"a": "Marcos Yasif",
+"im": 0.35
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [],
+"s": "iee",
+"d": "2027-01-02T13:00Z",
+"t": "Poetry for Engineers: Uncle Jack’s Last Invention",
+"u": "https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention",
+"en": 1,
+"i": "a33ab90163",
+"a": "Ralph Earle",
+"im": 0.2
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2027-01-02T12:33Z",
+"t": "Un incendio junto al casco urbano obliga a desalojar a 55 personas en Olba (Teruel)",
+"u": "https://www.eldiario.es/aragon/incendio-casco-urbano-obliga-desalojar-55-personas-olba-teruel_1_13770180.html",
+"i": "28891cc670",
+"r": "Las llamas alcanzaron las paredes de las viviendas del barrio de La Tosca y quemaron el dintel de un pajar. El fuego ha afectado a media hectárea de vegetación Olba, en Teruel, pide ayuda ciudadana para seguir con la limpieza de sus montes con un rebaño de vacas",
+"a": "ElDiarioAragón",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-02T12:02Z",
+"t": "Irak registra muertos y heridos por ataques en Kerbala atribuidos a EE.UU. e Israel",
+"u": "https://es.euronews.com/video/2027/01/02/irak-registra-muertos-y-heridos-por-ataques-en-karbala-atribuidos-a-eeuu-e-israel",
+"i": "8e23102903",
+"im": 1.5
+},
+{
+"k": [
+"tecnologia"
+],
+"g": [
+"Móviles"
+],
+"s": "xat",
+"d": "2027-01-02T12:00Z",
+"t": "Gabriel Bernal, dueño de siete camiones eléctricos: \"Instalar 1.000 placas fotovoltaicas me cuesta un millón de euros pero son mi propio pozo de petróleo\"",
+"u": "https://www.xataka.com/movilidad/gabriel-bernal-dueno-siete-camiones-electricos-instalar-1-000-placas-fotovoltaicas-me-cuesta-millon-euros-mi-propio-pozo-petroleo",
+"i": "d91235ace2",
+"r": "Cuando Gabriel Bernal explica qué es Electrotruck se le nota rebosar orgullo. No nos vemos pero basta con escuchar la voz al otro lado del teléfono para tener muy claro que está muy orgulloso de lo que ha creado.",
+"a": "Alberto de la Torre",
+"im": 0.35
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-02T11:59Z",
+"t": "Varias aerolíneas cancelan sus vuelos en Oriente Medio tras el ataque en Irán",
+"u": "https://es.euronews.com/2027/01/02/cierres-de-espacio-aereo-en-oriente-medio-cancelaciones-de-vuelos-y-derechos-de-los-pasaje",
+"i": "fb3c6d0b3d",
+"im": 1.05,
+"ev": "ee019372e6"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Europa"
+],
+"s": "eurn",
+"d": "2027-01-02T11:46Z",
+"t": "La UE pide la \"máxima contención\" tras los ataques de EE.UU. e Israel contra Irán",
+"u": "https://es.euronews.com/2027/01/02/la-ue-pide-la-maxima-contencion-tras-los-ataques-de-eeuu-e-israel-contra-iran",
+"i": "2b1a735e97",
+"im": 1.5,
+"ev": "ee019372e6"
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eurn",
+"d": "2027-01-02T11:44Z",
+"t": "Al menos 58 muertos en Irán tras los ataques de Estados Unidos e Israel",
+"u": "https://es.euronews.com/video/2027/01/02/iran-sufre-ataques-de-eeuu-e-israel-con-al-menos-58-muertos",
+"i": "fd6836b523",
+"im": 1.5,
+"ev": "ee019372e6"
+},
 {
 "k": [
 "tecnologia"
@@ -56,7 +283,7 @@
 "g": [],
 "s": "eurn",
 "d": "2027-01-02T11:24Z",
-"t": "EE.UU. difunde el vídeo del bombardeo con la 'madre de todas las bombas' en isla iraní",
+"t": "EE.UU. difunde el vídeo del bombardeo con la 'madre de todas las bombas' en la isla iraní de Farsi",
 "u": "https://es.euronews.com/video/2027/01/02/eeuu-difunde-el-video-del-bombardeo-con-la-madre-de-todas-las-bombas-en-isla-irani",
 "i": "a1b301f0ae",
 "im": 0.6
@@ -88,7 +315,7 @@
 "t": "Muere el actor y cómico Raúl Cimas a los 50 años",
 "u": "https://www.eldiario.es/cultura/muere-actor-raul-cimas-50-anos_1_13770061.html",
 "i": "107aa202e9",
-"r": "El humorista protagonizó series como 'Poquita fe' y fue parte de programas icónicos que redefinieron el género, como 'Muchachada Nui' o 'La Hora Chanante'",
+"r": "El humorista protagonizó series como 'Poquita fe' y fue parte de programas icónicos que redefinieron el género, como 'Muchachada Nui' o 'La Hora Chanante' El mundo de la TV llora la muerte de Raúl Cimas, uno de los grandes cómicos que nos hizo recuperar la fe",
 "a": "elDiarioes Cultura",
 "im": 1.0,
 "ev": "53b18067d3",
@@ -160,10 +387,10 @@
 ],
 "s": "eld",
 "d": "2027-01-02T10:35Z",
-"t": "Desalojan la localidad granadina de Lújar por el incendio de Vélez de Benaudalla, el primero del año en Andalucía",
+"t": "El incendio de Vélez quema 700 hectáreas y deja 400 personas desalojadas: \"No habrá ventana de oportunidad en el día\"",
 "u": "https://www.eldiario.es/andalucia/granada/desalojan-localidad-granadina-lujar-incendio-velez-benaudalla-ano-andalucia_1_13769855.html",
 "i": "1b94f1a783",
-"r": "La alerta afecta a unas 500 personas, a las que se suman otros diez vecinos que recibieron el aviso de abandonar sus casas en la pedanía de Lagos. La Policía Nacional también prevé el traslado de la población de Los Tablones, en Motril",
+"r": "La alerta afecta a la localidad granadina de Lújar junto a la pedanía de Lagos, Los Tablones, Gualchos y Jolucar. Se trata del primer incendio del año en Andalucía con unas condiciones meteorológicas extremas y de difícil acceso orográfico",
 "a": "elDiarioand",
 "im": 0.1,
 "c": 1
@@ -289,10 +516,10 @@
 "t": "Claves de los ataques de EEUU e Israel contra Irán: todo lo que se sabe hasta ahora",
 "u": "https://www.eldiario.es/internacional/theguardian/claves-ataques-eeuu-e-israel-iran-ahora_1_13769859.html",
 "i": "9c9c5d8bcd",
-"r": "Donald Trump ha anunciado ataques contra Irán, lo que supone el regreso a las operaciones a gran escala tras una tregua de varios meses en el conflicto. Última hora del ataque a Irán, en directo | EEUU tenía como objetivo a Mojtaba Jamenei y ha matado a su representante en el Consejo Supremo de Seguridad",
+"r": "Donald Trump ha anunciado ataques contra Irán, lo que supone el regreso a las operaciones a gran escala tras una tregua de varios meses en el conflicto. Directo - Última hora del ataque de EEUU e Israel a Irán",
 "a": "Jonathan Yerushalmy",
 "im": 1.0,
-"ev": "9c9c5d8bcd",
+"ev": "ee019372e6",
 "c": 1
 },
 {
@@ -401,7 +628,7 @@
 "u": "https://es.euronews.com/2027/01/02/eeuu-e-israel-lanzan-una-nueva-gran-ofensiva-contra-iran",
 "i": "cd86a70231",
 "im": 1.05,
-"ev": "9c9c5d8bcd"
+"ev": "ee019372e6"
 },
 {
 "k": [
@@ -413,7 +640,7 @@
 ],
 "s": "xat",
 "d": "2027-01-02T07:21Z",
-"t": "En Italia varios bancos han apagado su web y sus apps móviles hasta el lunes por miedo a un ciberataque",
+"t": "Alerta en la banca europea: Italia apaga la web y la app de varios bancos hasta el lunes por miedo a un ciberataque",
 "u": "https://www.xataka.com/seguridad/italia-apaga-web-app-varios-bancos-lunes-ciberataque",
 "i": "4f3772df59",
 "r": "Segundo fin de semana largo por la Navidad, cuatro días por delante para descansar, disfrutar y hackear... así que Italia ha tomado una medida drástica para evitarlo: cerrar el grueso de su banca online. El Consorzio Servizi Bancari (CSE), proveedor informático de numerosas entidades italianas, ha suspendido la banca…",
@@ -619,7 +846,7 @@
 "r": "Los ataques, ordenados por el presidente de EEUU, Donald Trump, suponen la reanudación de los ataques a gran escala y reavivan una guerra costosa e impopular, y están siendo respondidos por Irán con bombardeos de ciudades israelíes, como Tel Aviv Directo - Última hora del ataque de EEUU e Israel a Irán, en directo",
 "a": "Andrés Gil",
 "im": 1.0,
-"ev": "9c9c5d8bcd",
+"ev": "ee019372e6",
 "c": 1
 },
 {
@@ -2848,6 +3075,7 @@
 "r": "Una tormenta abrió una cavidad en un bancal de almendros de Puebla de Don Fadrique y dejó al descubierto ocho enterramientos de época tardorromana-visigoda que ahora estudia un equipo arqueológico con apoyo de la Universidad de Granada Los humanos que se comían a sus muertos: una investigación desmonta en Granada el mito del canibalismo por hambre",
 "a": "Álvaro López",
 "im": 0.1,
+"ev": "03c6eafe83",
 "c": 1
 },
 {
@@ -3999,7 +4227,7 @@
 "u": "https://es.euronews.com/2026/12/31/trump-estudia-una-nueva-oleada-de-ataques-contra-iran-segun-medios-estadounidenses",
 "i": "f4dafb10b5",
 "im": 1.05,
-"ev": "9c9c5d8bcd"
+"ev": "ee019372e6"
 },
 {
 "k": [
@@ -4014,7 +4242,6 @@
 "r": "La formación nacionalista asegura que la llamada al diálogo del PP es una \"escenificación propagandística\" que pretende mostrar una falsa imagen de moderación",
 "a": "elDiario.es Galicia",
 "im": 0.1,
-"ev": "9c67b05dbf",
 "c": 1
 },
 {
@@ -4258,8 +4485,7 @@
 "u": "https://maldita.es/desinfo/20261231/el-padre-de-cayetana-alvarez-de-toledo-fue-el-encargado-de-los-aviones-de-la-muerte-durante-el-gobierno-de-videla/",
 "i": "b4d774424d",
 "r": "Los crímenes contra los derechos humanos cometidos durante este periodo se juzgaron en el proceso judicial conocido como Megacausa ESMA (siglas que se relacionan con la Escuela de Mecánica de la Armada, un espacio actualmente dedicado a la memoria de este periodo en Buenos Aires donde se produjeron encarcelaciones y…",
-"im": 0.6,
-"ev": "9c67b05dbf"
+"im": 0.6
 },
 {
 "k": [
@@ -6673,8 +6899,7 @@
 "t": "Redes sociales: Europa endurece el acceso de los menores en 2027",
 "u": "https://es.euronews.com/2026/12/30/varios-paises-europeos-preparan-restricciones-en-redes-para-menores-en-2027",
 "i": "014071edaf",
-"im": 0.6,
-"ev": "014071edaf"
+"im": 0.6
 },
 {
 "k": [
@@ -7262,7 +7487,6 @@
 "r": "Gracias al satélite TESSA y telescopios en la Tierra, un equipo científico ha encontrado dos planetas con radios 1,3 y 1,7 veces mayores que el terrestre, que orbitan la estrella TOI-2079, una enana roja situada a unos 120 años luz.",
 "a": "SINC",
 "im": 1.25,
-"ev": "63f99a70c1",
 "c": 1
 },
 {
@@ -9897,8 +10121,7 @@
 "u": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos",
 "i": "20922f16f9",
 "r": "Hay empresas que se ganan una reputación en sus comienzos y, con el paso de los años, terminan despertando opiniones contrarias a las del inicio. Porque no cumplieron las expectativas, terminaron abandonando a los usuarios o explotando en exceso su información personal. Meta, la antigua Facebook, es un buen ejemplo de…",
-"a": "Iván Linares",
-"im": 0.35
+"a": "Iván Linares"
 },
 {
 "k": [
@@ -9914,8 +10137,6 @@
 "i": "fa101bfc89",
 "r": "La presidenta del Congreso toma la decisión después de que el líder del PP señalase esa semana como su prioridad para ser elegido jefe del Gobierno Abascal confirma que hará presidente a Feijóo “en cualquier circunstancia”: “Aunque me lance adoquines a la cabeza el día de la investidura”",
 "a": "Aitor Riveiro",
-"im": 1.0,
-"ev": "9c67b05dbf",
 "c": 1
 },
 {
@@ -9930,8 +10151,7 @@
 "d": "2026-12-29T14:14Z",
 "t": "1 de cada 8 adultos en el Reino Unido confía en agentes de IA para invertir su dinero",
 "u": "https://es.euronews.com/2026/12/29/uno-de-cada-8-adultos-en-el-reino-unido-confia-en-agentes-de-ia-para-invertir-su-dinero",
-"i": "b117203646",
-"im": 0.6
+"i": "b117203646"
 },
 {
 "k": [
@@ -9945,9 +10165,7 @@
 "d": "2026-12-29T14:13Z",
 "t": "Grecia aplicará la prohibición de redes sociales para menores de 15 años desde enero de 2027",
 "u": "https://es.euronews.com/2026/12/29/grecia-aplicara-desde-enero-de-2027-la-prohibicion-de-redes-para-menores-de-15",
-"i": "db00ab4e41",
-"im": 0.6,
-"ev": "014071edaf"
+"i": "db00ab4e41"
 },
 {
 "k": [
@@ -9962,8 +10180,7 @@
 "u": "https://www.3djuegos.com/pc/noticias/tiene-98-resenas-positivas-steam-solo-han-jugado-18-personas-culpa-valve-dice-su-creador",
 "i": "5566d980a0",
 "r": "No muchos desarrolladores pueden presumir de que casi la totalidad de las reseñas de su último videojuego en Steam sean positivas. Sin embargo, de poco sirve semejante porcentaje si, tras casi cuatro meses a la venta, apenas has conseguido que 85 jugadores se animen a valorar tu trabajo. Esta es la situación en la que…",
-"a": "Alberto Lloria",
-"im": 0.3
+"a": "Alberto Lloria"
 },
 {
 "k": [
@@ -9978,8 +10195,7 @@
 "u": "https://www.espinof.com/directores-y-guionistas/denis-villeneuve-revela-que-padrino-pelicula-que-ha-visto-su-vida-explica-su-homenaje-dune-parte-tres-como-biblia-cine",
 "i": "e628d3fba1",
 "r": "Las películas de 'Dune' de Denis Villeneuve beben de muchas influencias, pero hay una que parece haber dejado una huella especialmente profunda en su última entrega: la trilogía de 'El Padrino', dirigida por Francis Ford Coppola.",
-"a": "Belén Prieto",
-"im": 0.3
+"a": "Belén Prieto"
 },
 {
 "k": [
@@ -9994,8 +10210,7 @@
 "u": "https://spectrum.ieee.org/top-ai-news-2026",
 "en": 1,
 "i": "4eabcf33e1",
-"a": "Eliza Strickland",
-"im": -0.7
+"a": "Eliza Strickland"
 },
 {
 "k": [
@@ -10038,8 +10253,7 @@
 "u": "https://www.xataka.com/router/app-digi-gana-dos-funciones-para-router-reinicio-a-distancia-optimizacion-canales-wi-fi",
 "i": "4ac5a62d2e",
 "r": "Digi ha ampliado las posibilidades que abarca Mi DIGI, su app para gestionar la conexión y planes de sus clientes. Tal y como explican desde BandaAncha, ahora sus clientes podrán tanto reiniciar el router a distancia como optimizar los canales de la red Wi-Fi. Ambas opciones se incluyen en el repaso que ha publicado…",
-"a": "Antonio Vallejo",
-"im": 0.35
+"a": "Antonio Vallejo"
 },
 {
 "k": [
@@ -10052,8 +10266,7 @@
 "d": "2026-12-29T13:34Z",
 "t": "Felipe VI propone a Feijóo como candidato a la investidura como presidente del Gobierno",
 "u": "https://es.euronews.com/2026/12/29/felipe-vi-propone-a-feijoo-como-candidato-a-la-presidencia-del-gobierno-y-abre-la-via-a-su",
-"i": "3daab9b059",
-"im": 1.05
+"i": "3daab9b059"
 },
 {
 "k": [
@@ -10068,8 +10281,7 @@
 "u": "https://www.espinof.com/series-de-ficcion/prime-video-cancela-serie-accion-cara-historia-thriller-directores-vengadores-doomsday-eclipsado-reacher",
 "i": "b470ba0f06",
 "r": "Amazon Prime Video por fin ha tomado una decisión sobre el futuro de la segunda serie de televisión más cara de todos los tiempos, pues 'Citadel' ha sido cancelada y finalmente no tendremos temporada 3 del thriller de acción protagonizado por Richard Madden y Proyanka Chopra.",
-"a": "Mikel Zorrilla",
-"im": 0.3
+"a": "Mikel Zorrilla"
 },
 {
 "k": [
@@ -10084,8 +10296,7 @@
 "u": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
 "i": "145607c244",
 "r": "El 26 de diciembre, justo después de Navidad, muchos usuarios de PlayStation recibieron un correo anunciando una actualización pensada para unificar sus políticas de privacidad y aclarar cómo se usan los datos. El detalle que ha levantado ampollas está en el calendario: el mensaje indicaba que los cambios entraron en…",
-"a": "Pepu Ricca",
-"im": 0.35
+"a": "Pepu Ricca"
 },
 {
 "k": [
@@ -10099,7 +10310,6 @@
 "i": "5a46ad6000",
 "r": "La víctima ha sufrido quemaduras en el 100% de su cuerpo. Unides Podem denuncia un \"crimen social\" y acusa al Ayuntamiento de negligencia política por la situación de abandono de las personas sin hogar",
 "a": "Esther Ballesteros",
-"im": 0.55,
 "c": 1
 },
 {
@@ -10117,7 +10327,6 @@
 "i": "e120193fd4",
 "r": "La consejera de Educación sostiene que las declaraciones de la presidenta madrileña se referían a determinadas actuaciones durante las movilizaciones y no al conjunto del profesorado Un informe del Gobierno de Ayuso reconoce que Madrid es la comunidad que menos invierte por alumno",
 "a": "Sara Marón",
-"im": 0.1,
 "c": 1
 },
 {
@@ -10129,8 +10338,7 @@
 "d": "2026-12-29T13:16Z",
 "t": "Finlandia compra un radar antidrones de 80 millones tras la incursión de un misil ruso en su espacio aéreo",
 "u": "https://es.euronews.com/2026/12/29/finlandia-compra-un-radar-antidrones-de-80-millones-tras-un-misil-ruso-en-su-espacio-aereo",
-"i": "a85bb3a8f7",
-"im": 0.6
+"i": "a85bb3a8f7"
 },
 {
 "k": [
@@ -10141,8 +10349,7 @@
 "d": "2026-12-29T13:16Z",
 "t": "China convierte el salto de cuerda en acrobacia en el Nacional de Shaoxing",
 "u": "https://es.euronews.com/video/2026/12/29/china-convierte-el-salto-de-cuerda-en-acrobacia-en-el-nacional-de-shaoxing",
-"i": "4a91e725cd",
-"im": 0.6
+"i": "4a91e725cd"
 },
 {
 "k": [
@@ -10153,8 +10360,7 @@
 "d": "2026-12-29T12:53Z",
 "t": "5 empresas de Santander X que desarrollan soluciones en distintos sectores",
 "u": "https://es.euronews.com/2026/12/29/5-empresas-de-santander-x-que-desarrollan-soluciones-en-distintos-sectores",
-"i": "920ab8df00",
-"im": 0.6
+"i": "920ab8df00"
 },
 {
 "k": [
@@ -10165,8 +10371,7 @@
 "d": "2026-12-29T12:52Z",
 "t": "Baterías del tamaño de una mochila, la alternativa para ahorrar en electricidad ante la crisis energética",
 "u": "https://es.euronews.com/2026/12/29/baterias-del-tamano-de-una-mochila-ayudan-a-negocios-de-nueva-york-a-reducir-la-factura-de",
-"i": "955c7e495f",
-"im": 0.6
+"i": "955c7e495f"
 },
 {
 "k": [
@@ -10182,7 +10387,6 @@
 "i": "7d8a9774c0",
 "r": "La acusación popular solicita al juez que investiga la financiación de SALF en 2024 que testifiquen tanto Diego Solier como Nora Junco y que comparezcan como imputados los empresarios que pagaron miles de euros a la candidatura europea para saber si existieron \"compromisos o acuerdos previos\" para impulsar el partido a cambio de trato político de favor La Policía sospecha que un gran empresario inmobiliario financió a Alvise para tener “influencia” en el Parlamento Europeo",
 "a": "Elena Herrera, Alberto Pozas",
-"im": 0.55,
 "c": 1
 },
 {
@@ -10199,8 +10403,7 @@
 "u": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
 "i": "c237bc1806",
 "r": "OpenAI ha añadido a Codex Cloud, su agente de programación en la nube, una vista previa interactiva de aplicaciones para iPhone y iPad. Esto quiere decir que ahora el usuario puede describir en ChatGPT la app que tiene en mente y podrá probarla en el navegador, pedir cambios sobre la marcha, y todo desde el móvil. Eso…",
-"a": "Antonio Vallejo",
-"im": 0.35
+"a": "Antonio Vallejo"
 },
 {
 "k": [
@@ -10214,7 +10417,6 @@
 "i": "54e9a6165a",
 "r": "El Gobierno de PP y Vox aprueba el anteproyecto de la Universidad Abierta de Extremadura, promovida por el grupo Planeta en modalidad online y que tendrá sede en Badajoz PP y Vox aprueban la primera universidad privada de Extremadura sin completar la tramitación y con informes negativos",
 "a": "Santiago Manchado",
-"im": 0.1,
 "c": 1
 },
 {
@@ -10231,8 +10433,7 @@
 "d": "2026-12-29T12:41Z",
 "t": "Actores resucitados y rodajes más baratos: así podría transformar la IA Hollywood en 2027",
 "u": "https://es.euronews.com/2026/12/29/hollywood-en-2027-la-ia-podria-cambiar-actores-y-rodajes",
-"i": "9aea8f5c16",
-"im": 0.6
+"i": "9aea8f5c16"
 },
 {
 "k": [
@@ -10247,8 +10448,7 @@
 "u": "https://www.3djuegos.com/juegos/silver-palace/noticias/a-golpe-contratos-millonarios-se-puede-poner-a-86-streamers-a-jugar-al-rpg-twitch-dificil-que-vuelvan-a-hacerlo-gratis",
 "i": "2acb631d2f",
 "r": "Si sois usuarios asiduos de Twitch o de cualquier otra plataforma de streaming actual, sabréis que, por norma general, dominan los juegos más notorios como GTA 6, Fortnite o League of Legends. Sin embargo, de tanto en tanto se cuela algún juego aparentemente desconocido, al menos para el gran público, que llama la…",
-"a": "Alberto Lloria",
-"im": 0.3
+"a": "Alberto Lloria"
 },
 {
 "k": [
@@ -10263,8 +10463,7 @@
 "u": "https://www.espinof.com/directores-y-guionistas/silka-luisa-creadora-blade-runner-2099-final-serie-linea-divisoria-humanos-replicantes-muy-difusa",
 "i": "02681fa36f",
 "r": "El final de 'Blade Runner 2099' ha dejado a los espectadores con una de esas preguntas que la ciencia ficción plantea y que no siempre está dispuesta a responder: ¿qué nos convierte realmente en humanos? La serie de Silka Luisa, protagonizada por Hunter Schafer y Michelle Yeoh, recupera uno de los grandes dilemas de…",
-"a": "Belén Prieto",
-"im": 0.3
+"a": "Belén Prieto"
 },
 {
 "k": [
@@ -10277,8 +10476,7 @@
 "u": "https://www.xataka.com/investigacion/siempre-hemos-creido-que-tiempo-pasa-rapido-al-hacernos-mayores-ciencia-cree-que-hay-otras-razones",
 "i": "3eb62e7546",
 "r": "Otra vez es diciembre. Cuesta asimilar que hace apenas un parpadeo estábamos despidiendo el año anterior y, casi sin darnos cuenta, las luces navideñas y las uvas vuelven a estar encima. Es una sensación universal que suele resumirse en una frase hecha que repetimos en casi cualquier sobremesa: cuanto más mayores nos…",
-"a": "José A. Lizana",
-"im": 0.35
+"a": "José A. Lizana"
 },
 {
 "k": [
@@ -10292,8 +10490,7 @@
 "t": "No, este vídeo no muestra a las tropas estadounidenses llegando a Cuba en paracaídas, es de unos ejercicios de entrenamiento en Texas en 2022",
 "u": "https://maldita.es/desinfo/20261229/un-video-muestra-la-fuerza-aerea-de-estados-unidos-lanzando-en-paracaidas-a-tropas-del-ejercito-en-cub/",
 "i": "c60296d091",
-"r": "Puedes consultar más verificaciones como esta sobre el ataque de Estados Unidos a Cuba en este artículo.",
-"im": 0.6
+"r": "Puedes consultar más verificaciones como esta sobre el ataque de Estados Unidos a Cuba en este artículo."
 },
 {
 "k": [
@@ -10309,7 +10506,6 @@
 "i": "2411d2d4c5",
 "r": "TV3 estrena este miércoles 26 capítulos de 11 minutos que conservan los elementos y personajes centrales de la trama, pero incorporan una visión renovada, así como una técnica de ilustración con acuarela que la hace \"menos digital\" que las últimas emisiones ¿Qué dibujos animados aportan más a los niños pequeños? La ciencia tiene su claro ganador y lo recomienda a todos los padres",
 "a": "elDiario.es Catalunya",
-"im": -0.25,
 "c": 1
 },
 {
@@ -10321,8 +10517,7 @@
 "d": "2026-12-29T12:13Z",
 "t": "Paraguay bajo el agua: la crecida récord del río Paraguay obliga a evacuar a la población",
 "u": "https://es.euronews.com/video/2026/12/29/el-rio-paraguay-alcanza-maximos-historicos-y-obliga-a-evacuaciones",
-"i": "1428d520bb",
-"im": 1.05
+"i": "1428d520bb"
 },
 {
 "k": [
@@ -10340,7 +10535,6 @@
 "i": "9418eecb25",
 "r": "El consejero socialista Itxaso, a punto de dejar el cargo, anuncia reformas normativas para salvar ventajas como las bonificaciones fiscales, los programas de ayudas o el veto a los pisos turísticos, pero da por perdido el tope de precios y la prórroga de contratos y queda en el aire el futuro de Erandio Euskadi aprueba de una tacada los presupuestos para 2027 y cuatro reformas legislativas más en materia de Vivienda",
 "a": "Iker Rioja Andueza",
-"im": 0.55,
 "c": 1
 },
 {
@@ -10353,8 +10547,7 @@
 "d": "2026-12-29T12:06Z",
 "t": "Max, el cachorro de chow chow que rompe con décadas de tradición en el Vaticano y conquista al Papa León",
 "u": "https://es.euronews.com/2026/12/29/segun-los-medios-el-papa-leo-xiv-acoge-a-un-chow-chow-en-el-vaticano",
-"i": "256a3899c5",
-"im": 0.6
+"i": "256a3899c5"
 },
 {
 "k": [
@@ -10386,8 +10579,7 @@
 "u": "https://www.espinof.com/actores-y-actrices/harry-sucio-historia-real-clasico-clint-eastwood",
 "i": "1471ee6a16",
 "r": "En 1971, Clint Eastwood se metió en la piel de Harry Callahan, un inspector de policía dispuesto a saltarse cualquier límite para atrapar a los criminales que aterrorizaban San Francisco. 'Harry el sucio', dirigida por Don Siegel, se convirtió rápidamente en uno de los grandes referentes del cine policiaco. Sin…",
-"a": "Víctor Mopez",
-"im": 0.3
+"a": "Víctor Mopez"
 },
 {
 "k": [
@@ -10400,9 +10592,7 @@
 "d": "2026-12-29T12:00Z",
 "t": "Hallan por primera vez un sistema multi-planetario formado por dos supertierras que orbitan una estrella adolescente",
 "u": "https://www.iac.es/es/divulgacion/noticias/hallan-por-primera-vez-un-sistema-multi-planetario-formado-por-dos-supertierras-que-orbitan-una",
-"i": "e8f5b5a715",
-"im": 1.05,
-"ev": "63f99a70c1"
+"i": "e8f5b5a715"
 },
 {
 "k": [
@@ -10415,8 +10605,7 @@
 "d": "2026-12-29T11:58Z",
 "t": "Europa concentra casi la mitad de los anuncios de Airbnb del mundo: ¿Qué países tienen más?",
 "u": "https://es.euronews.com/2026/12/29/francia-encabeza-la-lista-de-paises-europeos-con-mas-anuncios-de-airbnb",
-"i": "2c8d796697",
-"im": -0.3
+"i": "2c8d796697"
 },
 {
 "k": [
@@ -10429,8 +10618,7 @@
 "d": "2026-12-29T11:55Z",
 "t": "Interpol detiene a 161 fugitivos en una macrooperación contra el crimen organizado con España y América Latina",
 "u": "https://es.euronews.com/2026/12/29/interpol-detiene-a-161-fugitivos-en-una-operacion-entre-europa-y-latinoamerica",
-"i": "a74485429f",
-"im": 0.6
+"i": "a74485429f"
 },
 {
 "k": [
@@ -10446,8 +10634,7 @@
 "u": "https://www.3djuegos.com/juegos/bloodborne/noticias/hay-director-que-parece-haber-nacido-para-hacer-pelicula-bloodborne-tu-tambien-crees-primero-llevarte-contraria",
 "i": "aa31879161",
 "r": "La trayectoria de Robert Eggers tras las cámaras es breve, pero no por ello menos intensa. Si bien el neoyorquino empezó sus andanzas en Hollywood como diseñador de producción y de vestuario, no fue hasta 2015, con La bruja, su debut como director de largometrajes, cuando pasó a hacerse un nombre en la industria…",
-"a": "Alberto Lloria",
-"im": 0.3
+"a": "Alberto Lloria"
 },
 {
 "k": [
@@ -15389,22 +15576,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [
-"España"
-],
-"s": "eld",
-"d": "2026-12-27T13:10Z",
-"t": "Muere un montañero y su hijo resulta herido tras caer en la cumbre del Veleta de Sierra Nevada",
-"u": "https://www.eldiario.es/andalucia/muere-montanero-hijo-resulta-herido-caer-cumbre-veleta-sierra-nevada_1_13760665.html",
-"i": "5f16676853",
-"r": "Los rescatadores de la Guardia Civil lograron auxiliar al joven de 18 años accidentado tras permanecer varias horas colgado, pero tan solo pudieron certificar el fallecimiento del padre, de 53 años",
-"a": "elDiarioand",
-"c": 1
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -15475,22 +15646,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [
-"Política"
-],
-"s": "eld",
-"d": "2026-12-27T12:21Z",
-"t": "Feijóo cuestiona que haya formaciones que no acudan a la consulta con Felipe VI: \"Es mala educación\"",
-"u": "https://www.eldiario.es/politica/feijoo-cuestiona-haya-formaciones-no-acudan-consulta-felipe-vi-mala-educacion_1_13760609.html",
-"i": "d053ecfcf1",
-"r": "En su primer mensaje público desde el discurso de Navidad del rey, el líder del primer partido del Congreso y único candidato a la investidura ha pedido a soberanistas e independentistas que \"reconsideren su posición\" Abascal advierte de que PP y Vox pueden llegar a las consultas con el rey sin acuerdo para la investidura de Feijóo",
-"a": "elDiario.es",
-"c": 1
-},
-{
-"k": [
 "tecnologia"
 ],
 "g": [
@@ -15504,20 +15659,6 @@
 "i": "84900b5a4b",
 "r": "Más allá de los LLMs, de los asistentes de IA, de los agentes, está la realidad física. Y para entenderla se han creado los modelos de mundo. Son IAs orientadas a jugar según las reglas de las leyes físicas. Entienden la percepción de los objetos y cómo se forma el movimiento. Sus aplicaciones son variadas. Sirven…",
 "a": "Pablo G. Bejerano"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-27T11:52Z",
-"t": "El PSPV denuncia que la Generalitat solo da 10 días a los ayuntamientos para beneficiarse de las ayudas de infancia y adolescencia",
-"u": "https://www.eldiario.es/comunitat-valenciana/pspv-denuncia-generalitat-da-10-dias-ayuntamientos-beneficiarse-ayudas-infancia-adolescencia_1_13760537.html",
-"i": "f79f7d6e8e",
-"r": "La portavoz socialista de Infancia en las Corts, Romina del Rey, alerta de que la resolución publicada el 21 de diciembre deja sin margen de actuación a 90 municipios y cuatro mancomunidades y ya ha provocado numerosas renuncias El Gobierno valenciano abre el plazo de las ayudas al alquiler y da tan solo 10 días hábiles para solicitarlas",
-"a": "elDiariocv",
-"c": 1
 },
 {
 "k": [
@@ -17321,17 +17462,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-25T14:41Z",
-"t": "El presidente de Finlandia, Stubb: \"El objeto derribado el miércoles probablemente era un misil ruso\"",
-"u": "https://es.euronews.com/2026/12/25/finlandia-afirma-que-el-objeto-que-ha-abatido-era-probablemente-un-misil-ruso",
-"i": "9057698dcc"
-},
-{
-"k": [
 "videojuegos"
 ],
 "g": [
@@ -17385,30 +17515,6 @@
 "en": 1,
 "i": "45ccb0ec80",
 "a": "Michael Koziol"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-25T13:23Z",
-"t": "Budapest acoge por primera vez la mayor entrega navideña de comida para personas sin hogar",
-"u": "https://es.euronews.com/2026/12/25/budapest-acoge-por-primera-vez-la-mayor-entrega-navidena-de-comida-para-personas-sin-hogar",
-"i": "0075eed006"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Europa"
-],
-"s": "eurn",
-"d": "2026-12-25T13:16Z",
-"t": "El Papa León XIV reza por Gaza, Sudán y Ucrania en su bendición navideña",
-"u": "https://es.euronews.com/2026/12/25/el-papa-leon-xiv-reza-por-gaza-sudan-y-ucrania-en-su-bendicion-navidena",
-"i": "e4c16d2013"
 },
 {
 "k": [
@@ -24100,32 +24206,6 @@
 "r": "Noma is a disease with consequential physical disfigurement for sufferers, and leads to social exclusion and stigma for family caregivers. Despite the known impact on caregivers, there is paucity of data on the burden of mental disorders among caregivers of persons with Noma. This study aimed to determine the prevalence of common mental disorders among caregivers of persons with Noma and highlight factors associated with them. This was a two-phased cross-sectional survey using 70 caregivers. In the first stage, screening questionnaires – Patient Health Questionnaire, Generalized Anxiety Disorder scale, and the screening sections of the Mini-International Neuropsychiatric Interview (MINI 7.0) were used to identify probable cases. In the second phase, a diagnostic interview was conducted to establish a definitive diagnosis. Caregiver burden was assessed using Zarit Burden Interview. Weighted prevalence was calculated and factors associated with mental health symptoms were ascertained using multivariate linear regression analysis. The weighted prevalence of MDs among caregivers of persons with Noma were 40.0% (95% CI: 28.2%, 51.8%) for psychotic disorders, 37.1% (95% CI: 19.5%, 54.7%) for depressive disorder, 28.6% (95% CI: 20.8%, 36.4%) for suicidal behavior, 22.9% (95% CI: 13.1%, 32.7%) for generalized anxiety disorder, and 14.3% (95% CI: 6.5%, 22.1%) for social anxiety disorder. The significant factors associated with depressive symptoms were age (standardized β-coefficient = -0.27, t = -2.17, p = 0.03) and caregiver burden score (standardized β-coefficient = 0.46, t = 4.11, p < 0.001). Psychotic disorders, depression, suicidal behavior, and anxiety disorders were common among caregivers of persons with Noma. Caregiver burden and young age were significant factors associated with depressive symptoms among caregivers. These findings suggest the need for psychosocial support for caregivers.",
 "a": "Justus U. Onu; Charles N. Ononiwu; Temitope I. Olatayo; Funmilola Adenaike; Obioma C. Okoye; Uchenna Ononiwu; Nneoma C. Akujobi; Ngozi N. Onu; Richard Uwakwe",
 "kn": 1
-},
-{
-"k": [
-"sociedad"
-],
-"g": [
-"Justicia"
-],
-"s": "pj",
-"d": "2026-12-18T14:00Z",
-"t": "El Tribunal Supremo condena a Mediaset a pagar 1,8 millones de euros a un personaje público por el lucro obtenido con la infracción de sus derechos al honor e intimidad",
-"u": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-condena-a-Mediaset-a-pagar-1-8-millones-de-euros-a-un-personaje-publico-por-el-lucro-obtenido-con-la-infraccion-de-sus-derechos-al-honor-e-intimidad",
-"i": "6c2750e7bb"
-},
-{
-"k": [
-"sociedad"
-],
-"g": [
-"Justicia"
-],
-"s": "pj",
-"d": "2026-12-18T12:15Z",
-"t": "El Tribunal Supremo fija cuándo puede reclamarse al Estado el 'tramo autonómico' del impuesto sobre el combustible",
-"u": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-fija-cuando-puede-reclamarse-al-Estado-el--tramo-autonomico--del-impuesto-sobre-el-combustible",
-"i": "5b0738e981"
 },
 {
 "k": [

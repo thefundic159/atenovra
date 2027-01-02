@@ -4,30 +4,30 @@
 "https://www.3djuegos.com/index.xml": {
 "s": "3dj",
 "ok": 1,
-"bien": "2027-01-02T11:45Z",
+"bien": "2027-01-02T14:49Z",
 "n": 26,
 "ult": "2027-01-02T10:15Z"
 },
 "https://www.espinof.com/index.xml": {
 "s": "esp",
 "ok": 1,
-"bien": "2027-01-02T11:45Z",
+"bien": "2027-01-02T14:49Z",
 "n": 20,
-"ult": "2027-01-02T11:27Z"
+"ult": "2027-01-02T14:30Z"
 },
 "https://www.xataka.com/index.xml": {
 "s": "xat",
 "ok": 1,
-"bien": "2027-01-02T11:45Z",
+"bien": "2027-01-02T14:49Z",
 "n": 30,
-"ult": "2027-01-02T11:41Z"
+"ult": "2027-01-02T14:30Z"
 },
 "https://spectrum.ieee.org/customfeeds/feed/all-topics/rss": {
 "s": "iee",
 "ok": 1,
-"bien": "2027-01-02T11:45Z",
+"bien": "2027-01-02T14:49Z",
 "n": 20,
-"ult": "2027-01-01T18:00Z"
+"ult": "2027-01-02T13:00Z"
 },
 "https://theconversation.com/es/economia/articles.atom": {
 "s": "tc",
@@ -74,14 +74,14 @@
 "https://www.nasa.gov/feed/": {
 "s": "nasa",
 "ok": 1,
-"bien": "2027-01-02T11:45Z",
+"bien": "2027-01-02T14:49Z",
 "n": 10,
 "ult": "2027-01-02T05:05Z"
 },
 "https://www.ecb.europa.eu/rss/press.html": {
 "s": "bce",
 "ok": 1,
-"bien": "2027-01-02T11:45Z",
+"bien": "2027-01-02T14:49Z",
 "n": 15,
 "ult": "2026-12-24T07:00Z"
 },
@@ -113,7 +113,7 @@
 "https://www.agenciasinc.es/feed/Noticias": {
 "s": "sinc",
 "ok": 1,
-"bien": "2027-01-02T11:45Z",
+"bien": "2027-01-02T14:49Z",
 "n": 40,
 "ult": "2027-01-02T07:00Z"
 },
@@ -141,14 +141,14 @@
 "https://maldita.es/feed": {
 "s": "maldita",
 "ok": 1,
-"bien": "2027-01-02T11:45Z",
+"bien": "2027-01-02T14:49Z",
 "n": 50,
 "ult": "2027-01-02T08:00Z"
 },
 "https://maldita.es/timo/feed": {
 "s": "timo",
 "ok": 1,
-"bien": "2027-01-02T11:45Z",
+"bien": "2027-01-02T14:49Z",
 "n": 25,
 "ult": "2026-12-31T12:02Z"
 },
@@ -176,16 +176,16 @@
 "https://ec.europa.eu/commission/presscorner/api/rss?language=es": {
 "s": "ce",
 "ok": 1,
-"bien": "2027-01-02T11:45Z",
+"bien": "2027-01-02T14:49Z",
 "n": 8,
 "ult": "2027-01-02T08:54Z"
 },
 "https://es.euronews.com/rss": {
 "s": "eurn",
 "ok": 1,
-"bien": "2027-01-02T11:45Z",
+"bien": "2027-01-02T14:49Z",
 "n": 50,
-"ult": "2027-01-02T11:24Z"
+"ult": "2027-01-02T13:47Z"
 },
 "https://www.eso.org/public/spain/news/feed/": {
 "s": "eso",
@@ -211,21 +211,21 @@
 "https://www.eldiario.es/rss/": {
 "s": "eld",
 "ok": 1,
-"bien": "2027-01-02T11:45Z",
-"n": 40,
-"ult": "2027-01-02T11:02Z"
+"bien": "2027-01-02T14:49Z",
+"n": 39,
+"ult": "2027-01-02T13:07Z"
 },
 "https://www.eldiario.es/rss/politica": {
 "s": "eld",
 "ok": 1,
-"bien": "2027-01-02T11:45Z",
+"bien": "2027-01-02T14:49Z",
 "n": 17,
 "ult": "2027-01-01T20:54Z"
 },
 "https://es.globalvoices.org/feed/": {
 "s": "gv",
 "ok": 1,
-"bien": "2027-01-02T11:45Z",
+"bien": "2027-01-02T14:49Z",
 "n": 10,
 "ult": "2027-01-02T06:00Z"
 },
@@ -260,14 +260,14 @@
 "https://www.agenciasinc.es/feed/Sociedad": {
 "s": "sinc",
 "ok": 1,
-"bien": "2027-01-02T11:45Z",
+"bien": "2027-01-02T14:49Z",
 "n": 40,
 "ult": "2027-01-02T07:00Z"
 },
 "https://es.euronews.com/rss?level=vertical&name=culture": {
 "s": "eurn",
 "ok": 1,
-"bien": "2027-01-02T11:45Z",
+"bien": "2027-01-02T14:49Z",
 "n": 50,
 "ult": "2027-01-02T11:18Z"
 }
