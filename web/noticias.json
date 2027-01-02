@@ -1,6 +1,505 @@
 {
-"fecha": "2027-01-01T20:52Z",
+"fecha": "2027-01-02T06:22Z",
 "noticias": [
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-02T06:02Z",
+"t": "La Niña en 2027: qué es y por qué aumenta la probabilidad de que se forme",
+"u": "https://es.euronews.com/2027/01/02/la-nina-en-2027-que-es-y-por-que-aumenta-la-probabilidad-de-que-se-forme",
+"i": "d757fd5ffa",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-02T06:00Z",
+"t": "Artemis III, Gaganyaan y más: así se perfila 2027 en el espacio",
+"u": "https://es.euronews.com/2027/01/02/artemis-iii-gaganyaan-y-mas-asi-se-perfila-2027-en-el-espacio",
+"i": "a97eaf745c",
+"im": 1.05
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-02T06:00Z",
+"t": "Los 7 grandes eventos deportivos de 2027 por los que merece viajar",
+"u": "https://es.euronews.com/2027/01/02/los-7-grandes-eventos-deportivos-de-2027-por-los-que-merece-viajar",
+"i": "606f5c99d5",
+"im": -0.3
+},
+{
+"k": [
+"actualidad",
+"sociedad"
+],
+"g": [],
+"s": "gv",
+"d": "2027-01-02T06:00Z",
+"t": "Pescadoras de Bangladesh están sin protección del Estado",
+"u": "https://es.globalvoices.org/2027/01/02/pescadoras-de-bangladesh-estan-sin-proteccion-del-estado/",
+"i": "af51d462a8",
+"r": "A pesar del papel fundamental que desempeñan las mujeres en la pesca, solo el 2,5% de los 1,7 millones de pescadores registrados en Bangladesh son mujeres. Sin las esenciales tarjetas de identificación no pueden acceder a beneficios ni apoyo estatal.",
+"a": "Maksuda Akter",
+"im": 0.45,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-02T05:30Z",
+"t": "Ryanair lanza 180 nuevas rutas para 2027, su mayor programa de vuelos",
+"u": "https://es.euronews.com/2027/01/02/ryanair-lanza-180-nuevas-rutas-para-2027-su-mayor-programa-de-vuelos",
+"i": "5f806610b9",
+"im": 0.6
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"PlayStation"
+],
+"s": "3dj",
+"d": "2027-01-02T05:06Z",
+"t": "Cuando la Memory Card de PlayStation se llenaba tocaba decidir qué partida sacrificar. Y de paso visitar un pequeño museo que se ha perdido en el tiempo",
+"u": "https://www.3djuegos.com/playstation/noticias/cuando-memory-card-playstation-se-llenaba-tocaba-decidir-que-partida-sacrificar-paso-visitar-pequeno-museo-que-se-ha-perdido-tiempo",
+"i": "43aa6e383f",
+"r": "Llegabas a casa con el juego que acababas de alquilar o te había prestado un amigo, te ponías a jugar y, cuando tocaba crear partida, descubrías que ya no te quedaba espacio para guardar. Sacar el disco y volver a encender la consola no era algo que hiciésemos de forma habitual, pero sí un proceso que nos maravillaba…",
+"a": "Rubén Márquez",
+"im": 0.3
+},
+{
+"k": [
+"espacio"
+],
+"g": [
+"Estrellas y galaxias"
+],
+"s": "nasa",
+"d": "2027-01-02T05:05Z",
+"t": "APOD: 2027 January 2 – Galaxies in Space",
+"u": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+"en": 1,
+"i": "f2a2d7621d",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"actualidad",
+"salud"
+],
+"g": [
+"Cáncer"
+],
+"s": "eld",
+"d": "2027-01-02T05:00Z",
+"t": "La atención a pacientes con lesiones de cérvix en A Coruña acumula quejas: \"Llegué a llamar 170 veces para saber si tenía cáncer\"",
+"u": "https://www.eldiario.es/galicia/atencion-pacientes-lesiones-cervix-coruna-acumula-quejas-llegue-llamar-170-veces-si-tenia-cancer_1_13763928.html",
+"i": "12c51e9834",
+"r": "María Fandiño, que tuvo que ser intervenida en octubre de 2025 por una alteración precancerosa, relata un \"infierno\" de retrasos en las citas y falta de información en un sistema que la llevó a tener que ponerse ella en contacto de forma insistente con su centro para que la atendiesen La Xunta admite retrasos en las revisiones de pacientes prioritarias con virus del papiloma de alto riesgo en A Coruña",
+"a": "Beatriz Muñoz",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-02T04:00Z",
+"t": "Adiós al césped inglés: el cambio climático transforma los históricos parques de Londres",
+"u": "https://es.euronews.com/2027/01/02/palmeras-y-cactus-conquistan-los-parques-reales-de-londres-por-el-cambio-climatico",
+"i": "30f229c895",
+"im": 1.05
+},
+{
+"k": [
+"actualidad",
+"salud"
+],
+"g": [
+"Infecciones"
+],
+"s": "eurn",
+"d": "2027-01-02T02:00Z",
+"t": "Grecia impone la mascarilla en los hospitales tras un aumento del 250% en los ingresos por gripe y COVID-19",
+"u": "https://es.euronews.com/2027/01/02/gripe-y-coronavirus-mascarilla-obligatoria-en-hospitales-grecia",
+"i": "862088fbca",
+"im": 0.6
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"América"
+],
+"s": "eld",
+"d": "2027-01-01T23:27Z",
+"t": "EEUU e Israel lanzan una nueva oleada de bombardeos contra Irán",
+"u": "https://www.eldiario.es/internacional/eeuu-e-israel-lanzan-nueva-oleada-bombardeos-iran_1_13769733.html",
+"i": "fbd9a6bce0",
+"r": "Los ataques, ordenados por el presidente de EEUU, Donald Trump, suponen la reanudación de los ataques a gran escala y reavivan una guerra costosa e impopular, y están siendo respondidos por Irán con bombardeos de ciudades israelíes, como Tel Aviv ANÁLISIS - De EEUU a Israel: la ley del más fuerte se apodera de la esfera internacional, por Jesús Núñez",
+"a": "Andrés Gil",
+"im": 1.0,
+"ev": "fbd9a6bce0",
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eurn",
+"d": "2027-01-01T21:22Z",
+"t": "Colombia: De la Espriella ordena un bombardeo contra un grupo paramilitar que deja al menos 29 muertos",
+"u": "https://es.euronews.com/2027/01/01/colombia-de-la-espriella-ordena-un-bombardeo-contra-un-grupo-paramilitar",
+"i": "a834be58c7",
+"im": 1.05
+},
+{
+"k": [
+"videojuegos"
+],
+"g": [
+"Cine y series"
+],
+"s": "esp",
+"d": "2027-01-01T21:00Z",
+"t": "El mayor fracaso de James Cameron es un precedente directo de 'Avatar' y él mismo reconoce que 'Titanic' sería peor sin esta espectacular película de ciencia ficción",
+"u": "https://www.espinof.com/directores-y-guionistas/mayor-fracaso-james-cameron-precedente-directo-avatar-esta-espectacular-pelicula-ciencia-ficcion-titanic-seria-peor",
+"i": "911ddaedaa",
+"r": "A sus 72 años, la filmografía de James Cameron está repleta de grandes éxitos de taquilla, pero en su filmografía como director también hay una película que fracasó en cines (como productor tiene más de un batacazo). Sin embargo, fue una obra muy importante dentro de su carrera. La película en cuestión es 'Abyss'…",
+"a": "Mikel Zorrilla",
+"im": 0.3
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"América"
+],
+"s": "eld",
+"d": "2027-01-01T20:54Z",
+"t": "Del protectorado 'de facto' en Venezuela al ataque ilegal a Cuba: la ofensiva de Donald Trump por dominar América Latina",
+"u": "https://www.eldiario.es/internacional/protectorado-facto-venezuela-ataque-ilegal-cuba-ofensiva-donald-trump-dominar-america-latina_1_13759395.html",
+"i": "95061c095b",
+"r": "La toma de Venezuela es algo de lo que presume habitualmente el presidente de EEUU, sin concretar cuánto petróleo se está quedando del país y cuánto dinero supone para Washington y para Caracas, mientras Delcy Rodríguez recibe todo tipo de halagos por parte de la Administración Trump mientras aplica la doctrina Donroe con bombas sobre Cuba e injerencia política en otros países del entorno Cuba reconoce que fabricaba drones “defensivos” en la instalación militar atacada por EEUU",
+"a": "Andrés Gil",
+"im": 1.0,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política",
+"España"
+],
+"s": "eld",
+"d": "2027-01-01T20:54Z",
+"t": "Constitucional vs Supremo: el choque de los dos tribunales que juzgan el futuro de España",
+"u": "https://www.eldiario.es/politica/constitucional-vs-supremo-choque-tribunales-juzgan-futuro-espana_1_13766473.html",
+"i": "1116c500cb",
+"r": "La corte de garantías y el Alto Tribunal culminan un año de enfrentamientos inéditos por la aplicación de la amnistía y después de que la política y los medios hayan centrado el antagonismo entre Cándido Conde-Pumpido y la Sala de lo Penal que presidió Manuel Marchena Archivo - Navajazos judiciales entre Supremo y Constitucional por la amnistía: “Injerencias, grandilocuencia y sobrantes epítetos”",
+"a": "Alberto Pozas",
+"im": 1.0,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2027-01-01T20:54Z",
+"t": "Los progresistas del Poder Judicial temen que Feijóo impulse una reforma que les deje fuera de los nombramientos del Supremo",
+"u": "https://www.eldiario.es/politica/progresistas-judicial-temen-feijoo-impulse-reforma-les-deje-fuera-nombramientos-supremo_1_13768423.html",
+"i": "f86e2ebeb7",
+"r": "La carta en la que un vocal conservador reclama \"mecanismos de desbloqueo\" dispara las alarmas en el ala de la izquierda, mientras en el grupo de la derecha niegan un plan para cambiar las mayorías y confían en pactar las vacantes a principios del nuevo año Dos años de nombramientos del Poder Judicial blindan el dominio conservador en las cúpulas de los tribunales",
+"a": "Elena Herrera",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"economia"
+],
+"g": [],
+"s": "eld",
+"d": "2027-01-01T20:54Z",
+"t": "España encara 2027 con el reto de liderar las economías avanzadas por cuarto año pese a las dudas por el nuevo Gobierno",
+"u": "https://www.eldiario.es/economia/espana-encara-2027-reto-liderar-economias-avanzadas-cuarto-ano-pese-dudas-nuevo-gobierno_1_13766888.html",
+"i": "e9a177dfa6",
+"r": "Todos los observadores anticipan una desaceleración del crecimiento, aunque la economía española está acostumbrada a batir las previsiones; el \"niño prodigio\" europeo queda en manos de un previsible gobierno de PP y Vox De farolillo rojo, a locomotora de Europa: los ocho años de Sánchez en Moncloa que han transformado la economía española",
+"a": "Álvaro Celorio",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"sociedad",
+"actualidad"
+],
+"g": [
+"Educación",
+"España"
+],
+"s": "eld",
+"d": "2027-01-01T20:54Z",
+"t": "Una nómina de 300 euros y un solo tema de conversación: cuando compartes con tu pareja la huelga educativa de Madrid",
+"u": "https://www.eldiario.es/sociedad/nomina-300-euros-tema-conversacion-compartes-pareja-huelga-educativa-madrid_1_13764843.html",
+"i": "12cfa3268c",
+"r": "Adrián y Raquel, por un lado, y Ana y Adrián, por otro, reflexionan sobre lo que supone seguir un paro indefinido del que no se ve el final cuando las dos partes del hogar comparten profesión; la solidaridad generalizada de la ciudadanía o la unión entre docentes son los aspectos más positivos del paro para estos profesores Madrid cierra un trimestre marcado por una huelga educativa encallada y con alumnos sin notas",
+"a": "Daniel Sánchez Caballero",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"Política"
+],
+"s": "eld",
+"d": "2027-01-01T20:54Z",
+"t": "Los controladores aéreos levantan la voz tras Urda: torres privatizadas, más vuelos y casos de somnolencia",
+"u": "https://www.eldiario.es/politica/controladores-aereos-levantan-voz-urda-torres-privatizadas-vuelos-casos-somnolencia_1_13764947.html",
+"i": "9d5043e8a0",
+"r": "Doce torres de Aena tienen liberalizado el servicio de control aéreo desde el programa original de privatización. La huelga indefinida de Saerco, iniciada el 17 de abril de 2026, afecta a ocho de ellas. En Alicante, cuya torre opera Skyway, USCA relata dos casos de somnolencia.",
+"a": "Raquel Ejerique",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"historia",
+"videojuegos"
+],
+"g": [
+"Cine",
+"Cine y series"
+],
+"s": "eld",
+"d": "2027-01-01T20:54Z",
+"t": "Así será el cine de 2027: de Shrek a Scorsese con más Vengadores y la película de ‘Zelda’",
+"u": "https://www.eldiario.es/cultura/cine/sera-cine-2027-shrek-scorsese-vengadores-pelicula-zelda_1_13765842.html",
+"i": "66d5c1a59b",
+"r": "Mientras Hollywood se obstina en alargar franquicias recurriendo a videojuegos y superhéroes, el género de terror vuelve a ir a por todas y los grandes autores preparan nuevos trabajos Resumen del año - Las mejores películas españolas de 2026",
+"a": "Alberto Corona",
+"im": -0.35,
+"c": 1
+},
+{
+"k": [
+"historia"
+],
+"g": [
+"Lengua"
+],
+"s": "eld",
+"d": "2027-01-01T20:54Z",
+"t": "Derrumbes, derribos y robos: el 2026 pasa factura al patrimonio español más frágil",
+"u": "https://www.eldiario.es/cultura/derrumbes-derribos-robos-2026-pasa-factura-patrimonio-espanol-fragil_1_13766378.html",
+"i": "bbfc438874",
+"r": "Palacios, iglesias y castillos evidencian el abandono y la falta de inversión en el mundo rural, mientras la reiterada sustracción de importantes tesoros históricos sacude la seguridad de los museos españoles Jerez, la ciudad del vino que se rebela ante la demolición de bodegas para construir pisos turísticos",
+"a": "José María Sadia",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2027-01-01T20:54Z",
+"t": "Cómo la huida de Flávio Bolsonaro ha hundido a la extrema derecha de Brasil de cara al nuevo mandato de Lula",
+"u": "https://www.eldiario.es/internacional/huida-flavio-bolsonaro-hundido-extrema-derecha-brasil-cara-nuevo-mandato-lula_1_13736061.html",
+"i": "a4d08c24f1",
+"r": "Las fuerzas políticas conservadoras, incluso las radicales como el Partido Liberal (PL) o Republicanos, se aproximan al líder del Partido de los Trabajadores y abandonan a su suerte al excandidato ultra ante el nuevo mandato de Lula da Silva, que toma posesión el 5 de enero Cómo fue la huida de Flávio Bolsonaro y por qué se ha escapado a EEUU tras acariciar la presidencia de Brasil",
+"a": "Bernardo Gutiérrez",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2027-01-01T20:54Z",
+"t": "Cómo robar 30.000 botellas de vino sin romper ninguna: el golpe más grande y más limpio de la historia reciente de Italia",
+"u": "https://www.eldiario.es/internacional/theguardian/robar-30-000-botellas-vino-romper-golpe-grande-limpio-historia-reciente-italia_1_13764016.html",
+"i": "e7b8bd2a5b",
+"r": "Los ladrones irrumpieron en una bodega de la Toscana un sábado por la noche y se llevaron botellas por un valor estimado de 5 millones de euros. Dos meses después, los culpables aún no han sido identificados",
+"a": "Angela Giuffrida",
+"im": 0.55
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2027-01-01T20:54Z",
+"t": "Trabajar en la nieve y dormir en una furgoneta: la otra cara del turismo en el Pirineo aragonés",
+"u": "https://www.eldiario.es/aragon/sociedad/trabajar-nieve-dormir-furgoneta-cara-turismo-pirineo-aragones_1_13766496.html",
+"i": "ae9c3c3822",
+"r": "La escasez de vivienda y los elevados precios del alquiler dificultan la llegada de trabajadores de temporada, mientras los empresarios advierten de las consecuencias de una crisis que amenaza tanto al desarrollo económico como al asentamiento de población Quién está comprando las casas del Pirineo aragonés mientras los precios suben y sus vecinos buscan vivienda",
+"a": "Pablo Alvira Fuertes",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2027-01-01T20:54Z",
+"t": "Antifraude multa con 300.000 euros a la empresa pública de Almussafes que represalió a la trabajadora que denunció al alcalde por acoso",
+"u": "https://www.eldiario.es/comunitat-valenciana/antifraude-multa-300-000-euros-empresa-publica-almussafes-represalio-trabajadora-denuncio-alcalde-acoso_1_13768047.html",
+"i": "2073e2779d",
+"r": "El organismo también impone una sanción de 15.000 euros al consejero de la empresa señalado como responsable del hostigamiento a la denunciante, infracción que considera \"muy grave\" La empresa pública de Almussafes readmite a la empleada que denunció al alcalde por acoso obligada por Antifraude",
+"a": "Laura Martínez",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2027-01-01T20:54Z",
+"t": "Los profesores enamorados de la Ibiza hippy y franquista que cambiaron la vida de sus alumnos: \"Éramos todos iguales\"",
+"u": "https://www.eldiario.es/illes-balears/sociedad/profesores-enamorados-ibiza-hippy-franquista-cambiaron-vida-alumnos-iguales_1_13763489.html",
+"i": "f9ee8d013f",
+"r": "Los docentes, de origen catalán y vinculados al movimiento del 68, llevaron a las aulas del entonces único instituto de la isla, el Santa María, nuevas ideas sobre la libertad y la igualdad en plena dictadura franquista La caótica generación perdida que creó el mito libertario de Ibiza mucho antes que los ‘hippies’",
+"a": "Ángela Torres Riera",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España"
+],
+"s": "eld",
+"d": "2027-01-01T20:54Z",
+"t": "Visados denegados por el Consulado en Dakar a personas con autorización de residencia en España: “Mi vida se ha interrumpido”",
+"u": "https://www.eldiario.es/canariasahora/internacional/visados-denegados-consulado-dakar-personas-autorizacion-residencia-espana-vida-interrumpido_1_13768514.html",
+"i": "6f5102cffa",
+"r": "La oficina consular en Senegal arrastra numerosas reclamaciones por bloquear permisos de viaje a personas que tienen autorización de residencia en España Visados imposibles para las personas de países africanos: “Es una de las herramientas responsables de las muertes en el mar”",
+"a": "Alicia Justo",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [
+"España",
+"Europa"
+],
+"s": "eld",
+"d": "2027-01-01T20:54Z",
+"t": "La Toma de Granada llega a su primera celebración tras la designación de la ciudad como Capital Europea de la Cultura 2031",
+"u": "https://www.eldiario.es/andalucia/granada/toma-granada-llega-primera-celebracion-designacion-ciudad-capital-europea-cultura-2031_1_13767842.html",
+"i": "8b33aa8ac3",
+"r": "Los detractores de esta festividad reclaman aprovechar el reconocimiento europeo para transformar un evento que consideran excluyente mientras la derecha nacionalista lleva años reivindicando la Reconquista como símbolo de identidad española Hemeroteca - Granada celebra la Toma más silenciosa tras el fallecimiento del concejal de Cultura dos días antes",
+"a": "Álvaro López",
+"im": -0.8,
+"c": 1
+},
+{
+"k": [
+"actualidad",
+"economia"
+],
+"g": [
+"Vivienda"
+],
+"s": "eld",
+"d": "2027-01-01T20:54Z",
+"t": "La cooperativa que 'salvó' a 20 familias de València tras la riada de 1957 lucha para evitar el derribo de sus viviendas",
+"u": "https://www.eldiario.es/comunitat-valenciana/valencia/cooperativa-salvo-20-familias-valencia-riada-1957-lucha-evitar-derribo-viviendas_1_13757753.html",
+"i": "f2d76d9a5a",
+"r": "El PAI del Carmen, reactivado hace dos años, pone en riesgo el edificio de 10 alturas construido por familias del barrio para ser sustituido por un residencial de lujo; el vecindario ha conseguido que el Ayuntamiento trate de pedir a la Generalitat protección para sus viviendas De la riada del 57 a la dana: un libro del periodista Víctor Maceda analiza el impacto de la furia del agua en Valencia",
+"a": "Laura Martínez",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2027-01-01T20:45Z",
+"t": "El 'annus horribilis' de Tubos Reunidos: la histórica empresa vasca se hunde por la deuda y una investigación de corrupción",
+"u": "https://www.eldiario.es/euskadi/annus-horribilis-tubos-reunidos-historica-empresa-vasca-hunde-deuda-investigacion-corrupcion_1_13768146.html",
+"i": "548650fa37",
+"r": "2026 ha traído registros de la Guardia Civil, dimisiones de directivos, la entrada en concurso, movilizaciones sindicales y hasta una manifestación para salvar el futuro industrial de Amurrio La caída del PNV en las generales, la muerte de Garaikoetxea o la eterna crisis de Tubos Reunidos: el anuario de 2026",
+"a": "Belén Ferreras, Iker Rioja Andueza",
+"im": 0.55,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2027-01-01T20:45Z",
+"t": "Con sueldos de casi 60.000 euros, Osakidetza consigue retener a los MIR y atraer especialistas",
+"u": "https://www.eldiario.es/euskadi/sueldos-60-000-euros-osakidetza-retener-mir-atraer-especialistas_1_13763382.html",
+"i": "804fef424d",
+"r": "Ha incorporado el último año a 433 médicos, el equivalente al 114% de los que ha formado El consejero Alberto Martínez afirma que los salarios en Osakidetza han subido hasta un 43% incluso sin convenio",
+"a": "elDiario.es Euskadi",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2027-01-01T20:45Z",
+"t": "El consejo de Azkoyen nombra a seis nuevos consejeros y designa a Manuel Núñez presidente no ejecutivo",
+"u": "https://www.eldiario.es/euskadi/consejo-azkoyen-nombra-seis-nuevos-consejeros-designa-manuel-nunez-presidente-no-ejecutivo_1_13762566.html",
+"i": "6ce9620b7e",
+"r": "Los nuevos consejeros son José Antonio Jainaga, Marco Pineda, Javier Olabarri, Hipólito Suárez, Arrate Aranbarri y Manuel Núñez El Gobierno navarro compra más acciones de Azkoyen ante la inminente OPA que llevará la sede social a Bizkaia",
+"a": "elDiario.es Euskadi",
+"im": 0.1,
+"c": 1
+},
 {
 "k": [
 "tecnologia"
@@ -108,6 +607,21 @@
 },
 {
 "k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2027-01-01T18:26Z",
+"t": "No es tan solitario el lince como lo pintan: mantiene vínculos familiares, “vecindad territorial” y lazos reproductivos",
+"u": "https://www.eldiario.es/castilla-la-mancha/social/no-solitario-lince-pintan-mantiene-vinculos-familiares-vecindad-territorial-lazos-reproductivos_1_13756271.html",
+"i": "1a0deb3f82",
+"r": "Es una de las conclusiones de los nueve años de fototrampeo en los Montes de Toledo que ha realizado el Instituto de Investigación en Recursos Cinegéticos y que detalla cómo funcionan los “mapas de contacto” en esta especie Reportaje - “Lo importante no es la foto”: una tarde tras el lince ibérico en los Montes de Toledo",
+"a": "Alicia Avilés Pozo",
+"im": 0.1,
+"c": 1
+},
+{
+"k": [
 "salud",
 "ciencia"
 ],
@@ -146,6 +660,18 @@
 "u": "https://es.euronews.com/2027/01/01/una-posible-quinta-fuerza-de-la-naturaleza-vinculada-a-la-materia-oscura",
 "i": "b16fddafec",
 "im": 1.05
+},
+{
+"k": [
+"economia"
+],
+"g": [],
+"s": "cnmv",
+"d": "2027-01-01T17:45Z",
+"t": "La CNMV lamenta el fallecimiento de Julio Segura",
+"u": "https://www.cnmv.es/Portal/AlDia/NotasPrensa.aspx?tipo=1#20270101184500",
+"i": "45defd99a3",
+"im": 1.15
 },
 {
 "k": [
@@ -596,6 +1122,21 @@
 "u": "https://es.euronews.com/2027/01/01/una-comision-aprueba-el-campo-de-golf-de-trump-en-washington",
 "i": "da6fe011c4",
 "im": 1.5
+},
+{
+"k": [
+"actualidad"
+],
+"g": [],
+"s": "eld",
+"d": "2027-01-01T12:06Z",
+"t": "PP, Sumar, Vox y EA critican el mensaje de fin de año de Pradales y el PSE-EE insiste en liderar las instituciones",
+"u": "https://www.eldiario.es/euskadi/pp-sumar-vox-ea-critican-mensaje-ano-pradales-pse-ee-insiste-liderar-instituciones_1_13769282.html",
+"i": "b6fe67526a",
+"r": "La coalición EH Bildu no ha querido hacer comentarios sobre el discurso del lehendakari pero sí los ha hecho el nuevo líder de uno de sus partidos, Iñigo Martínez Cerrillo, con referencia incluida al fallecido Garaikoetxea Pradales pide a la sociedad que no tenga “miedo” en un mensaje sin referencias directas al nuevo Gobierno de España",
+"a": "Iker Rioja Andueza",
+"im": 0.1,
+"c": 1
 },
 {
 "k": [
@@ -1475,6 +2016,51 @@
 "i": "978b625ce6",
 "r": "Hoy, 1 de enero de 2027, comenzarán a aplicarse provisionalmente el Acuerdo de Asociación Económica Global (AAE) UE-Indonesia y el Acuerdo de Protección de las Inversiones (API).",
 "im": 1.0
+},
+{
+"k": [
+"sociedad"
+],
+"g": [
+"Educación"
+],
+"s": "boe",
+"d": "2026-12-31T23:00Z",
+"t": "Resolución de 22 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados…",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-1",
+"i": "fb3b84ae07",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"sociedad"
+],
+"g": [
+"Educación"
+],
+"s": "boe",
+"d": "2026-12-31T23:00Z",
+"t": "Resolución de 22 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados…",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-2",
+"i": "59ab9ef8f0",
+"r": "",
+"kn": 1
+},
+{
+"k": [
+"sociedad"
+],
+"g": [
+"Educación"
+],
+"s": "boe",
+"d": "2026-12-31T23:00Z",
+"t": "Resolución de 23 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo de Consejo de Ministros de 21 de diciembre de 2026, por el que se establece el carácter oficial de determinados…",
+"u": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-3",
+"i": "5e7142e8aa",
+"r": "",
+"kn": 1
 },
 {
 "k": [
@@ -2934,7 +3520,8 @@
 "t": "Trump estudia una nueva oleada de ataques contra Irán",
 "u": "https://es.euronews.com/2026/12/31/trump-estudia-una-nueva-oleada-de-ataques-contra-iran-segun-medios-estadounidenses",
 "i": "f4dafb10b5",
-"im": 1.05
+"im": 1.05,
+"ev": "fbd9a6bce0"
 },
 {
 "k": [
@@ -3662,8 +4249,7 @@
 "t": "Cómo se adaptan las ciudades europeas al cambio climático en 2026: estos son sus diferentes proyectos",
 "u": "https://es.euronews.com/2026/12/31/ciudades-europeas-se-adaptan-al-cambio-climatico-en-2026",
 "i": "f15419bad8",
-"im": -0.3,
-"ev": "f15419bad8"
+"im": -0.3
 },
 {
 "k": [
@@ -7121,7 +7707,6 @@
 "r": "Las brumas volverán a las Vegas de Aranjuez y se esperan posibles bancos de niebla nocturnos en las cumbres El Gobierno de Ayuso niega haber insultado a los profesores en huelga pese a calificarlos de “garrapatas” y “energúmenos”",
 "a": "Gadea Plaza",
 "im": 0.1,
-"ev": "8b0c67dfbb",
 "c": 1
 },
 {
@@ -7420,7 +8005,6 @@
 "r": "El presidente de EEUU mantiene una reunión del Escudo de las Américas, con una quincena de gobiernos afines latinoamericanos, un día después del bombardeo en La Habana con el pretexto de una supuesta amenaza no acreditada por ninguna prueba ni ningún informe de ninguna agencia de inteligencia estadounidense: \"Vamos a seguir\" Trump vuelve a recurrir a los bulos para justificar su ofensiva imperialista contra Cuba",
 "a": "Andrés Gil",
 "im": 1.0,
-"ev": "f456a92e4f",
 "c": 1
 },
 {
@@ -10453,9 +11037,7 @@
 "d": "2026-12-29T06:02Z",
 "t": "Hasta 100 días de calor extremo al año: así amenaza el cambio climático a las ciudades de rápido crecimiento",
 "u": "https://es.euronews.com/2026/12/29/las-ciudades-europeas-afrontan-una-triple-amenaza-de-calor-lluvias-y-subida-del-mar",
-"i": "8da929f604",
-"im": 0.6,
-"ev": "f15419bad8"
+"i": "8da929f604"
 },
 {
 "k": [
@@ -10466,9 +11048,7 @@
 "d": "2026-12-29T06:00Z",
 "t": "Últimas noticias | 29 diciembre 2026 - Mañana",
 "u": "https://es.euronews.com/video/2026/12/29/ultimas-noticias-29-diciembre-2026-manana",
-"i": "c3c8833dff",
-"im": -0.3,
-"ev": "f1613955bb"
+"i": "c3c8833dff"
 },
 {
 "k": [
@@ -10482,8 +11062,7 @@
 "d": "2026-12-29T06:00Z",
 "t": "Dónde viajar en Europa en 2027: los mejores motivos para visitar cada país, de España a Noruega",
 "u": "https://es.euronews.com/2026/12/29/europa-en-2027-ofrece-razones-para-visitar-practicamente-todos-sus-paises",
-"i": "44497e7efa",
-"im": -0.3
+"i": "44497e7efa"
 },
 {
 "k": [
@@ -10499,8 +11078,7 @@
 "u": "https://es.globalvoices.org/2026/12/29/la-violencia-en-linea-y-fuera-de-linea-son-dos-caras-de-la-misma-moneda-para-las-personas-lgbtq-en-egipto/",
 "i": "9ab7f13346",
 "r": "En Egipto, las personas LGBTQ+ enfrentan cada vez más abuso en el que se entrecruzan el acoso en línea, la complicidad del Estado y la hostilidad social, lo que convierte los ataques digitales en amenazas en el mundo real, casi sin protección ni que se asuman responsabilidades.",
-"a": "UntoldMag",
-"im": 0.45
+"a": "UntoldMag"
 },
 {
 "k": [
@@ -10515,8 +11093,7 @@
 "u": "https://www.3djuegos.com/juegos/beneath-a-steel-sky/noticias/ricos-viven-abajo-pobres-arriba-beneath-a-steel-sky-tiene-fascinante-forma-explicar-su-mundo",
 "i": "0105e2d6f2",
 "r": "Los videojuegos y el cine tienen mil y una formas de contar las distintas partes de su historia, desde las más obvias como los diálogos y los personajes hasta otras más intrincadas como el clima (lluvia, estoy pensando en ti) o sus escenarios. Entre los ejemplos que más me gustan de cómo utilizar la arquitectura para…",
-"a": "Álvaro Castellano",
-"im": 0.3
+"a": "Álvaro Castellano"
 },
 {
 "k": [
@@ -10529,8 +11106,7 @@
 "d": "2026-12-29T05:32Z",
 "t": "Subidas salariales en Europa en 2027: ¿En qué países ganarán más poder adquisitivo los trabajadores?",
 "u": "https://es.euronews.com/2026/12/29/salarios-reales-en-europa-en-2027-subidas-minimas-y-recortes-en-italia-y-malta",
-"i": "917cdd98b6",
-"im": -0.3
+"i": "917cdd98b6"
 },
 {
 "k": [
@@ -10559,7 +11135,6 @@
 "i": "88c12eb900",
 "r": "Las temperaturas mínimas volverán a bajar en buena parte de la Península y habrá heladas en ambas mesetas y en zonas de montaña La Justicia decide si el Gobierno debe analizar el daño que la pesca de arrastre causa en zonas protegidas",
 "a": "Gadea Plaza",
-"im": 0.55,
 "c": 1
 },
 {
@@ -10576,8 +11151,6 @@
 "i": "d3f4f05241",
 "r": "La Aemet prevé la aparición de brumas matinales en el entorno de El Pardo, las vegas de Aranjuez y algunos puntos del suroeste de la comunidad Tercer intento de Almeida para recalificar las derribadas Cocheras de Cuatro Caminos, donde añadirá más viviendas",
 "a": "Gadea Plaza",
-"im": 0.1,
-"ev": "8b0c67dfbb",
 "c": 1
 },
 {
@@ -10596,7 +11169,6 @@
 "i": "a93e9bc259",
 "r": "La experiencia de Matías Balibrea y su hija Emma refleja las dificultades a las que se enfrentan los pacientes con glioblastoma y sus familias, que reclaman mayor acceso a los tratamientos, información especializada y más investigación para combatir uno de los tumores cerebrales más agresivos El corazón podría tener un arma contra el cáncer que utiliza cada segundo de nuestra vida: sus propios latidos",
 "a": "Lucía López",
-"im": 0.55,
 "c": 1
 },
 {
@@ -10612,8 +11184,7 @@
 "u": "https://www.3djuegos.com/game-boy/noticias/nintendo-llevo-a-juicio-a-uno-mejores-inventos-90-prohibirlo-le-acabo-costando-15-millones-dolares",
 "i": "936eee613b",
 "r": "Recuerdo como si fuera ayer era que, cuando estaba castigado, sacaba de mi Game Genie el libreto que había detrás y me ponía a revisar uno por uno todos los trucos de todos los juegos que habían allí incluidos, soñando con el día que, habiéndome vuelto rico de por medio, podría jugar a todos y cada uno de los títulos…",
-"a": "Rubén Márquez",
-"im": 0.3
+"a": "Rubén Márquez"
 },
 {
 "k": [
@@ -10627,8 +11198,6 @@
 "en": 1,
 "i": "9dbf9ecb5c",
 "r": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
-"im": 0.45,
-"ev": "ffa7db6867",
 "c": 1
 },
 {
@@ -10641,8 +11210,7 @@
 "d": "2026-12-29T05:00Z",
 "t": "Los 69 mejores mensajes para felicitar el Año Nuevo 2027 por WhatsApp",
 "u": "https://es.euronews.com/2026/12/29/los-69-mejores-mensajes-de-whatsapp-para-felicitar-el-ano-nuevo-2027",
-"i": "8f134063dd",
-"im": 0.6
+"i": "8f134063dd"
 },
 {
 "k": [
@@ -10655,8 +11223,7 @@
 "u": "https://www.3djuegos.com/3djuegos-trivia/noticias/familia-rusa-que-vivio-aislada-siberia-durante-40-anos-no-se-entero-segunda-guerra-mundial-historia-digna-shyamalan-2",
 "i": "649bc8e765",
 "r": "El 30 de julio de 2004, hace ya 20 años, el director M. Night Shyamalan sorprendía al mundo con El bosque, la historia de una comunidad del siglo XIX en medio de la nada que vivía aislada y atemorizada por los monstruos que acechaban a la aldea y les impedía aventurarse más allá del bosque. Cuando uno de sus…",
-"a": "Rubén Márquez",
-"im": 0.75
+"a": "Rubén Márquez"
 },
 {
 "k": [
@@ -10673,7 +11240,6 @@
 "i": "5f9b107310",
 "r": "El tren de borrascas del invierno y los incendios forestales son dos de los fenómenos extremos más costosos de 2026, con unas pérdidas de más de 7.000 millones de euros De criticar las soluciones a gestionar la “amenaza económica”: PP y Vox frente al agujero millonario de la crisis climática",
 "a": "Raúl Rejón",
-"im": 0.55,
 "c": 1
 },
 {
@@ -10777,7 +11343,6 @@
 "i": "5f2e07d4e8",
 "r": "El Ayuntamiento, gobernado por el PP y Vox, creó en junio del pasado año la nueva oficina, gestionada por agentes de la Policía Local, con escaso éxito; tres meses después, cerró la Oficina por el Derecho a la Vivienda, que había evitado el desahucio de cerca de 200 familias Los datos de la Policía desmontan la necesidad de la nueva oficina antiokupa de Valencia: de 474 a 83 en dos años",
 "a": "Carlos Navarro Castelló",
-"im": 0.55,
 "c": 1
 },
 {
@@ -10792,7 +11357,6 @@
 "i": "f934d1bb64",
 "r": "Una sentencia firme del Tribunal Superior de Justicia de la Comunitat Valenciana avala la nulidad de pleno derecho del acta de toma de posesión de los uniformados Hemeroteca - Antifraude lleva a la Fiscalía las sospechas de delito en la falsificación de títulos sobre cinco policías locales de La Nucia",
 "a": "Lucas Marco",
-"im": 0.1,
 "c": 1
 },
 {
@@ -10808,8 +11372,7 @@
 "u": "https://www.espinof.com/estrenos/oficial-harry-potter-supera-a-casa-dragon-consigue-mejor-estreno-historia-hbo-max-46-millones-visualizaciones",
 "i": "e7e2f9426f",
 "r": "Todo apuntaba a que la serie de 'Harry Potter' iba a arrasar en audiencias, pero seguramente nadie esperaba que fuera a hacerlo hasta tal punto que ha destrozado el récord de mejor estreno de la historia de HBO Max al sumar 46,8 millones de reproducciones en apenas tres días.",
-"a": "Mikel Zorrilla",
-"im": 0.3
+"a": "Mikel Zorrilla"
 },
 {
 "k": [
@@ -10824,8 +11387,7 @@
 "u": "https://www.espinof.com/actores-y-actrices/que-tiene-que-ver-robert-pattinson-cerdo-dune-3-secreto-sus-transformaciones",
 "i": "f7d50b6700",
 "r": "Convertirse en otra persona nunca había sonado tan desagradable. Robert Pattinson se mete en la piel de Scytale en 'Dune: Parte Tres', el asesino capaz de modificar su apariencia física para adoptar la identidad de otros personajes. Una habilidad que no solo exigía un importante trabajo visual, sino también una…",
-"a": "Víctor Mopez",
-"im": 0.3
+"a": "Víctor Mopez"
 },
 {
 "k": [
@@ -10839,8 +11401,7 @@
 "d": "2026-12-28T21:29Z",
 "t": "Macron critica la intervención de EE.UU. en Cuba y Trump le insta a concentrarse \"en la Revolución francesa\"",
 "u": "https://es.euronews.com/2026/12/28/macron-critica-la-intervencion-de-eeuu-en-cuba-y-trump-le-insta-a-concentrarse-en-la-revol",
-"i": "d8e5a231be",
-"im": 0.6
+"i": "d8e5a231be"
 },
 {
 "k": [
@@ -10857,8 +11418,6 @@
 "i": "e7d1e151e7",
 "r": "El presidente de EEUU abre un nuevo frente militar y geopolítico a un puñado de días de que tome posesión la nueva mayoría demócrata en el Congreso, con sus bases descontentas por la empantanada guerra en Irán y con los republicanos apretándole con Epstein y las brechas de seguridad de Nvidia ANÁLISIS - Qué pretende Trump con su ataque ilegal en Cuba",
 "a": "Andrés Gil",
-"im": 1.0,
-"ev": "f456a92e4f",
 "c": 1
 },
 {
@@ -10876,7 +11435,6 @@
 "i": "b564a03eca",
 "r": "El líder del PP exige a Donald Trump “contención y respeto al Derecho Internacional”, mientras su aliado y probable socio de Gobierno reclama “apoyar cualquier acción que limite la capacidad ofensiva del régimen contra otras naciones y contra su propio pueblo” Trump amenaza con una ofensiva “devastadora” si Cuba responde al bombardeo ilegal y abre la puerta a más ataques “si no cambia”",
 "a": "Aitor Riveiro, José Enrique Monrosi",
-"im": 1.0,
 "c": 1
 },
 {
@@ -10891,7 +11449,6 @@
 "i": "19f8b30495",
 "r": "El año 2026 ha sido el del repliegue de las compañías españolas, sobre todo, las hoteleras, un golpe para el turismo, el principal motor económico de la isla Estados Unidos ataca Cuba",
 "a": "Cristina G. Bolinches",
-"im": 1.0,
 "c": 1
 },
 {
@@ -10908,8 +11465,6 @@
 "i": "46bea4057d",
 "r": "Tras varios días de temor por la amenaza de un gran despliegue militar estadounidense, muchos habitantes de La Habana no fueron conscientes de que su país había sido bombardeado, aunque advierten: \"Nunca podrán intervenir en Cuba\" Trump amenaza con una ofensiva “devastadora” si Cuba responde al bombardeo ilegal y abre la puerta a más ataques “si no cambia”",
 "a": "Ruaridh Nicoll",
-"im": 1.0,
-"ev": "c44f9155ab",
 "c": 1
 },
 {
@@ -10926,8 +11481,6 @@
 "i": "4c66c29d24",
 "r": "La administración de Trump inauguró el año con la captura de Maduro en Venezuela y lo cierra con el bombardeo a instalaciones militares y un astillero en La Habana, duplicando los ataques respecto a 2025 Estados Unidos ataca Cuba",
 "a": "Yuly Jara, Ainhoa Díez",
-"im": 1.0,
-"ev": "6d3e32d78d",
 "c": 1
 },
 {
@@ -10944,7 +11497,6 @@
 "i": "5bd00daef5",
 "r": "El líder de Vox comprometerá ante Felipe VI su apoyo al candidato del PP pese a que siguen las negociaciones para un acuerdo y, en teoría, no ha decidido si quiere o no formar parte de un Gobierno de coalición Feijóo llega a la ronda de consultas sin un acuerdo con Vox que ofrecer al rey",
 "a": "Aitor Riveiro, José Enrique Monrosi",
-"im": 1.0,
 "c": 1
 },
 {
@@ -10961,7 +11513,6 @@
 "i": "3e9d8d8b5e",
 "r": "Las cinco sociedades que administra la esposa del diputado Ricardo Chamorro han recibido 768.920,85 euros en ayudas solo desde 2022; otra empresa de la familia fue condenada a pagar más de 200.000 euros por impagos en la construcción de una planta en Ciudad Real Un ministrable de Vox ataca la “invasión” de la energía solar mientras su familia ingresa millones con plantas fotovoltaicas",
 "a": "Antonio M. Vélez",
-"im": 0.55,
 "c": 1
 },
 {
@@ -10977,7 +11528,6 @@
 "i": "659193b08a",
 "r": "Una investigación de la Universidad de East Anglia descubre que los peces macho, que comparten ADN clave con los humanos, pueden volverse estériles durante las olas de calor Espermagedón: ¿se enfrenta el mundo a una crisis reproductiva masculina?",
 "a": "Damien Gayle",
-"im": 0.55,
 "c": 1
 },
 {
@@ -10992,7 +11542,6 @@
 "i": "bdd38fa782",
 "r": "Hace más de un mes, empezaron los vertidos contaminantes de la mina de cobre Los Bronces al río Mapocho, que atraviesa la capital chilena. La grave crisis ha acabado afectando directamente a la popularidad del Gobierno del ultraderechista José Antonio Kast; mientras que el Ejecutivo señala a la multinacional británica Anglo American Kast desguaza las políticas de derechos humanos en Chile y abandona a las madres que buscan a sus hijos robados",
 "a": "Meritxell Freixas",
-"im": 0.55,
 "c": 1
 },
 {
@@ -11007,7 +11556,6 @@
 "i": "0ebdff16a3",
 "r": "El Ministerio Público asegura que casi dos años de instrucción \"no han permitido corroborar mínimamente la existencia de presuntas irregularidades\" en adjudicaciones de Egevasa El juez tumba por falta de indicios una causa impulsada por Manos Limpias contra empresas del sector del agua",
 "a": "Lucas Marco",
-"im": 0.1,
 "c": 1
 },
 {
@@ -11027,7 +11575,6 @@
 "i": "ff78e34eb1",
 "r": "Oriol Paulo cuenta las claves de su nueva película. Un thriller lleno de giros que protagonizan Eduard Fernández, Mario Casas y Blanca Suárez, y que ha comenzado como una de las más vistas de la plataforma Nanni Moretti: “No es casual que en un tiempo tan cargado de odio yo haya hecho una película de amor”",
 "a": "Javier Zurro",
-"im": 0.2,
 "c": 1
 },
 {
@@ -11042,7 +11589,6 @@
 "i": "3229ebf158",
 "r": "El Govern y los olivareros mallorquines tratan de conseguir, sin éxito, que el Gobierno central haga una excepción con las Illes Balears en la orden que retira del mercado un 12% de la producción con el objetivo de evitar la caída de precios Unos precios “de absoluta ruina”, el gran problema de una campaña de aceituna que ya supera el 50% en Córdoba",
 "a": "Pablo Sierra del Sol",
-"im": 0.1,
 "c": 1
 },
 {
@@ -11059,7 +11605,6 @@
 "i": "2f49a3f8f7",
 "r": "Las aglomeraciones durante puentes y fines de semana reavivan el debate sobre la habitabilidad del centro histórico, mientras vecinos y empresarios discrepan sobre cómo gestionar la presión de visitantes antes de la Capitalidad Cultural de 2031 Granada se impone y será la capital de la cultura europea en 2031",
 "a": "Álvaro López",
-"im": 0.1,
 "c": 1
 },
 {
@@ -11076,7 +11621,6 @@
 "i": "70dda91142",
 "r": "En el año 1967, el consistorio probó a cortar el tráfico en esa calle y en El Carmen ante la afluencia de gente por esas fechas. Aunque el contexto de la movilidad madrileño dictaba quitarle sitio al peatón para dárselo al coche, se vio con buenos ojos hacer la medida permanente, pero los comerciantes se opusieron. Finalmente, ambas vías se peatonalizaron en 1973 Opinión - Cuando quitarle sitio al peatón habitual también forma parte de reconquistar una ciudad para todos",
 "a": "Luis de la Cruz",
-"im": -0.8,
 "c": 1
 },
 {
@@ -11091,7 +11635,6 @@
 "i": "3b21c85e97",
 "r": "El órgano fiscalizador destapa que tan solo está en fase de aplicación una de las seis recomendaciones realizadas el pasado año con motivo de la riada y señala la falta de personal para fiscalizar el cumplimiento de los contratos; el PSPV censura que, mientras la empresa carece de recursos, anuncia un plan de inversión de 9.000 millones Fraccionamiento y desviaciones en los precios: el demoledor informe de la Sindicatura sobre los contratos a dedo de Mazón por la dana",
 "a": "Carlos Navarro Castelló",
-"im": 0.1,
 "c": 1
 },
 {
@@ -11106,7 +11649,6 @@
 "i": "d74801a0b2",
 "r": "Tras 'Dramitas', la artista madrileña regresa con 'Aquí está mi esperanza por si acaso', donde reivindica volver a ilusionarse tras el duelo y cuestiona cómo se nos enseña a querer, sin perder la ironía ni el compromiso político Entrevista - Repion: “Si a Leiva no le dices que sonría en un photocall, a nosotras tampoco”",
 "a": "Laura García Higueras",
-"im": 0.55,
 "c": 1
 },
 {
@@ -11123,7 +11665,6 @@
 "i": "a60554bb94",
 "r": "La centenaria publicación literaria, escaparate de escritores y artistas, ha puesto fin de manera provisional en 2026 a una fecunda andadura. \"No es una empresa cultural ni una revista, sino un milagro\", dice su responsable durante el último medio siglo, el escritor y artista plástico Lorenzo Saval",
 "a": "Alejandro Luque",
-"im": 0.1,
 "c": 1
 },
 {
@@ -11138,7 +11679,6 @@
 "i": "e2657a52de",
 "r": "Fórnoles ha conseguido a través del micromecenazgo más de 25.000 euros para intervenir en el Santuario de Monserrate, el doble de la cantidad que necesitaba. Su iniciativa se suma a otras campañas impulsadas en localidades como Montón, Cabra de Mora, Cerveruela o Almonacid de la Cuba La Lista Roja de Patrimonio incorpora dos inmuebles de Zaragoza y Teruel: Aragón suma 161 bienes en riesgo",
 "a": "María Bosque Senero",
-"im": 0.1,
 "c": 1
 },
 {
@@ -11154,8 +11694,7 @@
 "u": "https://www.espinof.com/actores-y-actrices/aaron-taylor-johnson-su-durisima-preparacion-fisica-mental-para-licantropo-queria-parecer-enfermo-sentirme-vacio-dentro",
 "i": "b80bc8e7de",
 "r": "A pesar de que en Estados Unidos ya se ha estrenado el largometraje, todos los que hemos tenido el privilegio de haber visto ya 'Licántropo' —'Werwulf'— en España estamos obligados a guardar silencio sobre nuestras impresiones hasta dentro de unos días —cosas de los embargos y los NDA—. Por suerte, a falta de…",
-"a": "Víctor López G.",
-"im": 0.3
+"a": "Víctor López G."
 },
 {
 "k": [
@@ -11172,7 +11711,6 @@
 "i": "7a31939b71",
 "r": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations…",
 "a": "Elizabeth Shaw",
-"im": 0.9,
 "c": 1
 },
 {
@@ -15064,22 +15602,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [
-"América"
-],
-"s": "eld",
-"d": "2026-12-27T03:20Z",
-"t": "Más de 1.800 académicos suscriben un manifiesto contra la agresión militar y económica de EEUU contra Cuba",
-"u": "https://www.eldiario.es/internacional/1-800-academicos-suscriben-manifiesto-agresion-militar-economica-eeuu-cuba_1_13760272.html",
-"i": "204b9e7e73",
-"r": "“La primera medida del nuevo Congreso de EEUU debería ser prohibir un ataque contra Cuba, en consonancia con sus facultades y responsabilidades constitucionales. Si Trump lleva a cabo el ataque pese a ello, podría ser sometido a una censura política”, afirma Jeffrey D. Sachs, profesor de la Universidad de Columbia y uno de los firmantes de la declaración EEUU aumenta su presencia militar en las proximidades de Cuba y redobla la amenaza de un ataque militar a la isla",
-"a": "Andrés Gil",
-"c": 1
-},
-{
-"k": [
 "actualidad",
 "historia"
 ],
@@ -15133,20 +15655,6 @@
 "i": "a6263ec86c",
 "r": "Desde que GTA 6 llegó al mercado el pasado 19 de noviembre, millones de jugadores han tenido la oportunidad de recorrer el estado de Leonida junto a Jason y Lucia. El mundo abierto de Rockstar tiene muchos secretos por descubrir, y hay quien prefiere que la llegada de su modo Online tarde unos cuantos meses más. En…",
 "a": "Adrián Mira"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eld",
-"d": "2026-12-26T22:01Z",
-"t": "València da de baja por caducidad a 4.400 extranjeros del padrón al no renovar el trámite",
-"u": "https://www.eldiario.es/comunitat-valenciana/valencia/valencia-da-baja-caducidad-4-400-extranjeros-padron-mes-acabe-plazo-pedir-voto_1_13753484.html",
-"i": "d713950aad",
-"r": "El Ayuntamiento publica dos resoluciones con las bajas de ciudadanos extracomunitarios por no renovar el trámite cada dos años, como marca la ley estatal, tras emitir varias notificaciones El tapón en el empadronamiento online de València pone en riesgo el voto de cientos de personas en las elecciones municipales de 2027",
-"a": "Laura Martínez",
-"c": 1
 },
 {
 "k": [
@@ -17052,55 +17560,6 @@
 },
 {
 "k": [
-"actualidad"
-],
-"g": [
-"Europa"
-],
-"s": "eurn",
-"d": "2026-12-25T06:08Z",
-"t": "La comida de Navidad en Europa: qué productos suben de precio y cuáles bajan",
-"u": "https://es.euronews.com/2026/12/25/la-comida-de-navidad-en-europa-que-productos-suben-de-precio-y-cuales-bajan",
-"i": "7ff98de1e1"
-},
-{
-"k": [
-"actualidad",
-"historia"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-25T06:03Z",
-"t": "De Papá Noel borracho al 'Pinksmas': Las 7 tendencias de TikTok para la Navidad de 2026",
-"u": "https://es.euronews.com/2026/12/25/de-papa-noel-borracho-al-pinksmas-las-7-tendencias-de-tiktok-para-la-navidad-de-2026",
-"i": "39680e5ef1"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-25T06:02Z",
-"t": "Chimeneas de leña en Navidad: consejos para reducir la contaminación y respirar mejor",
-"u": "https://es.euronews.com/2026/12/25/chimeneas-de-lena-en-navidad-consejos-para-reducir-la-contaminacion-y-respirar-mejor",
-"i": "d538fd0b4c"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"Europa"
-],
-"s": "eurn",
-"d": "2026-12-25T06:00Z",
-"t": "Así son los mercados navideños de Europa en 2026, en imágenes",
-"u": "https://es.euronews.com/2026/12/25/asi-son-los-mercados-navidenos-de-europa-en-2026-en-imagenes",
-"i": "3c3650eea3"
-},
-{
-"k": [
 "actualidad",
 "sociedad"
 ],
@@ -17113,28 +17572,6 @@
 "r": "Los deepfakes generados por inteligencia artificial se están usando para suplantar la identidad de médicos y figuras públicas en anuncios médicos falsos. A pesar de las detenciones, la débil aplicación de las normas de las plataformas y la poca alfabetización digital dejan a los consumidores en situación vulnerable.",
 "a": "Masudul Zarif",
 "c": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-25T06:00Z",
-"t": "Últimas noticias | 25 diciembre 2026 - Mañana",
-"u": "https://es.euronews.com/video/2026/12/25/ultimas-noticias-25-diciembre-2026-manana",
-"i": "f480ef7daf"
-},
-{
-"k": [
-"actualidad"
-],
-"g": [],
-"s": "eurn",
-"d": "2026-12-25T05:46Z",
-"t": "Las cenas familiares frenan el consumo juvenil, salvo si los padres se emborrachan",
-"u": "https://es.euronews.com/2026/12/25/estudio-cenas-en-familia-se-asocian-a-menos-alcohol-en-adolescentes-si-los-padres-no-se-em",
-"i": "0b36606022"
 },
 {
 "k": [
@@ -17380,19 +17817,6 @@
 "r": "Mobility AI, exemplified by autonomous vehicles and drones, has made substantial progress and is increasingly deployed in the physical world, while the prevailing approach remains to train each model on large datasets collected for its particular embodiment and operating tasks. These diverse forms of mobility draw on largely shared knowledge of space, dynamics, interaction, and trajectory generation, yet individual mobility AI models still struggle to reuse what others have learned across embodiments and environments, as reflected in their limited adaptability and persistent long-tail failures. This gap suggests that, despite strong statistical performance, individual models may lack foundational mobility knowledge that helps human drivers adapt to unfamiliar vehicles and traffic with little practice. In this work, we call this shared underlying capacity mobility general intelligence (MGI) and take a first step toward understanding what it consists of beyond specific tasks and embodiments and how it can be observed in existing mobility and general-purpose AI models. We first evaluate autonomous driving models with state-of-the-art benchmark performance through tests of specific cognitive abilities, revealing failures in simple cases that humans would readily handle and suggesting gaps in MGI. We further test how efficiently general-purpose AI agents, including Claude Opus 5.5, Claude Fable 5.2, and GPT-6.2 Astra, acquire new mobility skills, and explore the extent to which they exhibit MGI and how far they remain from acquiring it. With these perspectives and preliminary observations, we hope to clarify the concept of MGI and open a discussion about its existence, importance, and feasibility. A deeper understanding of MGI may help overcome long-tail failures in mobility AI systems, enable new forms of mobility AI, and inform the development of more capable general-purpose AI.",
 "a": "Xingyi He, Zhijie Qiao, Xujie Song, Zhong Cao, Henry X. Liu",
 "kn": 1
-},
-{
-"k": [
-"actualidad"
-],
-"g": [
-"América"
-],
-"s": "eurn",
-"d": "2026-12-24T21:00Z",
-"t": "Un estudio estima que los terremotos de Venezuela pudieron causar casi 35.000 muertos",
-"u": "https://es.euronews.com/2026/12/24/estudio-estima-terremotos-venezuela-pudieron-causar-casi-35000-muertos",
-"i": "bfefb5e936"
 },
 {
 "k": [
